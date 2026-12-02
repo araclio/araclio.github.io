@@ -2,2132 +2,691 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ücretsiz Online Hesaplama Araçları | Araclio</title>
-
-<meta
-name="description"
-content="Araclio ile yüzde, desi, kâr, maaş, KDV, kredi, kira, tazminat, tarih, metrekare, finans ve birçok hesaplamayı ücretsiz ve üyelik gerektirmeden yapın."
->
-
+<meta name="description" content="Araclio'da yüzde, desi, kâr marjı, maaş, KDV, kredi, tarih ve ölçü dönüşümleri için ücretsiz, üyelik gerektirmeyen online araçları kullanın.">
 <meta name="robots" content="index,follow">
-
-<meta
-name="google-adsense-account"
-content="ca-pub-7634654090472031"
->
-
-<script
-async
-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7634654090472031"
-crossorigin="anonymous">
-</script>
-
+<meta name="google-adsense-account" content="ca-pub-7634654090472031">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7634654090472031" crossorigin="anonymous"></script>
 <link rel="canonical" href="https://araclio.com/">
-
 <link rel="alternate" hreflang="tr" href="https://araclio.com/">
 <link rel="alternate" hreflang="en" href="https://araclio.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://araclio.com/">
-
-<link rel="sitemap" type="application/xml" href="/sitemap.xml">
-
+<link rel="sitemap" type="application/xml" href="https://araclio.com/sitemap.xml">
 <meta property="og:type" content="website">
-
-<meta
-property="og:title"
-content="Araclio | Ücretsiz Online Hesaplama Araçları"
->
-
-<meta
-property="og:description"
-content="Finans, maaş, vergi, yüzde, kira, kargo, tarih, sağlık ve birim dönüşümleri için ücretsiz online araçlar."
->
-
+<meta property="og:title" content="Araclio | Ücretsiz Online Hesaplama Araçları">
+<meta property="og:description" content="Finans, maaş, vergi, yüzde, kargo, tarih ve birim dönüşümleri için ücretsiz online araçlar ve örnek hesaplamalar.">
 <meta property="og:url" content="https://araclio.com/">
 <meta property="og:site_name" content="Araclio">
-
+<meta name="theme-color" content="#071321">
 <style>
 
-:root{
---bg:#071321;
---bg2:#0b1d32;
---panel:#102842;
---line:#203b58;
---text:#f5f7fa;
---muted:#aebdca;
---accent:#f0c873;
---accent2:#d9a441;
---white:#fff;
-}
-
-*{
-box-sizing:border-box;
-}
-
-html{
-scroll-behavior:smooth;
-}
-
-body{
-margin:0;
-font-family:Arial,Helvetica,sans-serif;
-background:
-radial-gradient(circle at top right,#102d4c 0,transparent 35%),
-linear-gradient(180deg,var(--bg),#081725 55%,#06101b);
-color:var(--text);
-line-height:1.6;
-}
-
-a{
-color:inherit;
-}
-
-.wrap{
-width:min(1180px,calc(100% - 32px));
-margin:auto;
-}
-
-header{
-border-bottom:1px solid rgba(255,255,255,.08);
-background:rgba(7,19,33,.94);
-position:sticky;
-top:0;
-z-index:20;
-backdrop-filter:blur(12px);
-}
-
-.nav{
-min-height:68px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:16px;
-}
-
-.brand{
-font-size:26px;
-font-weight:900;
-text-decoration:none;
-letter-spacing:-1px;
-color:var(--white);
-}
-
-.nav-tag{
-font-size:12px;
-font-weight:800;
-color:var(--accent);
-letter-spacing:.08em;
-}
-
-.hero{
-padding:72px 0 42px;
-text-align:center;
-}
-
-.eyebrow{
-margin:0 0 12px;
-font-size:13px;
-font-weight:900;
-letter-spacing:.12em;
-color:var(--accent);
-}
-
-.hero h1{
-margin:0 auto 14px;
-max-width:900px;
-font-size:clamp(36px,6vw,64px);
-line-height:1.04;
-letter-spacing:-2px;
-}
-
-.hero-text{
-max-width:800px;
-margin:0 auto;
-color:var(--muted);
-font-size:18px;
-}
-
-.search-box{
-max-width:760px;
-margin:30px auto 0;
-position:relative;
-}
-
-.search-box input{
-width:100%;
-border:1px solid var(--line);
-background:#0d2238;
-color:var(--white);
-border-radius:16px;
-padding:18px 52px 18px 18px;
-font-size:16px;
-outline:none;
-}
-
-.search-box input:focus{
-border-color:var(--accent2);
-}
-
-.search-icon{
-position:absolute;
-right:18px;
-top:50%;
-transform:translateY(-50%);
-font-size:22px;
-}
-
-.search-note{
-color:#8196a8;
-font-size:13px;
-margin-top:10px;
-}
-
-.category-nav{
-padding:12px 0 38px;
-}
-
-.category-nav h2{
-margin:0 0 18px;
-}
-
-.category-links{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
-gap:12px;
-}
-
-.category-link{
-display:block;
-padding:15px;
-border:1px solid var(--line);
-background:rgba(16,40,66,.72);
-border-radius:14px;
-text-decoration:none;
-transition:.2s;
-}
-
-.category-link:hover{
-transform:translateY(-2px);
-border-color:var(--accent2);
-}
-
-.category-link strong{
-display:block;
-margin-bottom:2px;
-}
-
-.category-link span{
-font-size:13px;
-color:var(--muted);
-}
-
-.section{
-padding:34px 0;
-scroll-margin-top:85px;
-}
-
-.section-head{
-margin-bottom:20px;
-}
-
-.section-head h2{
-margin:0 0 4px;
-font-size:28px;
-}
-
-.section-head p{
-margin:0;
-color:var(--muted);
-}
-
-.tools-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:16px;
-}
-
-.card{
-position:relative;
-border:1px solid var(--line);
-background:linear-gradient(145deg,rgba(16,40,66,.96),rgba(10,28,47,.96));
-border-radius:18px;
-padding:22px;
-min-height:190px;
-box-shadow:0 12px 30px rgba(0,0,0,.13);
-transition:.2s;
-}
-
-.card:hover{
-transform:translateY(-3px);
-border-color:#365979;
-}
-
-.card h3{
-margin:8px 0;
-font-size:20px;
-line-height:1.25;
-}
-
-.card p{
-color:var(--muted);
-margin:0 0 18px;
-}
-
-.card a{
-display:inline-block;
-color:var(--accent);
-text-decoration:none;
-font-weight:800;
-}
-
-.badge{
-display:inline-block;
-font-size:11px;
-font-weight:900;
-padding:4px 8px;
-border-radius:999px;
-color:#071321;
-background:var(--accent);
-}
-
-.popular{
-border:1px solid rgba(240,200,115,.28);
-background:rgba(217,164,65,.05);
-border-radius:22px;
-padding:24px;
-}
-
-.popular-grid{
-display:grid;
-grid-template-columns:repeat(5,1fr);
-gap:12px;
-}
-
-.popular-item{
-display:block;
-text-decoration:none;
-border:1px solid var(--line);
-background:#0c2136;
-border-radius:14px;
-padding:16px;
-transition:.2s;
-}
-
-.popular-item:hover{
-transform:translateY(-2px);
-border-color:var(--accent2);
-}
-
-.popular-item strong{
-display:block;
-margin-bottom:5px;
-}
-
-.popular-item span{
-color:var(--muted);
-font-size:13px;
-}
-
-.about{
-margin:40px 0;
-border:1px solid var(--line);
-background:#0c2136;
-border-radius:18px;
-padding:24px;
-}
-
-.about h2{
-margin-top:0;
-}
-
-.about p{
-color:var(--muted);
-}
-
-.about a{
-color:var(--accent);
-font-weight:800;
-text-decoration:none;
-}
-
-.trust-grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:12px;
-margin-top:18px;
-}
-
-.trust-link{
-display:block;
-text-decoration:none;
-border:1px solid var(--line);
-background:#0a1c2e;
-padding:16px;
-border-radius:14px;
-}
-
-.trust-link strong{
-display:block;
-color:var(--white);
-margin-bottom:4px;
-}
-
-.trust-link span{
-color:var(--muted);
-font-size:13px;
-}
-
-.empty{
-display:none;
-text-align:center;
-border:1px dashed var(--line);
-padding:22px;
-border-radius:14px;
-color:var(--muted);
-margin-top:18px;
-}
-
-footer{
-margin-top:50px;
-padding:30px 0;
-border-top:1px solid rgba(255,255,255,.08);
-color:var(--muted);
-text-align:center;
-}
-
-footer a{
-color:var(--muted);
-text-decoration:none;
-}
-
-footer a:hover{
-color:var(--accent);
-}
-
-@media(max-width:900px){
-
-.tools-grid{
-grid-template-columns:repeat(2,1fr);
-}
-
-.popular-grid{
-grid-template-columns:repeat(2,1fr);
-}
-
-.trust-grid{
-grid-template-columns:repeat(2,1fr);
-}
-
-}
-
-@media(max-width:600px){
-
-.wrap{
-width:min(100% - 22px,1180px);
-}
-
-.hero{
-padding:48px 0 30px;
-}
-
-.hero h1{
-letter-spacing:-1px;
-}
-
-.hero-text{
-font-size:16px;
-}
-
-.tools-grid,
-.popular-grid,
-.trust-grid{
-grid-template-columns:1fr;
-}
-
-.nav-tag{
-display:none;
-}
-
-.section{
-padding:26px 0;
-}
-
-.card{
-min-height:auto;
-}
-
-}
-
+:root{color-scheme:dark;--bg:#071321;--panel:#102842;--line:#29435e;--text:#f5f7fa;--muted:#bfccd7;--accent:#f0c873;--accent2:#d9a441;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at top right,#102d4c 0,transparent 35%),linear-gradient(180deg,var(--bg),#081725 55%,#06101b);color:var(--text);line-height:1.65}
+a{color:inherit}
+.wrap{width:min(1180px,calc(100% - 32px));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;top:-80px;left:12px;padding:10px 16px;background:#fff;color:#071321;border-radius:8px;z-index:100}
+.skip-link:focus{top:12px}
+[hidden]{display:none!important}
+a:focus-visible,input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{border-bottom:1px solid rgba(255,255,255,.09);background:rgba(7,19,33,.96);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:26px;font-weight:900;text-decoration:none;letter-spacing:-1px;color:var(--white)}
+.main-nav{display:flex;align-items:center;justify-content:flex-end;gap:17px;font-size:14px}
+.main-nav a{text-decoration:none;color:var(--muted)}.main-nav a:hover{color:var(--accent)}
+.hero{padding:72px 0 40px;text-align:center}.eyebrow{margin:0 0 12px;font-size:13px;font-weight:900;letter-spacing:.12em;color:var(--accent)}
+.hero h1{margin:0 auto 14px;max-width:900px;font-size:clamp(36px,6vw,64px);line-height:1.07;letter-spacing:-2px}
+.hero-text{max-width:800px;margin:0 auto;color:var(--muted);font-size:18px}
+.search-box{max-width:760px;margin:30px auto 0;position:relative}
+.search-box input{width:100%;border:1px solid var(--line);background:#0d2238;color:var(--white);border-radius:16px;padding:18px 52px 18px 18px;font-size:16px;outline:none}
+.search-box input:focus{border-color:var(--accent2)}
+.search-icon{position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px;pointer-events:none;color:var(--muted)}
+.search-note{color:var(--muted);font-size:13px;margin:10px 0 0}.search-count{color:var(--accent);font-size:14px;min-height:20px;margin:8px 0 0}
+.category-nav{padding:12px 0 30px}.category-nav h2{margin:0 0 18px}
+.category-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.category-link{display:block;padding:15px;border:1px solid var(--line);background:rgba(16,40,66,.72);border-radius:14px;text-decoration:none;transition:transform .2s,border-color .2s}
+.category-link:hover{transform:translateY(-2px);border-color:var(--accent2)}
+.category-link strong{display:block;margin-bottom:2px}.category-link span{font-size:13px;color:var(--muted)}
+.section{padding:29px 0;scroll-margin-top:84px}.section-head{margin-bottom:20px}.section-head h2{margin:0 0 4px;font-size:28px}.section-head p{margin:0;color:var(--muted)}
+.tools-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{position:relative;border:1px solid var(--line);background:linear-gradient(145deg,rgba(16,40,66,.96),rgba(10,28,47,.96));border-radius:18px;padding:22px;min-height:190px;box-shadow:0 12px 30px rgba(0,0,0,.13);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:#456887}.card h3{margin:8px 0;font-size:20px;line-height:1.3}.card p{color:var(--muted);margin:0 0 18px}.card a{display:inline-block;color:var(--accent);text-decoration:none;font-weight:800}.card a:hover{text-decoration:underline}
+.badge{display:inline-block;font-size:11px;font-weight:900;padding:4px 8px;border-radius:999px;color:#071321;background:var(--accent)}
+.popular{border:1px solid rgba(240,200,115,.28);background:rgba(217,164,65,.05);border-radius:22px;padding:24px}
+.popular-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.popular-item{display:block;text-decoration:none;border:1px solid var(--line);background:#0c2136;border-radius:14px;padding:16px;transition:transform .2s,border-color .2s}
+.popular-item:hover{transform:translateY(-2px);border-color:var(--accent2)}.popular-item strong{display:block;margin-bottom:5px}.popular-item span{color:var(--muted);font-size:13px}
+.info-panel,.about{margin:30px 0;border:1px solid var(--line);background:#0c2136;border-radius:18px;padding:26px}
+.info-panel h2,.about h2{margin:0 0 12px}.info-panel p,.about p{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.step,.example{background:#0a1c2e;border:1px solid var(--line);border-radius:14px;padding:18px}
+.step h3,.example h3{font-size:17px;margin:0 0 8px;color:var(--text)}.step p,.example p{margin:0;color:var(--muted)}
+.examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.formula{display:block;color:var(--accent);font-weight:700;margin:8px 0}
+.faq-item{border-top:1px solid var(--line);padding:14px 0}.faq-item h3{margin:0 0 7px;font-size:17px}.faq-item p{margin:0}
+.notice{border-left:3px solid var(--accent2);padding:13px 17px;background:rgba(240,200,115,.07);border-radius:0 10px 10px 0}
+.notice p{margin:0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.trust-link{display:block;text-decoration:none;border:1px solid var(--line);background:#0a1c2e;padding:16px;border-radius:14px}.trust-link:hover{border-color:var(--accent2)}
+.trust-link strong{display:block;color:var(--white);margin-bottom:4px}.trust-link span{color:var(--muted);font-size:13px}
+.empty{max-width:760px;text-align:center;border:1px dashed var(--line);padding:22px;border-radius:14px;color:var(--muted);margin:15px auto 0}
+.empty a{color:var(--accent)}
+footer{margin-top:50px;padding:30px 0;border-top:1px solid rgba(255,255,255,.08);color:var(--muted);text-align:center}
+footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--accent)}
+@media(max-width:900px){.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.popular-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.examples{grid-template-columns:1fr}}
+@media(max-width:600px){.wrap{width:min(calc(100% - 22px),1180px)}.hero{padding:48px 0 30px}.hero h1{letter-spacing:-1px}.hero-text{font-size:16px}.tools-grid,.popular-grid,.trust-grid,.steps{grid-template-columns:1fr}.main-nav{gap:11px;font-size:13px}.main-nav a:nth-child(2){display:none}.section{padding:26px 0}.card{min-height:auto}.popular,.info-panel,.about{padding:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.category-link,.popular-item,.card{transition:none}.category-link:hover,.popular-item:hover,.card:hover{transform:none}}
 </style>
 
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"WebSite",
-  "name":"Araclio",
-  "url":"https://araclio.com/",
-  "description":"Finans, maaş, vergi, yüzde, tarih, sağlık ve günlük işlemler için ücretsiz online hesaplama ve dönüştürme araçları.",
-  "inLanguage":"tr-TR",
-  "dateModified":"2026-11-27"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://araclio.com/#website",
+      "name": "Araclio",
+      "url": "https://araclio.com/",
+      "inLanguage": "tr-TR",
+      "description": "Ücretsiz online hesaplama ve dönüştürme araçları."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://araclio.com/#organization",
+      "name": "Araclio",
+      "url": "https://araclio.com/",
+      "email": "araclioiletisim@gmail.com"
+    }
+  ]
 }
 </script>
-
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Organization",
-  "name":"Araclio",
-  "url":"https://araclio.com/",
-  "email":"araclioiletisim@gmail.com"
-}
-</script>
-
 </head>
-
 <body>
-
+<a class="skip-link" href="#ana-icerik">Ana içeriğe geç</a>
 <header>
-
-<div class="wrap nav">
-
-<a class="brand" href="/">
-Araclio
-</a>
-
-<span class="nav-tag">
-ÜCRETSİZ HESAPLAMA ARAÇLARI
-</span>
-
-</div>
-
+  <div class="wrap nav">
+    <a class="brand" href="/" aria-label="Araclio ana sayfa">Araclio</a>
+    <nav class="main-nav" aria-label="Üst menü">
+      <a href="#kategoriler">Araçlar</a>
+      <a href="/hakkimizda.html">Hakkımızda</a>
+      <a href="/iletisim.html">İletişim</a>
+      <a href="/en/" lang="en">English</a>
+    </nav>
+  </div>
 </header>
-
-<main class="wrap">
-
-<section class="hero">
-
-<p class="eyebrow">
-PRATİK ARAÇLAR • ÜCRETSİZ • ÜYELİKSİZ
-</p>
-
-<h1>Online hesaplamalar artık daha kolay.</h1>
-
-<p class="hero-text">
-Finans, maaş, vergi, yüzde, kira, kargo, tarih,
-sağlık, teknik hesaplamalar ve birim dönüşümleri için
-ücretsiz online araçları tek yerde kullanın.
-</p>
-
-<div class="search-box">
-
-<input
-id="toolSearch"
-type="search"
-placeholder="Hangi aracı arıyorsunuz?"
-autocomplete="off"
-aria-label="Araç ara"
->
-
-<span class="search-icon">
-⌕
-</span>
-
-</div>
-
-<div class="search-note">
-Örn: yüzde, desi, KDV, maaş, kredi, kira,
-tazminat, tarih, metrekare, IBAN...
-</div>
-
-</section>
-
-<section class="category-nav">
-
-<h2>Araç Kategorileri</h2>
-
-<div class="category-links">
-
-<a class="category-link" href="#maas">
-<strong>💼 Maaş, SGK &amp; Çalışma</strong>
-<span>Maaş, tazminat ve çalışma hayatı</span>
-</a>
-
-<a class="category-link" href="#finans">
-<strong>₺ Finans &amp; Ticaret</strong>
-<span>Kâr, kredi, vergi ve faiz</span>
-</a>
-
-<a class="category-link" href="#oran">
-<strong>% Yüzde &amp; Oran</strong>
-<span>Yüzde ve oran hesaplamaları</span>
-</a>
-
-<a class="category-link" href="#tarih">
-<strong>▣ Tarih &amp; Zaman</strong>
-<span>Gün, yaş ve tarih işlemleri</span>
-</a>
-
-<a class="category-link" href="#konut">
-<strong>⌂ Konut &amp; Gayrimenkul</strong>
-<span>Kira ve tapu hesapları</span>
-</a>
-
-<a class="category-link" href="#donusum">
-<strong>↔️ Ölçü &amp; Dönüşüm</strong>
-<span>Birim dönüştürme araçları</span>
-</a>
-
-<a class="category-link" href="#saglik">
-<strong>♥️ Sağlık &amp; Yaşam</strong>
-<span>Genel yaşam hesaplamaları</span>
-</a>
-
-<a class="category-link" href="#teknik">
-<strong>✓ Günlük &amp; Teknik</strong>
-<span>Kargo, metin ve teknik araçlar</span>
-</a>
-
-</div>
-
-</section>
-
-<section class="section">
-
-<div class="popular">
-
-<div class="section-head">
-
-<h2>Öne Çıkan Araçlar</h2>
-
-<p>
-Sık kullanılan hesaplamalara hızlıca ulaşın.
-</p>
-
-</div>
-
-<div class="popular-grid">
-
-<a class="popular-item" href="/yuzde-hesaplama.html">
-<strong>% Yüzde Hesaplama</strong>
-<span>Yüzde ve oran işlemleri.</span>
-</a>
-
-<a class="popular-item" href="/desi-hesaplama.html">
-<strong>📦 Desi Hesaplama</strong>
-<span>Paket ölçülerinden hacimsel değer hesaplayın.</span>
-</a>
-
-<a class="popular-item" href="/kar-marji-hesaplama.html">
-<strong>₺ Kâr Marjı Hesaplama</strong>
-<span>Kâr, marj ve maliyet oranlarını inceleyin.</span>
-</a>
-
-<a class="popular-item" href="/kredi-hesaplama.html">
-<strong>₺ Kredi Hesaplama</strong>
-<span>Faiz ve vadeye göre taksit hesaplayın.</span>
-</a>
-
-<a class="popular-item" href="/metrekare-hesaplama.html">
-<strong>📐 Metrekare Hesaplama</strong>
-<span>Alanı m² olarak hesaplayın.</span>
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="section" id="finans">
-
-<div class="section-head">
-
-<h2>💰 Finans ve Ticaret</h2>
-
-<p>
-Kâr, satış, vergi, kredi, faiz ve maliyet hesaplamaları.
-</p>
-
-</div>
-
-<div class="tools-grid">
-
-<article
-class="card tool-card"
-data-search="gelir vergisi hesaplama 2026 vergi dilimi"
->
-
-<span class="badge">2026</span>
-
-<h3>Gelir Vergisi Hesaplama</h3>
-
-<p>
-Ücret ve genel gelir tarifesine göre tahmini gelir vergisini hesaplayın.
-</p>
-
-<a href="/gelir-vergisi-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="e ticaret kar hesaplama komisyon kargo reklam iade"
->
-
-<span class="badge">Ticaret</span>
-
-<h3>E-Ticaret Kâr Hesaplama</h3>
-
-<p>
-Ürün maliyeti, komisyon, kargo, reklam ve diğer giderlerden sipariş kârlılığını hesaplayın.
-</p>
-
-<a href="/e-ticaret-kar-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="kar marjı kar oranı markup maliyet satış"
->
-
-<span class="badge">Öne Çıkan</span>
-
-<h3>Kâr Marjı Hesaplama</h3>
-
-<p>
-Maliyet ve satış fiyatından kâr, maliyet üzeri oran ve kâr marjını hesaplayın.
-</p>
-
-<a href="/kar-marji-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="kar zarar işletme gelir gider dönem"
->
-
-<h3>Kâr / Zarar Hesaplama</h3>
-
-<p>
-Toplam gelir, ürün veya hizmet maliyeti ve diğer giderlerden dönemsel kâr veya zararı hesaplayın.
-</p>
-
-<a href="/kar-zarar-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="kredi hesaplama faiz taksit"
->
-
-<span class="badge">Finans</span>
-
-<h3>Kredi Hesaplama</h3>
-
-<p>
-Kredi tutarı, aylık faiz ve vadeye göre taksit ve toplam ödeme hesabı yapın.
-</p>
-
-<a href="/kredi-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="bileşik faiz hesaplama yatırım efektif yıllık getiri"
->
-
-<h3>Bileşik Faiz Hesaplama</h3>
-
-<p>
-Anapara, faiz, bileşikleşme sıklığı ve katkılarla gelecekteki değeri hesaplayın.
-</p>
-
-<a href="/bilesik-faiz-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="mevduat faizi hesaplama stopaj getiri"
->
-
-<h3>Mevduat Faizi Hesaplama</h3>
-
-<p>
-Anapara, faiz, gün ve stopaj oranından tahmini net mevduat getirisini hesaplayın.
-</p>
-
-<a href="/mevduat-faizi-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="kredi kartı asgari ödeme hesaplama 2026"
->
-
-<h3>Kredi Kartı Asgari Ödeme</h3>
-
-<p>
-Kredi kartı dönem borcuna göre tahmini asgari ödeme tutarını hesaplayın.
-</p>
-
-<a href="/kredi-karti-asgari-odeme-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="vade farkı hesaplama peşin vadeli fiyat"
->
-
-<h3>Vade Farkı Hesaplama</h3>
-
-<p>
-Peşin fiyat ve vade farkı oranından vadeli satış tutarını karşılaştırın.
-</p>
-
-<a href="/vade-farki-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="komisyon hesaplama kesinti net ters komisyon"
->
-
-<h3>Komisyon Hesaplama</h3>
-
-<p>
-Yüzdesel ve sabit kesintilerden net tutarı veya hedef netten gerekli brüt tutarı hesaplayın.
-</p>
-
-<a href="/komisyon-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="iskonto hesaplama ardışık indirim ticari"
->
-
-<h3>İskonto Hesaplama</h3>
-
-<p>
-Tek veya ardışık iskonto oranlarının net fiyat üzerindeki etkisini hesaplayın.
-</p>
-
-<a href="/iskonto-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="birim fiyat paket karşılaştırma kg litre adet metre"
->
-
-<h3>Birim Fiyat Hesaplama</h3>
-
-<p>
-Ürünlerin kilogram, litre, adet veya metre başına fiyatını karşılaştırın.
-</p>
-
-<a href="/birim-fiyat-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="kdv hesaplama dahil hariç vergi yüzde 1 10 20"
->
-
-<h3>KDV Hesaplama</h3>
-
-<p>
-KDV dahil veya hariç tutarı ve vergi miktarını hesaplayın.
-</p>
-
-<a href="/kdv-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="indirim hesaplama eski yeni fiyat yüzde"
->
-
-<h3>İndirim Hesaplama</h3>
-
-<p>
-İndirimli fiyatı, gerçekleşen indirim oranını veya eski fiyatı hesaplayın.
-</p>
-
-<a href="/indirim-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="zam hesaplama yüzde yeni eski tutar"
->
-
-<h3>Zam Hesaplama</h3>
-
-<p>
-Zam tutarını, yeni fiyatı veya hedef tutar için gerekli zam oranını hesaplayın.
-</p>
-
-<a href="/zam-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="basit taksit hesaplama bölme"
->
-
-<h3>Basit Taksit Hesaplama</h3>
-
-<p>
-Toplam tutarı seçtiğiniz taksit sayısına eşit olarak bölün.
-</p>
-
-<a href="/basit-taksit-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-</div>
-
-</section>
-
-<section class="section" id="maas">
-
-<div class="section-head">
-
-<h2>💼 Maaş, SGK ve Çalışma</h2>
-
-<p>
-Maaş, tazminat, sosyal güvenlik ve çalışma hayatına yönelik hesaplamalar.
-</p>
-
-</div>
-
-<div class="tools-grid">
-
-<article
-class="card tool-card"
-data-search="rapor parası 2026 sgk geçici iş göremezlik"
->
-
-<span class="badge">2026</span>
-
-<h3>Rapor Parası Hesaplama</h3>
-
-<p>
-Prim ve kazanç bilgileriyle tahmini geçici iş göremezlik ödeneğini hesaplayın.
-</p>
-
-<a href="/rapor-parasi-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="maaş vergi dilimi 2026 kümülatif matrah"
->
-
-<span class="badge">2026</span>
-
-<h3>Maaş Vergi Dilimi Hesaplama</h3>
-
-<p>
-Kümülatif ücret vergi matrahına göre tarife dilimini ve vergi hesabını inceleyin.
-</p>
-
-<a href="/maas-vergi-dilimi-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="netten brüte maaş hesaplama 2026"
->
-
-<span class="badge">2026</span>
-
-<h3>Netten Brüte Maaş Hesaplama</h3>
-
-<p>
-Hedef net maaşın tahmini brüt karşılığını hesaplayın.
-</p>
-
-<a href="/netten-brute-maas-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="asgari ücret 2026 net brüt günlük"
->
-
-<span class="badge">2026</span>
-
-<h3>Asgari Ücret Hesaplama</h3>
-
-<p>
-2026 net, brüt ve günlük asgari ücret bilgilerini inceleyin.
-</p>
-
-<a href="/asgari-ucret-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="fazla mesai ücreti 2026 çalışma fazla süre yüzde 50 25"
->
-
-<span class="badge">2026</span>
-
-<h3>Fazla Mesai Ücreti Hesaplama</h3>
-
-<p>
-%50 zamlı fazla çalışma veya %25 zamlı fazla sürelerle çalışma için brüt hak edişi hesaplayın.
-</p>
-
-<a href="/fazla-mesai-ucreti-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="emekli maaşı zam 2026 ssk bağkur memur"
->
-
-<span class="badge">2026</span>
-
-<h3>Emekli Maaşı Zam Hesaplama</h3>
-
-<p>
-SSK, Bağ-Kur ve memur emeklileri için Temmuz 2026 zam oranının matematiksel etkisini hesaplayın.
-</p>
-
-<a href="/emekli-maasi-zam-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="işsizlik maaşı 2026 işsizlik ödeneği prim"
->
-
-<span class="badge">2026</span>
-
-<h3>İşsizlik Maaşı Hesaplama</h3>
-
-<p>
-Prim ve kazanç bilgilerine göre tahmini işsizlik ödeneğini hesaplayın.
-</p>
-
-<a href="/issizlik-maasi-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="yıllık izin ücreti kullanılmayan izin"
->
-
-<h3>Yıllık İzin Ücreti Hesaplama</h3>
-
-<p>
-İş sözleşmesinin sona ermesinde kullanılmamış izin günlerinin brüt karşılığını hesaplayın.
-</p>
-
-<a href="/yillik-izin-ucreti-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="maaş zam hesaplama takvim yılı"
->
-
-<h3>Maaş Zam Hesaplama</h3>
-
-<p>
-Maaş artışını ve zam başlangıç ayına göre yıllık etkisini hesaplayın.
-</p>
-
-<a href="/maas-zam-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="brüt net maaş hesaplama 2026"
->
-
-<h3>Brüt Net Maaş Hesaplama</h3>
-
-<p>
-Brüt maaştan 2026 vergi ve prim parametreleriyle tahmini net maaşı hesaplayın.
-</p>
-
-<a href="/brut-net-maas-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="kıdem tazminatı hesaplama 2026"
->
-
-<h3>Kıdem Tazminatı Hesaplama</h3>
-
-<p>
-Ücret ve hizmet süresine göre tahmini kıdem tazminatını hesaplayın.
-</p>
-
-<a href="/kidem-tazminati-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="ihbar tazminatı hesaplama çalışma süresi"
->
-
-<h3>İhbar Tazminatı Hesaplama</h3>
-
-<p>
-Hizmet süresi ve giydirilmiş brüt ücrete göre tahmini ihbar tazminatını hesaplayın.
-</p>
-
-<a href="/ihbar-tazminati-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="saatlik günlük maaş hesaplama"
->
-
-<h3>Saatlik ve Günlük Maaş</h3>
-
-<p>
-Ücretinizi saatlik ve günlük tutarlara dönüştürün.
-</p>
-
-<a href="/saatlik-gunluk-maas-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-</div>
-
-</section>
-
-<section class="section" id="konut">
-
-<div class="section-head">
-
-<h2>🏠 Konut ve Gayrimenkul</h2>
-
-<p>
-Tapu, kira artışı ve işyeri kira stopajı hesaplamaları.
-</p>
-
-</div>
-
-<div class="tools-grid">
-
-<article
-class="card tool-card"
-data-search="tapu harcı hesaplama 2026 satış emlak vergisi alıcı satıcı"
->
-
-<span class="badge">2026</span>
-
-<h3>Tapu Harcı Hesaplama</h3>
-
-<p>
-Gerçek satış bedeli ve emlak vergisi değerinden harca esas tutarı ve alıcı-satıcı harçlarını hesaplayın.
-</p>
-
-<a href="/tapu-harci-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="kira artış hesaplama tüfe 2026"
->
-
-<h3>Kira Artış Hesaplama</h3>
-
-<p>
-Mevcut kira ve TÜFE on iki aylık ortalama değişim oranı sınırına göre kira artışını hesaplayın.
-</p>
-
-<a href="/kira-artis-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="kira stopajı 2026 işyeri net brüt kira"
->
-
-<span class="badge">2026</span>
-
-<h3>Kira Stopajı Hesaplama</h3>
-
-<p>
-İşyeri kirasında net veya brüt tutardan stopaj hesabı yapın.
-</p>
-
-<a href="/kira-stopaji-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-</div>
-
-</section>
-
-<section class="section" id="oran">
-
-<div class="section-head">
-
-<h2>% Yüzde ve Oran Araçları</h2>
-
-<p>
-Yüzde, değişim, oran, ortalama ve indirim hesaplamaları.
-</p>
-
-</div>
-
-<div class="tools-grid">
-
-<article
-class="card tool-card"
-data-search="yüzde hesaplama oran artış azalış"
->
-
-<span class="badge">Öne Çıkan</span>
-
-<h3>Yüzde Hesaplama</h3>
-
-<p>
-Bir sayının yüzdesini ve çeşitli yüzde işlemlerini hesaplayın.
-</p>
-
-<a href="/yuzde-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="yüzde değişim eski yeni değer artış düşüş"
->
-
-<h3>Yüzde Değişim</h3>
-
-<p>
-Eski ve yeni değer arasındaki yüzdesel değişimi hesaplayın.
-</p>
-
-<a href="/yuzde-degisim-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="oran orantı doğru ters orantı"
->
-
-<h3>Oran Orantı</h3>
-
-<p>
-Doğru ve ters orantı problemlerini hesaplayın.
-</p>
-
-<a href="/oran-oranti-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="ağırlıklı ortalama değer ağırlık"
->
-
-<h3>Ağırlıklı Ortalama</h3>
-
-<p>
-Değer ve ağırlıklardan ağırlıklı ortalamayı hesaplayın.
-</p>
-
-<a href="/agirlikli-ortalama-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-</div>
-
-</section>
-
-<section class="section" id="tarih">
-
-<div class="section-head">
-
-<h2>📅 Tarih ve Zaman</h2>
-
-<p>
-Yaş, iki tarih arası süre ve tarihe gün ekleme veya çıkarma araçları.
-</p>
-
-</div>
-
-<div class="tools-grid">
-
-<article
-class="card tool-card"
-data-search="yaş hesaplama doğum tarihi kaç yaşındayım"
->
-
-<h3>Yaş Hesaplama</h3>
-
-<p>
-Doğum tarihinden yaşınızı yıl, ay ve gün olarak hesaplayın.
-</p>
-
-<a href="/yas-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="iki tarih arası gün hafta süre"
->
-
-<h3>İki Tarih Arası Gün</h3>
-
-<p>
-İki takvim tarihi arasındaki gün ve hafta farkını hesaplayın.
-</p>
-
-<a href="/iki-tarih-arasi-gun-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="tarihe gün ekleme çıkarma kaç gün sonra önce"
->
-
-<h3>Tarihe Gün Ekleme / Çıkarma</h3>
-
-<p>
-Bir tarihten belirli sayıda takvim günü sonrasını veya öncesini bulun.
-</p>
-
-<a href="/tarihe-gun-ekleme-cikarma.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="zaman dönüştürücü saat dakika saniye"
->
-
-<h3>Zaman Dönüştürücü</h3>
-
-<p>
-Saat, dakika ve saniye birimleri arasında dönüşüm yapın.
-</p>
-
-<a href="/zaman-donusturucu.html">
-Dönüştür →
-</a>
-
-</article>
-
-</div>
-
-</section>
-
-<section class="section" id="teknik">
-
-<div class="section-head">
-
-<h2>🧰 Günlük ve Teknik Araçlar</h2>
-
-<p>
-Kargo, yol, fizik, alan, IBAN ve metin araçları.
-</p>
-
-</div>
-
-<div class="tools-grid">
-
-<article
-class="card tool-card"
-data-search="desi hesaplama kargo hacimsel ağırlık 3000 5000"
->
-
-<span class="badge">Öne Çıkan</span>
-
-<h3>Desi Hesaplama</h3>
-
-<p>
-Paket ölçülerinden seçilen hacim bölenine göre desi veya hacimsel değer hesaplayın.
-</p>
-
-<a href="/desi-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="yakıt tüketimi km litre yol masrafı"
->
-
-<h3>Yakıt Tüketimi ve Yol Masrafı</h3>
-
-<p>
-Mesafe ve yakıt bilgilerinden tüketim ve yol maliyetini hesaplayın.
-</p>
-
-<a href="/yakit-tuketimi-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="hız mesafe zaman hesaplama"
->
-
-<h3>Hız, Mesafe ve Zaman</h3>
-
-<p>
-Hız, yol ve süre arasındaki temel hesaplamaları yapın.
-</p>
-
-<a href="/hiz-mesafe-zaman-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="mekanik fizik kuvvet iş güç tork basınç"
->
-
-<h3>Mekanik Hesaplama</h3>
-
-<p>
-Kuvvet, iş, güç, tork ve basınç gibi temel mekanik hesaplamaları yapın.
-</p>
-
-<a href="/mekanik-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="metrekare m2 alan oda zemin duvar"
->
-
-<h3>Metrekare Hesaplama</h3>
-
-<p>
-Dikdörtgen alan, oda, zemin ve duvar ölçülerini metrekareye dönüştürün.
-</p>
-
-<a href="/metrekare-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="iban doğrulama türkiye mod 97"
->
-
-<h3>IBAN Doğrulama</h3>
-
-<p>
-Türkiye IBAN'ının biçimini, rezerv alanını ve MOD 97-10 kontrolünü doğrulayın.
-</p>
-
-<a href="/iban-dogrulama.html">
-Kontrol Et →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="kelime karakter satır paragraf sayacı"
->
-
-<h3>Kelime &amp; Karakter Sayacı</h3>
-
-<p>
-Kelime, karakter, boşluksuz karakter, satır ve paragraf sayısını öğrenin.
-</p>
-
-<a href="/kelime-karakter-sayaci.html">
-Say →
-</a>
-
-</article>
-
-</div>
-
-</section>
-
-<section class="section" id="saglik">
-
-<div class="section-head">
-
-<h2>♥️ Sağlık ve Yaşam</h2>
-
-<p>
-Genel bilgilendirme amaçlı vücut ve yaşam hesaplamaları.
-</p>
-
-</div>
-
-<div class="tools-grid">
-
-<article
-class="card tool-card"
-data-search="vücut kitle indeksi vki bmi boy kilo"
->
-
-<h3>Vücut Kitle İndeksi (VKİ)</h3>
-
-<p>
-Boy ve kilodan vücut kitle indeksinizi hesaplayın.
-</p>
-
-<a href="/vki-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="bazal metabolizma bmr kalori enerji"
->
-
-<h3>Bazal Metabolizma Hesaplama</h3>
-
-<p>
-Bazal metabolizma hızınızı ve tahmini günlük enerji ihtiyacınızı hesaplayın.
-</p>
-
-<a href="/bazal-metabolizma-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="yumurtlama ovulasyon tahmini dönem"
->
-
-<h3>Yumurtlama ve Ovulasyon</h3>
-
-<p>
-Döngü bilgilerinize göre tahmini yumurtlama dönemini hesaplayın.
-</p>
-
-<a href="/yumurtlama-ovulasyon-hesaplama.html">
-Hesapla →
-</a>
-
-</article>
-
-</div>
-
-</section>
-
-<section class="section" id="donusum">
-
-<div class="section-head">
-
-<h2>📐 Ölçü ve Dönüşüm</h2>
-
-<p>
-Günlük ve teknik ölçü birimlerini birbirine dönüştürün.
-</p>
-
-</div>
-
-<div class="tools-grid">
-
-<article
-class="card tool-card"
-data-search="güç dönüştürücü watt kilowatt hp"
->
-
-<h3>Güç Dönüştürücü</h3>
-
-<p>
-Watt, kilowatt ve diğer güç birimleri arasında dönüşüm yapın.
-</p>
-
-<a href="/guc-donusturucu.html">
-Dönüştür →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="enerji dönüştürücü joule kilojoule"
->
-
-<h3>Enerji Dönüştürücü</h3>
-
-<p>
-Enerji birimleri arasında dönüşüm yapın.
-</p>
-
-<a href="/enerji-donusturucu.html">
-Dönüştür →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="hacim dönüştürücü litre ml"
->
-
-<h3>Hacim Dönüştürücü</h3>
-
-<p>
-Litre, mililitre ve diğer hacim birimleri arasında dönüşüm yapın.
-</p>
-
-<a href="/hacim-donusturucu.html">
-Dönüştür →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="alan dönüştürücü metrekare"
->
-
-<h3>Alan Dönüştürücü</h3>
-
-<p>
-Alan ölçü birimlerini birbirine dönüştürün.
-</p>
-
-<a href="/alan-donusturucu.html">
-Dönüştür →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="ağırlık dönüştürücü kg gram ton"
->
-
-<h3>Ağırlık Dönüştürücü</h3>
-
-<p>
-Kilogram, gram ve diğer ağırlık birimleri arasında dönüşüm yapın.
-</p>
-
-<a href="/agirlik-donusturucu.html">
-Dönüştür →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="sıcaklık dönüştürücü celsius fahrenheit kelvin"
->
-
-<h3>Sıcaklık Dönüştürücü</h3>
-
-<p>
-Celsius, Fahrenheit ve Kelvin arasında dönüşüm yapın.
-</p>
-
-<a href="/sicaklik-donusturucu.html">
-Dönüştür →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="uzunluk dönüştürücü cm metre kilometre"
->
-
-<h3>Uzunluk Dönüştürücü</h3>
-
-<p>
-Uzunluk birimleri arasında dönüşüm yapın.
-</p>
-
-<a href="/uzunluk-donusturucu.html">
-Dönüştür →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="veri boyutu dönüştürücü mb gb tb bit byte"
->
-
-<h3>Veri Boyutu Dönüştürücü</h3>
-
-<p>
-SI ve IEC veri boyutu birimleri arasında dönüşüm yapın.
-</p>
-
-<a href="/veri-boyutu-donusturucu.html">
-Dönüştür →
-</a>
-
-</article>
-
-</div>
-
-</section>
-
-<section class="section">
-
-<div class="section-head">
-
-<h2>English Tools</h2>
-
-<p>
-Araclio'nun İngilizce araçlarına erişin.
-</p>
-
-</div>
-
-<div class="tools-grid">
-
-<article
-class="card tool-card"
-data-search="english percentage calculator"
->
-
-<span class="badge">English</span>
-
-<h3>Percentage Calculator</h3>
-
-<p>
-Calculate common percentage operations in English.
-</p>
-
-<a href="/en/percentage-calculator.html">
-Open Tool →
-</a>
-
-</article>
-
-<article
-class="card tool-card"
-data-search="english character word counter"
->
-
-<span class="badge">English</span>
-
-<h3>Character Counter</h3>
-
-<p>
-Count characters and words in your text.
-</p>
-
-<a href="/en/character-counter.html">
-Open Tool →
-</a>
-
-</article>
-
-</div>
-
-</section>
-
-<div id="emptyState" class="empty">
-
-Bu aramaya uygun araç bulunamadı.
-
-<br>
-
-Başka bir kelimeyle tekrar arayabilirsiniz.
-
-</div>
-
-<section class="about">
-
-<h2>Araclio Nedir?</h2>
-
-<p>
-Araclio; günlük hesaplamaları daha hızlı ve anlaşılır
-hale getirmek amacıyla hazırlanmış ücretsiz online
-hesaplama ve dönüştürme araçları sunar.
-</p>
-
-<p>
-Finans ve ticaret işlemlerinden maaş ve çalışma hayatına,
-tarih hesaplarından kargo, teknik hesaplamalar ve birim
-dönüşümlerine kadar farklı ihtiyaçlar için araçlar bulunur.
-</p>
-
-<p>
-Araçların temel özelliklerini kullanmak için üyelik veya
-hesap oluşturmanız gerekmez.
-</p>
-
-<p>
-Hesaplama sayfalarında yalnızca sonuç vermek yerine,
-kullanılan formüller, örnekler, önemli sınırlamalar ve
-ilgili durumlarda güncel mevzuat bilgileri de açıklanmaktadır.
-</p>
-
-<p>
-Finansal, hukuki, vergi, SGK ve sağlık alanındaki sonuçlar
-genel bilgilendirme veya tahmin niteliğindedir.
-Resmî işlem veya önemli bir karar öncesinde ilgili kurumun
-güncel kayıt ve kuralları esas alınmalıdır.
-</p>
-
-<p>
-<strong>Son güncelleme: Kasım 2026</strong>
-</p>
-
-<div class="trust-grid">
-
-<a class="trust-link" href="/hakkimizda.html">
-
-<strong>Hakkımızda</strong>
-
-<span>
-Araclio'nun amacı ve sunduğu hizmetler.
-</span>
-
-</a>
-
-<a class="trust-link" href="/iletisim.html">
-
-<strong>İletişim</strong>
-
-<span>
-Görüş, öneri ve hata bildirimleri.
-</span>
-
-</a>
-
-<a class="trust-link" href="/gizlilik-politikasi.html">
-
-<strong>Gizlilik Politikası</strong>
-
-<span>
-Çerezler, reklamlar ve gizlilik bilgileri.
-</span>
-
-</a>
-
-<a class="trust-link" href="/kullanim-kosullari.html">
-
-<strong>Kullanım Koşulları</strong>
-
-<span>
-Araçların ve sitenin kullanım şartları.
-</span>
-
-</a>
-
-</div>
-
-<p style="margin-top:22px;">
-
-<a href="/en/">
-English Version →
-</a>
-
-</p>
-
-</section>
-
+<main class="wrap" id="ana-icerik">
+  <section class="hero" aria-labelledby="baslik">
+    <p class="eyebrow">PRATİK ARAÇLAR · ÜCRETSİZ · ÜYELİKSİZ</p>
+    <h1 id="baslik">Online hesaplamalar artık daha kolay.</h1>
+    <p class="hero-text">Finans, maaş, vergi, yüzde, kira, kargo, tarih, sağlık, teknik hesaplamalar ve birim dönüşümleri için ücretsiz online araçlara tek yerden ulaşın. İhtiyacınız olan hesabı seçin, bilgileri girin ve sonucu inceleyin.</p>
+    <div class="search-box">
+      <label class="sr-only" for="toolSearch">Hesaplama araçlarında ara</label>
+      <input id="toolSearch" type="search" placeholder="Hangi aracı arıyorsunuz?" autocomplete="off" aria-controls="araclar" aria-describedby="searchHelp" spellcheck="false">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+    </div>
+    <p class="search-note" id="searchHelp">Örn: yüzde, desi, KDV, maaş, kredi, kira, tazminat, tarih, metrekare, IBAN.</p>
+    <p class="search-count" id="searchCount" role="status" aria-live="polite"></p>
+    <div id="emptyState" class="empty" hidden>Bu aramaya uygun araç bulunamadı. Başka bir kelime deneyin veya <a href="/iletisim.html">yeni araç önerin</a>.</div>
+  </section>
+  <nav class="category-nav" id="kategoriler" aria-label="Araç kategorileri">
+    <h2>Araç Kategorileri</h2>
+    <div class="category-links">
+      <a class="category-link" href="#maas"><strong>💼 Maaş, SGK ve Çalışma</strong><span>Maaş ve çalışma hayatı</span></a>
+      <a class="category-link" href="#finans"><strong>₺ Finans ve Ticaret</strong><span>Kâr, kredi, vergi ve faiz</span></a>
+      <a class="category-link" href="#oran"><strong>% Yüzde ve Oran</strong><span>Yüzde ve oran işlemleri</span></a>
+      <a class="category-link" href="#tarih"><strong>▣ Tarih ve Zaman</strong><span>Gün, yaş ve tarih</span></a>
+      <a class="category-link" href="#konut"><strong>⌂ Konut ve Gayrimenkul</strong><span>Kira ve tapu hesabı</span></a>
+      <a class="category-link" href="#donusum"><strong>↔️ Ölçü ve Dönüşüm</strong><span>Birim dönüştürme</span></a>
+      <a class="category-link" href="#saglik"><strong>♥️ Sağlık ve Yaşam</strong><span>Genel yaşam hesapları</span></a>
+      <a class="category-link" href="#teknik"><strong>✓ Günlük ve Teknik</strong><span>Kargo, metin ve teknik</span></a>
+    </div>
+  </nav>
+
+  <section class="section" id="one-cikanlar" aria-labelledby="popular-title">
+    <div class="popular">
+      <div class="section-head">
+        <h2 id="popular-title">Öne Çıkan Araçlar</h2>
+        <p>Sık kullanılan hesaplamalara hızlıca ulaşın.</p>
+      </div>
+      <div class="popular-grid">
+        <a class="popular-item" href="/yuzde-hesaplama.html"><strong>% Yüzde Hesaplama</strong><span>Yüzde ve oran işlemleri.</span></a>
+        <a class="popular-item" href="/desi-hesaplama.html"><strong>📦 Desi Hesaplama</strong><span>Paket ölçülerinden hacimsel değer hesaplayın.</span></a>
+        <a class="popular-item" href="/kar-marji-hesaplama.html"><strong>₺ Kâr Marjı Hesaplama</strong><span>Kâr, marj ve maliyet oranlarını inceleyin.</span></a>
+        <a class="popular-item" href="/kredi-hesaplama.html"><strong>₺ Kredi Hesaplama</strong><span>Faiz ve vadeye göre taksit hesaplayın.</span></a>
+        <a class="popular-item" href="/metrekare-hesaplama.html"><strong>📐 Metrekare Hesaplama</strong><span>Alanı metrekare olarak hesaplayın.</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-panel" aria-labelledby="nasil-title">
+    <h2 id="nasil-title">Araclio nasıl kullanılır?</h2>
+    <p>Her hesaplama aracının kendine ait bir sayfası vardır. Bir araç seçtiğinizde ilgili alanları doldurabilir, sonucu görebilir ve sayfada yer alan açıklamalardan hesaplama yöntemini inceleyebilirsiniz.</p>
+    <div class="steps">
+      <div class="step"><h3>1. Aracınızı bulun</h3><p>Arama kutusuna hesaplama adını yazın veya aşağıdaki kategorilerden birini açın.</p></div>
+      <div class="step"><h3>2. Değerleri girin</h3><p>Örneğin bir satış fiyatı, paket ölçüsü veya tarih seçerek ilgili hesaplama alanlarını doldurun.</p></div>
+      <div class="step"><h3>3. Sonucu değerlendirin</h3><p>Sonucu ve varsa formül, örnek, varsayım ve sınırlama bilgilerini birlikte okuyun.</p></div>
+    </div>
+  </section>
+
+  <div id="araclar">
+  <section class="section tool-section" id="finans" data-tool-section aria-labelledby="title-finans">
+    <div class="section-head">
+      <h2 id="title-finans">💰 Finans ve Ticaret</h2>
+      <p>Kâr, satış, vergi, kredi, faiz ve maliyet hesaplamaları.</p>
+    </div>
+    <div class="tools-grid">
+      <article class="card tool-card" data-search="gelir vergisi hesaplama 2026 vergi dilimi">
+        <span class="badge">2026</span>
+        <h3>Gelir Vergisi Hesaplama</h3>
+        <p>Ücret ve genel gelir tarifesine göre tahmini gelir vergisini hesaplayın.</p>
+        <a href="/gelir-vergisi-hesaplama.html" aria-label="Gelir Vergisi Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="e ticaret kar hesaplama komisyon kargo reklam iade">
+        <span class="badge">Ticaret</span>
+        <h3>E-Ticaret Kâr Hesaplama</h3>
+        <p>Ürün maliyeti, komisyon, kargo, reklam ve diğer giderlerden sipariş kârlılığını hesaplayın.</p>
+        <a href="/e-ticaret-kar-hesaplama.html" aria-label="E-Ticaret Kâr Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="kar marjı kar oranı markup maliyet satış">
+        <span class="badge">Öne Çıkan</span>
+        <h3>Kâr Marjı Hesaplama</h3>
+        <p>Maliyet ve satış fiyatından kâr, maliyet üzeri oran ve kâr marjını hesaplayın.</p>
+        <a href="/kar-marji-hesaplama.html" aria-label="Kâr Marjı Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="kar zarar işletme gelir gider dönem">
+        <h3>Kâr / Zarar Hesaplama</h3>
+        <p>Toplam gelir, ürün veya hizmet maliyeti ve diğer giderlerden dönemsel kâr veya zararı hesaplayın.</p>
+        <a href="/kar-zarar-hesaplama.html" aria-label="Kâr / Zarar Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="kredi hesaplama faiz taksit">
+        <span class="badge">Finans</span>
+        <h3>Kredi Hesaplama</h3>
+        <p>Kredi tutarı, aylık faiz ve vadeye göre taksit ve toplam ödeme hesabı yapın.</p>
+        <a href="/kredi-hesaplama.html" aria-label="Kredi Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="bileşik faiz hesaplama yatırım efektif yıllık getiri">
+        <h3>Bileşik Faiz Hesaplama</h3>
+        <p>Anapara, faiz, bileşikleşme sıklığı ve katkılarla gelecekteki değeri hesaplayın.</p>
+        <a href="/bilesik-faiz-hesaplama.html" aria-label="Bileşik Faiz Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="mevduat faizi hesaplama stopaj getiri">
+        <h3>Mevduat Faizi Hesaplama</h3>
+        <p>Anapara, faiz, gün ve stopaj oranından tahmini net mevduat getirisini hesaplayın.</p>
+        <a href="/mevduat-faizi-hesaplama.html" aria-label="Mevduat Faizi Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="kredi kartı asgari ödeme hesaplama 2026">
+        <h3>Kredi Kartı Asgari Ödeme</h3>
+        <p>Kredi kartı dönem borcuna göre tahmini asgari ödeme tutarını hesaplayın.</p>
+        <a href="/kredi-karti-asgari-odeme-hesaplama.html" aria-label="Kredi Kartı Asgari Ödeme aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="vade farkı hesaplama peşin vadeli fiyat">
+        <h3>Vade Farkı Hesaplama</h3>
+        <p>Peşin fiyat ve vade farkı oranından vadeli satış tutarını karşılaştırın.</p>
+        <a href="/vade-farki-hesaplama.html" aria-label="Vade Farkı Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="komisyon hesaplama kesinti net ters komisyon">
+        <h3>Komisyon Hesaplama</h3>
+        <p>Yüzdesel ve sabit kesintilerden net tutarı veya hedef netten gerekli brüt tutarı hesaplayın.</p>
+        <a href="/komisyon-hesaplama.html" aria-label="Komisyon Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="iskonto hesaplama ardışık indirim ticari">
+        <h3>İskonto Hesaplama</h3>
+        <p>Tek veya ardışık iskonto oranlarının net fiyat üzerindeki etkisini hesaplayın.</p>
+        <a href="/iskonto-hesaplama.html" aria-label="İskonto Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="birim fiyat paket karşılaştırma kg litre adet metre">
+        <h3>Birim Fiyat Hesaplama</h3>
+        <p>Ürünlerin kilogram, litre, adet veya metre başına fiyatını karşılaştırın.</p>
+        <a href="/birim-fiyat-hesaplama.html" aria-label="Birim Fiyat Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="kdv hesaplama dahil hariç vergi yüzde">
+        <h3>KDV Hesaplama</h3>
+        <p>KDV dahil veya hariç tutarı ve vergi miktarını hesaplayın.</p>
+        <a href="/kdv-hesaplama.html" aria-label="KDV Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="indirim hesaplama eski yeni fiyat yüzde">
+        <h3>İndirim Hesaplama</h3>
+        <p>İndirimli fiyatı, gerçekleşen indirim oranını veya eski fiyatı hesaplayın.</p>
+        <a href="/indirim-hesaplama.html" aria-label="İndirim Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="zam hesaplama yüzde yeni eski tutar">
+        <h3>Zam Hesaplama</h3>
+        <p>Zam tutarını, yeni fiyatı veya hedef tutar için gerekli zam oranını hesaplayın.</p>
+        <a href="/zam-hesaplama.html" aria-label="Zam Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="basit taksit hesaplama bölme">
+        <h3>Basit Taksit Hesaplama</h3>
+        <p>Toplam tutarı seçtiğiniz taksit sayısına eşit olarak bölün.</p>
+        <a href="/basit-taksit-hesaplama.html" aria-label="Basit Taksit Hesaplama aracını aç">Hesapla →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section tool-section" id="maas" data-tool-section aria-labelledby="title-maas">
+    <div class="section-head">
+      <h2 id="title-maas">💼 Maaş, SGK ve Çalışma</h2>
+      <p>Maaş, tazminat, sosyal güvenlik ve çalışma hayatına yönelik hesaplamalar.</p>
+    </div>
+    <div class="tools-grid">
+      <article class="card tool-card" data-search="rapor parası sgk geçici iş göremezlik">
+        <span class="badge">2026</span>
+        <h3>Rapor Parası Hesaplama</h3>
+        <p>Prim ve kazanç bilgileriyle tahmini geçici iş göremezlik ödeneğini hesaplayın.</p>
+        <a href="/rapor-parasi-hesaplama.html" aria-label="Rapor Parası Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="maaş vergi dilimi 2026 kümülatif matrah">
+        <span class="badge">2026</span>
+        <h3>Maaş Vergi Dilimi Hesaplama</h3>
+        <p>Kümülatif ücret vergi matrahına göre tarife dilimini ve vergi hesabını inceleyin.</p>
+        <a href="/maas-vergi-dilimi-hesaplama.html" aria-label="Maaş Vergi Dilimi Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="netten brüte maaş hesaplama">
+        <span class="badge">2026</span>
+        <h3>Netten Brüte Maaş Hesaplama</h3>
+        <p>Hedef net maaşın tahmini brüt karşılığını hesaplayın.</p>
+        <a href="/netten-brute-maas-hesaplama.html" aria-label="Netten Brüte Maaş Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="asgari ücret 2026 net brüt günlük">
+        <span class="badge">2026</span>
+        <h3>Asgari Ücret Hesaplama</h3>
+        <p>2026 net, brüt ve günlük asgari ücret bilgilerini inceleyin.</p>
+        <a href="/asgari-ucret-hesaplama.html" aria-label="Asgari Ücret Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="fazla mesai ücreti 2026 çalışma fazla süre">
+        <span class="badge">2026</span>
+        <h3>Fazla Mesai Ücreti Hesaplama</h3>
+        <p>%50 zamlı fazla çalışma veya %25 zamlı fazla sürelerle çalışma için brüt hak edişi hesaplayın.</p>
+        <a href="/fazla-mesai-ucreti-hesaplama.html" aria-label="Fazla Mesai Ücreti Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="emekli maaşı zam 2026 ssk bağkur memur">
+        <span class="badge">2026</span>
+        <h3>Emekli Maaşı Zam Hesaplama</h3>
+        <p>SSK, Bağ-Kur ve memur emeklileri için Temmuz 2026 zam oranının matematiksel etkisini hesaplayın.</p>
+        <a href="/emekli-maasi-zam-hesaplama.html" aria-label="Emekli Maaşı Zam Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="işsizlik maaşı 2026 işsizlik ödeneği prim">
+        <span class="badge">2026</span>
+        <h3>İşsizlik Maaşı Hesaplama</h3>
+        <p>Prim ve kazanç bilgilerine göre tahmini işsizlik ödeneğini hesaplayın.</p>
+        <a href="/issizlik-maasi-hesaplama.html" aria-label="İşsizlik Maaşı Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="yıllık izin ücreti kullanılmayan izin">
+        <h3>Yıllık İzin Ücreti Hesaplama</h3>
+        <p>İş sözleşmesinin sona ermesinde kullanılmamış izin günlerinin brüt karşılığını hesaplayın.</p>
+        <a href="/yillik-izin-ucreti-hesaplama.html" aria-label="Yıllık İzin Ücreti Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="maaş zam hesaplama takvim yılı">
+        <h3>Maaş Zam Hesaplama</h3>
+        <p>Maaş artışını ve zam başlangıç ayına göre yıllık etkisini hesaplayın.</p>
+        <a href="/maas-zam-hesaplama.html" aria-label="Maaş Zam Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="brüt net maaş hesaplama 2026">
+        <h3>Brüt Net Maaş Hesaplama</h3>
+        <p>Brüt maaştan 2026 vergi ve prim parametreleriyle tahmini net maaşı hesaplayın.</p>
+        <a href="/brut-net-maas-hesaplama.html" aria-label="Brüt Net Maaş Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="kıdem tazminatı hesaplama 2026">
+        <h3>Kıdem Tazminatı Hesaplama</h3>
+        <p>Ücret ve hizmet süresine göre tahmini kıdem tazminatını hesaplayın.</p>
+        <a href="/kidem-tazminati-hesaplama.html" aria-label="Kıdem Tazminatı Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="ihbar tazminatı hesaplama çalışma süresi">
+        <h3>İhbar Tazminatı Hesaplama</h3>
+        <p>Hizmet süresi ve giydirilmiş brüt ücrete göre tahmini ihbar tazminatını hesaplayın.</p>
+        <a href="/ihbar-tazminati-hesaplama.html" aria-label="İhbar Tazminatı Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="saatlik günlük maaş hesaplama">
+        <h3>Saatlik ve Günlük Maaş</h3>
+        <p>Ücretinizi saatlik ve günlük tutarlara dönüştürün.</p>
+        <a href="/saatlik-gunluk-maas-hesaplama.html" aria-label="Saatlik ve Günlük Maaş aracını aç">Hesapla →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section tool-section" id="konut" data-tool-section aria-labelledby="title-konut">
+    <div class="section-head">
+      <h2 id="title-konut">🏠 Konut ve Gayrimenkul</h2>
+      <p>Tapu, kira artışı ve işyeri kira stopajı hesaplamaları.</p>
+    </div>
+    <div class="tools-grid">
+      <article class="card tool-card" data-search="tapu harcı hesaplama satış alıcı satıcı">
+        <span class="badge">2026</span>
+        <h3>Tapu Harcı Hesaplama</h3>
+        <p>Gerçek satış bedeli ve emlak vergisi değerinden harca esas tutarı ve alıcı-satıcı harçlarını hesaplayın.</p>
+        <a href="/tapu-harci-hesaplama.html" aria-label="Tapu Harcı Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="kira artış hesaplama tüfe">
+        <h3>Kira Artış Hesaplama</h3>
+        <p>Mevcut kira ve TÜFE on iki aylık ortalama değişim oranı sınırına göre kira artışını hesaplayın.</p>
+        <a href="/kira-artis-hesaplama.html" aria-label="Kira Artış Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="kira stopajı işyeri net brüt kira">
+        <span class="badge">2026</span>
+        <h3>Kira Stopajı Hesaplama</h3>
+        <p>İşyeri kirasında net veya brüt tutardan stopaj hesabı yapın.</p>
+        <a href="/kira-stopaji-hesaplama.html" aria-label="Kira Stopajı Hesaplama aracını aç">Hesapla →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section tool-section" id="oran" data-tool-section aria-labelledby="title-oran">
+    <div class="section-head">
+      <h2 id="title-oran">% Yüzde ve Oran Araçları</h2>
+      <p>Yüzde, değişim, oran, ortalama ve indirim hesaplamaları.</p>
+    </div>
+    <div class="tools-grid">
+      <article class="card tool-card" data-search="yüzde hesaplama oran artış azalış">
+        <span class="badge">Öne Çıkan</span>
+        <h3>Yüzde Hesaplama</h3>
+        <p>Bir sayının yüzdesini ve çeşitli yüzde işlemlerini hesaplayın.</p>
+        <a href="/yuzde-hesaplama.html" aria-label="Yüzde Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="yüzde değişim eski yeni değer artış düşüş">
+        <h3>Yüzde Değişim</h3>
+        <p>Eski ve yeni değer arasındaki yüzdesel değişimi hesaplayın.</p>
+        <a href="/yuzde-degisim-hesaplama.html" aria-label="Yüzde Değişim aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="oran orantı doğru ters orantı">
+        <h3>Oran Orantı</h3>
+        <p>Doğru ve ters orantı problemlerini hesaplayın.</p>
+        <a href="/oran-oranti-hesaplama.html" aria-label="Oran Orantı aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="ağırlıklı ortalama değer ağırlık">
+        <h3>Ağırlıklı Ortalama</h3>
+        <p>Değer ve ağırlıklardan ağırlıklı ortalamayı hesaplayın.</p>
+        <a href="/agirlikli-ortalama-hesaplama.html" aria-label="Ağırlıklı Ortalama aracını aç">Hesapla →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section tool-section" id="tarih" data-tool-section aria-labelledby="title-tarih">
+    <div class="section-head">
+      <h2 id="title-tarih">📅 Tarih ve Zaman</h2>
+      <p>Yaş, iki tarih arası süre ve tarihe gün ekleme veya çıkarma araçları.</p>
+    </div>
+    <div class="tools-grid">
+      <article class="card tool-card" data-search="yaş hesaplama doğum tarihi kaç yaşındayım">
+        <h3>Yaş Hesaplama</h3>
+        <p>Doğum tarihinden yaşınızı yıl, ay ve gün olarak hesaplayın.</p>
+        <a href="/yas-hesaplama.html" aria-label="Yaş Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="iki tarih arası gün hafta süre">
+        <h3>İki Tarih Arası Gün</h3>
+        <p>İki takvim tarihi arasındaki gün ve hafta farkını hesaplayın.</p>
+        <a href="/iki-tarih-arasi-gun-hesaplama.html" aria-label="İki Tarih Arası Gün aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="tarihe gün ekleme çıkarma kaç gün sonra önce">
+        <h3>Tarihe Gün Ekleme / Çıkarma</h3>
+        <p>Bir tarihten belirli sayıda takvim günü sonrasını veya öncesini bulun.</p>
+        <a href="/tarihe-gun-ekleme-cikarma.html" aria-label="Tarihe Gün Ekleme / Çıkarma aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="zaman dönüştürücü saat dakika saniye">
+        <h3>Zaman Dönüştürücü</h3>
+        <p>Saat, dakika ve saniye birimleri arasında dönüşüm yapın.</p>
+        <a href="/zaman-donusturucu.html" aria-label="Zaman Dönüştürücü aracını aç">Dönüştür →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section tool-section" id="teknik" data-tool-section aria-labelledby="title-teknik">
+    <div class="section-head">
+      <h2 id="title-teknik">🧰 Günlük ve Teknik Araçlar</h2>
+      <p>Kargo, yol, fizik, alan, IBAN ve metin araçları.</p>
+    </div>
+    <div class="tools-grid">
+      <article class="card tool-card" data-search="desi hesaplama kargo hacimsel ağırlık 3000 5000">
+        <span class="badge">Öne Çıkan</span>
+        <h3>Desi Hesaplama</h3>
+        <p>Paket ölçülerinden seçilen hacim bölenine göre desi veya hacimsel değer hesaplayın.</p>
+        <a href="/desi-hesaplama.html" aria-label="Desi Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="yakıt tüketimi km litre yol masrafı">
+        <h3>Yakıt Tüketimi ve Yol Masrafı</h3>
+        <p>Mesafe ve yakıt bilgilerinden tüketim ve yol maliyetini hesaplayın.</p>
+        <a href="/yakit-tuketimi-hesaplama.html" aria-label="Yakıt Tüketimi ve Yol Masrafı aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="hız mesafe zaman hesaplama">
+        <h3>Hız, Mesafe ve Zaman</h3>
+        <p>Hız, yol ve süre arasındaki temel hesaplamaları yapın.</p>
+        <a href="/hiz-mesafe-zaman-hesaplama.html" aria-label="Hız, Mesafe ve Zaman aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="mekanik fizik kuvvet iş güç tork basınç">
+        <h3>Mekanik Hesaplama</h3>
+        <p>Kuvvet, iş, güç, tork ve basınç gibi temel mekanik hesaplamaları yapın.</p>
+        <a href="/mekanik-hesaplama.html" aria-label="Mekanik Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="metrekare m2 alan oda zemin duvar">
+        <h3>Metrekare Hesaplama</h3>
+        <p>Dikdörtgen alan, oda, zemin ve duvar ölçülerini metrekareye dönüştürün.</p>
+        <a href="/metrekare-hesaplama.html" aria-label="Metrekare Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="iban doğrulama türkiye mod 97">
+        <h3>IBAN Doğrulama</h3>
+        <p>Türkiye IBAN&#x27;ının biçimini, rezerv alanını ve MOD 97-10 kontrolünü doğrulayın.</p>
+        <a href="/iban-dogrulama.html" aria-label="IBAN Doğrulama aracını aç">Kontrol Et →</a>
+      </article>
+      <article class="card tool-card" data-search="kelime karakter satır paragraf sayacı">
+        <h3>Kelime ve Karakter Sayacı</h3>
+        <p>Kelime, karakter, boşluksuz karakter, satır ve paragraf sayısını öğrenin.</p>
+        <a href="/kelime-karakter-sayaci.html" aria-label="Kelime ve Karakter Sayacı aracını aç">Say →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section tool-section" id="saglik" data-tool-section aria-labelledby="title-saglik">
+    <div class="section-head">
+      <h2 id="title-saglik">♥️ Sağlık ve Yaşam</h2>
+      <p>Genel bilgilendirme amaçlı vücut ve yaşam hesaplamaları.</p>
+    </div>
+    <div class="tools-grid">
+      <article class="card tool-card" data-search="vücut kitle indeksi vki bmi boy kilo">
+        <h3>Vücut Kitle İndeksi (VKİ)</h3>
+        <p>Boy ve kilodan vücut kitle indeksinizi hesaplayın.</p>
+        <a href="/vki-hesaplama.html" aria-label="Vücut Kitle İndeksi (VKİ) aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="bazal metabolizma bmr kalori enerji">
+        <h3>Bazal Metabolizma Hesaplama</h3>
+        <p>Bazal metabolizma hızınızı ve tahmini günlük enerji ihtiyacınızı hesaplayın.</p>
+        <a href="/bazal-metabolizma-hesaplama.html" aria-label="Bazal Metabolizma Hesaplama aracını aç">Hesapla →</a>
+      </article>
+      <article class="card tool-card" data-search="yumurtlama ovulasyon tahmini dönem">
+        <h3>Yumurtlama ve Ovulasyon</h3>
+        <p>Döngü bilgilerinize göre tahmini yumurtlama dönemini hesaplayın.</p>
+        <a href="/yumurtlama-ovulasyon-hesaplama.html" aria-label="Yumurtlama ve Ovulasyon aracını aç">Hesapla →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section tool-section" id="donusum" data-tool-section aria-labelledby="title-donusum">
+    <div class="section-head">
+      <h2 id="title-donusum">📐 Ölçü ve Dönüşüm</h2>
+      <p>Günlük ve teknik ölçü birimlerini birbirine dönüştürün.</p>
+    </div>
+    <div class="tools-grid">
+      <article class="card tool-card" data-search="güç dönüştürücü watt kilowatt hp">
+        <h3>Güç Dönüştürücü</h3>
+        <p>Watt, kilowatt ve diğer güç birimleri arasında dönüşüm yapın.</p>
+        <a href="/guc-donusturucu.html" aria-label="Güç Dönüştürücü aracını aç">Dönüştür →</a>
+      </article>
+      <article class="card tool-card" data-search="enerji dönüştürücü joule kilojoule">
+        <h3>Enerji Dönüştürücü</h3>
+        <p>Enerji birimleri arasında dönüşüm yapın.</p>
+        <a href="/enerji-donusturucu.html" aria-label="Enerji Dönüştürücü aracını aç">Dönüştür →</a>
+      </article>
+      <article class="card tool-card" data-search="hacim dönüştürücü litre ml">
+        <h3>Hacim Dönüştürücü</h3>
+        <p>Litre, mililitre ve diğer hacim birimleri arasında dönüşüm yapın.</p>
+        <a href="/hacim-donusturucu.html" aria-label="Hacim Dönüştürücü aracını aç">Dönüştür →</a>
+      </article>
+      <article class="card tool-card" data-search="alan dönüştürücü metrekare">
+        <h3>Alan Dönüştürücü</h3>
+        <p>Alan ölçü birimlerini birbirine dönüştürün.</p>
+        <a href="/alan-donusturucu.html" aria-label="Alan Dönüştürücü aracını aç">Dönüştür →</a>
+      </article>
+      <article class="card tool-card" data-search="ağırlık dönüştürücü kg gram ton">
+        <h3>Ağırlık Dönüştürücü</h3>
+        <p>Kilogram, gram ve diğer ağırlık birimleri arasında dönüşüm yapın.</p>
+        <a href="/agirlik-donusturucu.html" aria-label="Ağırlık Dönüştürücü aracını aç">Dönüştür →</a>
+      </article>
+      <article class="card tool-card" data-search="sıcaklık dönüştürücü celsius fahrenheit kelvin">
+        <h3>Sıcaklık Dönüştürücü</h3>
+        <p>Celsius, Fahrenheit ve Kelvin arasında dönüşüm yapın.</p>
+        <a href="/sicaklik-donusturucu.html" aria-label="Sıcaklık Dönüştürücü aracını aç">Dönüştür →</a>
+      </article>
+      <article class="card tool-card" data-search="uzunluk dönüştürücü cm metre kilometre">
+        <h3>Uzunluk Dönüştürücü</h3>
+        <p>Uzunluk birimleri arasında dönüşüm yapın.</p>
+        <a href="/uzunluk-donusturucu.html" aria-label="Uzunluk Dönüştürücü aracını aç">Dönüştür →</a>
+      </article>
+      <article class="card tool-card" data-search="veri boyutu dönüştürücü mb gb tb bit byte">
+        <h3>Veri Boyutu Dönüştürücü</h3>
+        <p>SI ve IEC veri boyutu birimleri arasında dönüşüm yapın.</p>
+        <a href="/veri-boyutu-donusturucu.html" aria-label="Veri Boyutu Dönüştürücü aracını aç">Dönüştür →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section tool-section" id="english" data-tool-section aria-labelledby="title-english" lang="en">
+    <div class="section-head">
+      <h2 id="title-english">English Tools</h2>
+      <p>Araclio&#x27;nun İngilizce araçlarına erişin.</p>
+    </div>
+    <div class="tools-grid">
+      <article class="card tool-card" data-search="english percentage calculator">
+        <span class="badge">English</span>
+        <h3>Percentage Calculator</h3>
+        <p>Calculate common percentage operations in English.</p>
+        <a href="/en/percentage-calculator.html" aria-label="Percentage Calculator aracını aç">Open Tool →</a>
+      </article>
+      <article class="card tool-card" data-search="english character word counter">
+        <span class="badge">English</span>
+        <h3>Character Counter</h3>
+        <p>Count characters and words in your text.</p>
+        <a href="/en/character-counter.html" aria-label="Character Counter aracını aç">Open Tool →</a>
+      </article>
+    </div>
+  </section>
+  </div>
+
+  <section class="info-panel" id="ornekler" aria-labelledby="ornek-title">
+    <h2 id="ornek-title">Örnek hesaplamalar</h2>
+    <p>Hesaplama mantığını anlamak için üç basit örnek. Bunlar açıklama amaçlıdır; ilgili araçta farklı oranlar veya ek alanlar bulunabilir.</p>
+    <div class="examples">
+      <div class="example">
+        <h3>Kâr marjı nasıl bulunur?</h3>
+        <p>Maliyeti 800 TL, satış fiyatı 1.000 TL olan ürünün brüt kârı 200 TL'dir.</p>
+        <span class="formula">(1.000 − 800) / 1.000 × 100 = %20</span>
+        <p>Bu örnekte satış üzerinden kâr marjı %20'dir. Komisyon ve diğer giderler hesaba katılmamıştır.</p>
+        <p><a href="/kar-marji-hesaplama.html">Kâr Marjı Hesaplama →</a></p>
+      </div>
+      <div class="example">
+        <h3>Desi nasıl hesaplanır?</h3>
+        <p>40 × 30 × 20 cm ölçülerindeki paketin hacmi 24.000 cm³'tür.</p>
+        <span class="formula">40 × 30 × 20 / 3.000 = 8</span>
+        <p>3.000 hacim böleni kullanıldığında hesaplanan değer 8'dir. Kargo firmasının uyguladığı bölen değişebilir.</p>
+        <p><a href="/desi-hesaplama.html">Desi Hesaplama →</a></p>
+      </div>
+      <div class="example">
+        <h3>Yüzde nasıl hesaplanır?</h3>
+        <p>750 TL'nin %12'sini bulmak için tutar yüzde oranıyla çarpılır.</p>
+        <span class="formula">750 × 12 / 100 = 90 TL</span>
+        <p>Sonuç 90 TL'dir. Bir değere yüzde ekleme ve yüzde çıkarma işlemleri için ilgili aracı kullanabilirsiniz.</p>
+        <p><a href="/yuzde-hesaplama.html">Yüzde Hesaplama →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-panel" id="sss" aria-labelledby="faq-title">
+    <h2 id="faq-title">Sık Sorulan Sorular</h2>
+    <div class="faq-item">
+      <h3>Araclio ücretli mi, üyelik gerekiyor mu?</h3>
+      <p>Ana sayfadan bağlantı verilen hesaplama ve dönüştürme araçları ücretsiz olarak sunulur. Temel hesaplama özellikleri için kullanıcı hesabı açılması gerekmez.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Hesaplama sonuçları neden resmî sonuçlardan farklı olabilir?</h3>
+      <p>Hesaplama yöntemine, yuvarlama tercihlerine, girilen verilere ve ilgili mevzuatın tarihine göre farklılık oluşabilir. Maaş, vergi, SGK, kira ve finans araçlarını kullanırken parametreleri ve güncel resmî bilgileri ayrıca kontrol edin.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Hata bildirimi veya yeni araç önerisi nasıl yapılır?</h3>
+      <p>İlgili aracın bağlantısıyla birlikte açıklamanızı <a href="mailto:araclioiletisim@gmail.com">araclioiletisim@gmail.com</a> adresine iletebilirsiniz. Hata bildirirken kullandığınız değerleri ve beklenen sonucu yazmanız yararlı olur.</p>
+    </div>
+  </section>
+
+  <section class="about" id="araclio-hakkinda" aria-labelledby="about-title">
+    <h2 id="about-title">Araclio Nedir?</h2>
+    <p>Araclio, günlük hesaplamaları daha anlaşılır hâle getirmek için finans, ticaret, maaş, çalışma hayatı, tarih, kargo, teknik hesaplamalar ve birim dönüşümlerini tek çatı altında toplayan ücretsiz bir web platformudur.</p>
+    <p>Yüzde değişimi veya kâr marjı gibi matematiksel işlemler ile mevzuata bağlı ücret ve vergi hesapları aynı değildir. Bu yüzden sonuçların hangi verilerle üretildiğine ve ilgili araç sayfasındaki açıklamalara dikkat edilmelidir.</p>
+    <div class="notice"><p><strong>Önemli:</strong> Finans, vergi, SGK, maaş, sağlık ve hukuki konulara ilişkin araçlar genel bilgi veya tahmin amacı taşır; kişiye özel mali, hukuki ya da tıbbi danışmanlık sunmaz. Resmî işlem ve önemli kararlar için yetkili kaynakların güncel verileri esas alınmalıdır. Yumurtlama tahminleri gebelikten korunma yöntemi olarak kullanılmamalıdır.</p></div>
+    <h3>Site bilgileri ve kullanıcı hakları</h3>
+    <p>Siteyle ilgili geri bildirim, gizlilik talebi ve içerik düzeltmesi için iletişim sayfasına ulaşabilirsiniz. Reklam ve veri işleme konusundaki açıklamalarımız gizlilik politikasında yer alır.</p>
+    <div class="trust-grid">
+      <a class="trust-link" href="/hakkimizda.html"><strong>Hakkımızda</strong><span>Araclio'nun amacı ve sunduğu hizmetler.</span></a>
+      <a class="trust-link" href="/iletisim.html"><strong>İletişim</strong><span>Görüş, öneri ve hata bildirimleri.</span></a>
+      <a class="trust-link" href="/gizlilik-politikasi.html"><strong>Gizlilik Politikası</strong><span>Çerezler, reklamlar ve gizlilik bilgileri.</span></a>
+      <a class="trust-link" href="/kullanim-kosullari.html"><strong>Kullanım Koşulları</strong><span>Araçların ve sitenin kullanım şartları.</span></a>
+    </div>
+    <p><a href="/en/" lang="en">English Version →</a></p>
+  </section>
 </main>
-
 <footer>
-
-<div class="wrap">
-
-<p>
-
-<a href="/">
-Ana Sayfa
-</a>
-
-•
-
-<a href="/hakkimizda.html">
-Hakkımızda
-</a>
-
-•
-
-<a href="/iletisim.html">
-İletişim
-</a>
-
-•
-
-<a href="/gizlilik-politikasi.html">
-Gizlilik Politikası
-</a>
-
-•
-
-<a href="/kullanim-kosullari.html">
-Kullanım Koşulları
-</a>
-
-•
-
-<a href="/en/">
-English
-</a>
-
-</p>
-
-<p>
-İletişim:
-<a href="mailto:araclioiletisim@gmail.com">
-araclioiletisim@gmail.com
-</a>
-</p>
-
-<p>
-© <span id="year"></span>
-Araclio • Ücretsiz Online Araçlar
-</p>
-
-</div>
-
+  <div class="wrap">
+    <p><a href="/">Ana Sayfa</a> · <a href="/hakkimizda.html">Hakkımızda</a> · <a href="/iletisim.html">İletişim</a> · <a href="/gizlilik-politikasi.html">Gizlilik Politikası</a> · <a href="/kullanim-kosullari.html">Kullanım Koşulları</a> · <a href="/en/" lang="en">English</a></p>
+    <p>İletişim: <a href="mailto:araclioiletisim@gmail.com">araclioiletisim@gmail.com</a></p>
+    <p>© <span id="year">2026</span> Araclio · Ücretsiz Online Araçlar</p>
+  </div>
 </footer>
-
 <script>
+'use strict';
+const searchInput = document.getElementById('toolSearch');
+const cards = Array.from(document.querySelectorAll('.tool-card'));
+const toolSections = Array.from(document.querySelectorAll('[data-tool-section]'));
+const emptyState = document.getElementById('emptyState');
+const searchCount = document.getElementById('searchCount');
+const categoryNav = document.getElementById('kategoriler');
+const popularSection = document.getElementById('one-cikanlar');
+const instructionSection = document.querySelector('[aria-labelledby="nasil-title"]');
 
-const searchInput =
-document.getElementById(
-"toolSearch"
-);
-
-const cards =
-Array.from(
-document.querySelectorAll(
-".tool-card"
-)
-);
-
-const emptyState =
-document.getElementById(
-"emptyState"
-);
-
-
-function normalizeText(text){
-
-return text
-.toLocaleLowerCase(
-"tr-TR"
-)
-.normalize(
-"NFD"
-)
-.replace(
-/[\u0300-\u036f]/g,
-""
-);
-
+function normalizeText(value) {
+  return String(value)
+    .toLocaleLowerCase('tr-TR')
+    .replace(/ı/g, 'i')
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '');
 }
 
+function searchTools() {
+  const query = normalizeText(searchInput.value.trim());
+  const searching = query.length > 0;
+  let visible = 0;
 
-function searchTools(){
+  cards.forEach(card => {
+    const content = normalizeText((card.dataset.search || '') + ' ' + card.textContent);
+    const show = !searching || content.includes(query);
+    card.hidden = !show;
+    if (show) visible++;
+  });
 
-const query =
-normalizeText(
-searchInput.value.trim()
-);
+  toolSections.forEach(section => {
+    section.hidden = searching && !section.querySelector('.tool-card:not([hidden])');
+  });
 
-
-let visible =
-0;
-
-
-cards.forEach(function(card){
-
-const text =
-normalizeText(
-(
-card.dataset.search ||
-""
-) +
-" " +
-card.textContent
-);
-
-
-const show =
-query === "" ||
-text.includes(
-query
-);
-
-
-card.style.display =
-show
-?
-""
-:
-"none";
-
-
-if(
-show
-){
-
-visible++;
-
+  categoryNav.hidden = searching;
+  popularSection.hidden = searching;
+  instructionSection.hidden = searching;
+  emptyState.hidden = !searching || visible !== 0;
+  searchCount.textContent = searching ? ${visible} araç bulundu. : '';
 }
-
+searchInput.addEventListener('input', searchTools);
+searchInput.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    searchInput.value = '';
+    searchTools();
+  }
 });
-
-
-emptyState.style.display =
-query !== "" &&
-visible === 0
-?
-"block"
-:
-"none";
-
-}
-
-
-searchInput.addEventListener(
-"input",
-searchTools
-);
-
-
-document
-.getElementById("year")
-.textContent =
-new Date().getFullYear();
-
+document.getElementById('year').textContent = new Date().getFullYear();
 </script>
-
 </body>
 </html>
