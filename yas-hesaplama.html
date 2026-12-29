@@ -4,71 +4,58 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>Yaş Hesaplama | Kaç Yaşındayım? - Araclio</title>
+<title>Yaş Hesaplama - Kaç Yaşındayım? Gün, Ay ve Yıl | Araclio</title>
 
-<meta
-name="description"
-content="Doğum tarihinizi girerek yaşınızı yıl, ay ve gün olarak hesaplayın. Toplam kaç gün yaşadığınızı ve bir sonraki doğum gününüze kaç gün kaldığını öğrenin."
->
+<meta name="description" content="Doğum tarihinizden yaşınızı yıl, ay ve gün olarak ücretsiz hesaplayın. Kaç gün yaşadığınızı, doğduğunuz günü, doğum gününüze kalan süreyi ve belirli bir tarihteki yaşınızı öğrenin.">
 
 <meta name="robots" content="index,follow">
 
-<meta
-name="google-adsense-account"
-content="ca-pub-7634654090472031"
->
+<meta name="google-adsense-account" content="ca-pub-7634654090472031">
 
-<script
-async
+<script async
 src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7634654090472031"
 crossorigin="anonymous">
 </script>
 
-<link
-rel="canonical"
-href="https://araclio.com/yas-hesaplama.html"
->
+<link rel="canonical" href="https://araclio.com/yas-hesaplama.html">
 
 <link rel="stylesheet" href="style.css">
 
 <meta property="og:type" content="website">
-<meta
-property="og:title"
-content="Yaş Hesaplama | Kaç Yaşındayım?"
->
-<meta
-property="og:description"
-content="Yaşınızı yıl, ay ve gün olarak hesaplayın. Toplam yaşadığınız gün sayısını ve sonraki doğum gününüze kalan süreyi öğrenin."
->
-<meta
-property="og:url"
-content="https://araclio.com/yas-hesaplama.html"
->
+<meta property="og:title" content="Yaş Hesaplama - Kaç Yaşındayım? | Araclio">
+<meta property="og:description" content="Yaşınızı yıl, ay, gün ve hafta olarak hesaplayın. Doğum gününüze kalan süreyi öğrenin.">
+<meta property="og:url" content="https://araclio.com/yas-hesaplama.html">
 <meta property="og:site_name" content="Araclio">
+<meta property="og:locale" content="tr_TR">
 
 <style>
 
+.form-grid,
 .result-grid{
 display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:12px;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:14px;
+}
+
+.result-grid{
 margin-top:18px;
 }
 
 .result-box{
 background:#f5f5f5;
-padding:16px;
+padding:18px;
 border-radius:10px;
 color:#222;
+overflow-wrap:anywhere;
 }
 
 .result-box strong{
 display:block;
-margin-bottom:7px;
+margin-bottom:8px;
 }
 
 .big-result{
-font-size:1.35rem;
+font-size:1.4rem;
 font-weight:700;
 }
 
@@ -99,18 +86,24 @@ margin-top:15px;
 table{
 width:100%;
 border-collapse:collapse;
-min-width:520px;
+min-width:420px;
 }
 
-th,
-td{
+th,td{
 padding:12px;
 border-bottom:1px solid rgba(127,127,127,.25);
 text-align:left;
 }
 
+input[type="date"]{
+width:100%;
+min-width:0;
+box-sizing:border-box;
+}
+
 @media(max-width:650px){
 
+.form-grid,
 .result-grid{
 grid-template-columns:1fr;
 }
@@ -128,7 +121,7 @@ grid-template-columns:1fr;
   "applicationCategory":"UtilitiesApplication",
   "operatingSystem":"Any",
   "inLanguage":"tr-TR",
-  "description":"Doğum tarihine göre yaşı yıl, ay ve gün olarak, toplam yaşanan gün sayısını ve sonraki doğum gününe kalan süreyi hesaplayan ücretsiz online araç.",
+  "description":"Doğum tarihine göre yaş, toplam gün, hafta, ay ve sonraki doğum gününü hesaplayan ücretsiz online araç.",
   "offers":{
     "@type":"Offer",
     "price":"0",
@@ -170,26 +163,26 @@ grid-template-columns:1fr;
   "mainEntity":[
     {
       "@type":"Question",
-      "name":"Yaş nasıl hesaplanır?",
+      "name":"Kaç yaşındayım nasıl hesaplarım?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"Yaş, doğum tarihi ile bugünün tarihi arasındaki tamamlanmış yıl, ay ve gün farkı dikkate alınarak hesaplanır."
+        "text":"Doğum tarihinizi ve hesaplama tarihini girerek tamamladığınız yıl, ay ve gün sayısını hesaplayabilirsiniz."
       }
     },
     {
       "@type":"Question",
-      "name":"Kaç gün yaşadığımı nasıl hesaplarım?",
+      "name":"Kaç gün yaşadığımı nasıl öğrenebilirim?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"Doğum tarihi ile bugünün tarihi arasındaki takvim günü farkı hesaplanarak toplam yaşanan gün sayısı bulunabilir."
+        "text":"Doğum tarihiniz ile seçtiğiniz hesaplama tarihi arasındaki toplam takvim günü hesaplanır."
       }
     },
     {
       "@type":"Question",
-      "name":"Doğum günüme kaç gün kaldığını nasıl hesaplarım?",
+      "name":"Gelecekte kaç yaşında olacağımı hesaplayabilir miyim?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"Bu yılki doğum günü henüz gelmediyse bu yılki tarih, geçtiyse gelecek yılın doğum günü esas alınarak kalan gün hesaplanır. Doğum günü bugünse kalan süre 0 gündür."
+        "text":"Evet. Hesaplama tarihi alanına gelecekteki bir tarihi girerek o tarihteki yaşınızı öğrenebilirsiniz."
       }
     },
     {
@@ -197,7 +190,15 @@ grid-template-columns:1fr;
       "name":"29 Şubat doğumluların yaşı nasıl hesaplanır?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"Bu araç artık olmayan yıllarda 29 Şubat tarihini Şubat ayının son gününe uyarlar. Resmi veya hukuki yaş değerlendirmelerinde ilgili mevzuat ve kurum uygulaması esas alınmalıdır."
+        "text":"Bu araç artık olmayan yıllarda 29 Şubat tarihini Şubat ayının son gününe uyarlar. Resmi işlemlerde ilgili kurumun kuralları esas alınmalıdır."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"Yaş hesaplama ücretsiz mi?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Evet. Araclio Yaş Hesaplama aracı ücretsizdir ve üyelik gerektirmez."
       }
     }
   ]
@@ -212,9 +213,7 @@ grid-template-columns:1fr;
 
 <div class="wrap nav">
 
-<a class="brand" href="/">
-Araclio
-</a>
+<a class="brand" href="/">Araclio</a>
 
 <span class="tag">
 Ücretsiz Online Araçlar
@@ -229,22 +228,28 @@ Araclio
 <section class="hero">
 
 <p class="eyebrow">
-YAŞ • YIL • AY • GÜN • DOĞUM GÜNÜ
+ÜCRETSİZ • HIZLI • ÜYELİKSİZ
 </p>
 
-<h1>Yaş Hesaplama</h1>
+<h1>Yaş Hesaplama - Kaç Yaşındayım?</h1>
 
 <p>
-Doğum tarihinizi girerek kaç yaşında olduğunuzu
-yıl, ay ve gün olarak hesaplayın. Toplam yaşadığınız
-gün sayısını ve bir sonraki doğum gününüze kalan süreyi öğrenin.
+Doğum tarihinizi girerek yaşınızı yıl, ay ve gün olarak
+hesaplayın. Kaç gün yaşadığınızı, doğduğunuz günü ve
+bir sonraki doğum gününüze kalan süreyi öğrenin.
 </p>
 
 </section>
 
 <section class="card">
 
-<h2>Kaç Yaşındayım?</h2>
+<h2>Yaşınızı Hesaplayın</h2>
+
+<form id="yasForm" novalidate>
+
+<div class="form-grid">
+
+<div>
 
 <label for="dogumTarihi">
 Doğum Tarihiniz
@@ -253,49 +258,104 @@ Doğum Tarihiniz
 <input
 id="dogumTarihi"
 type="date"
+min="0001-01-01"
+required
 >
 
-<button type="button" onclick="yasHesapla()">
+</div>
+
+<div>
+
+<label for="hesapTarihi">
+Hesaplama Tarihi
+</label>
+
+<input
+id="hesapTarihi"
+type="date"
+min="0001-01-01"
+max="9998-12-31"
+required
+>
+
+</div>
+
+</div>
+
+<p>
+Bugünkü yaşınızı öğrenmek için hesaplama tarihini
+değiştirmenize gerek yoktur.
+</p>
+
+<button type="submit">
 Yaşımı Hesapla
 </button>
 
+</form>
+
 <div id="yasSonuc" class="result" aria-live="polite">
-Doğum tarihinizi seçin ve hesapla butonuna basın.
+Doğum tarihinizi seçerek hesaplamaya başlayın.
 </div>
 
 <div id="yasKutulari" class="result-grid" style="display:none;">
 
 <div class="result-box">
-<strong>Yaşınız</strong>
+<strong>Tam Yaş</strong>
 <span id="yilSonuc" class="big-result">-</span>
 </div>
 
 <div class="result-box">
-<strong>Tam Yaşınız</strong>
+<strong>Yıl, Ay ve Gün Olarak Yaş</strong>
 <span id="tamYasSonuc">-</span>
 </div>
 
 <div class="result-box">
-<strong>Toplam Yaşadığınız Gün</strong>
+<strong>Toplam Gün</strong>
 <span id="toplamGunSonuc">-</span>
 </div>
 
 <div class="result-box">
-<strong>Doğum Gününe Kalan</strong>
+<strong>Toplam Hafta ve Gün</strong>
+<span id="haftaSonuc">-</span>
+</div>
+
+<div class="result-box">
+<strong>Tamamlanmış Toplam Ay</strong>
+<span id="aySonuc">-</span>
+</div>
+
+<div class="result-box">
+<strong>Doğduğunuz Gün</strong>
+<span id="dogumGunuSonuc">-</span>
+</div>
+
+<div class="result-box">
+<strong>Sonraki Doğum Gününe Kalan</strong>
 <span id="kalanGunSonuc">-</span>
 </div>
 
 <div class="result-box">
-<strong>Sonraki Ulaşacağınız Yaş</strong>
+<strong>Sonraki Doğum Günü</strong>
+<span id="sonrakiDogumSonuc">-</span>
+</div>
+
+<div class="result-box">
+<strong>Bir Sonraki Ulaşacağınız Yaş</strong>
 <span id="sonrakiYasSonuc">-</span>
 </div>
 
 <div class="result-box">
-<strong>Bir Sonraki Doğum Günü</strong>
-<span id="sonrakiDogumSonuc">-</span>
+<strong>Hesaplama Tarihi</strong>
+<span id="hesapTarihiSonuc">-</span>
 </div>
 
 </div>
+
+<p>
+Yaş hesabı tarayıcınızda JavaScript ile yapılır.
+Hesaplama için ayrı bir yaş doğrulama servisine
+doğum tarihi gönderilmez.
+</p>
 
 </section>
 
@@ -304,55 +364,52 @@ Doğum tarihinizi seçin ve hesapla butonuna basın.
 <h2>Yaş Nasıl Hesaplanır?</h2>
 
 <p>
-Yaş hesabında yalnızca mevcut yıldan doğum yılını çıkarmak
-yeterli değildir. O yıl içindeki doğum gününün gelip gelmediği
-de dikkate alınmalıdır.
-</p>
-
-<p>
-Araclio Yaş Hesaplama aracı tamamlanmış yıl sayısını,
-ardından kalan ay ve günleri ayrı ayrı hesaplar.
+Yaş hesaplamak için yalnızca mevcut yıldan doğum yılını
+çıkarmak yeterli değildir. Doğum gününün o yıl içerisinde
+gerçekleşip gerçekleşmediği de dikkate alınmalıdır.
 </p>
 
 <div class="info-box">
 
-Örneğin doğum tarihiniz:
+<strong>Temel yaş hesaplama yöntemi:</strong>
 
-<br><br>
-
-<strong>15 Mayıs 2000</strong>
-
-<br><br>
-
-ise yaşınız, bugünün tarihi ile bu tarih arasındaki
-tamamlanmış takvim süresine göre belirlenir.
+<ol>
+<li>Hesaplama yılından doğum yılını çıkarın.</li>
+<li>Doğum günü henüz gelmediyse sonuçtan bir yıl çıkarın.</li>
+<li>Kalan süreyi takvim ayları ve günleriyle hesaplayın.</li>
+</ol>
 
 </div>
+
+<p>
+Araclio bu işlemleri otomatik olarak yapar ve ayrıntılı
+takvim yaşınızı gösterir.
+</p>
 
 </section>
 
 <section class="card">
 
-<h2>Yaşı Yıl, Ay ve Gün Olarak Hesaplama</h2>
+<h2>Kaç Yaşındayım?</h2>
 
 <p>
-Yaş yalnızca “25 yaş” şeklinde değil,
-ayrıntılı takvim farkı olarak da gösterilebilir.
+Doğum tarihinizi gün, ay ve yıl olarak girerek tamamladığınız
+yaşı öğrenebilirsiniz.
+</p>
+
+<p>
+Örneğin 15 Mayıs 2000 tarihinde doğan bir kişinin
+29 Aralık 2026 tarihindeki yaşı:
 </p>
 
 <div class="info-box">
 
-Örnek:
-
-<br><br>
-
-<strong>25 yıl, 4 ay, 12 gün</strong>
+<strong>26 yıl, 7 ay ve 14 gün</strong>
 
 </div>
 
 <p>
-Buradaki yıl ve aylar sabit gün sayıları değildir.
-Takvim aylarının gerçek uzunlukları dikkate alınır.
+Tamamladığı yaş ise 26'dır.
 </p>
 
 </section>
@@ -362,23 +419,103 @@ Takvim aylarının gerçek uzunlukları dikkate alınır.
 <h2>Toplam Kaç Gün Yaşadım?</h2>
 
 <p>
-Doğum tarihi ile bugünün tarihi arasındaki toplam takvim
-günü ayrıca hesaplanır.
-</p>
-
-<p>
-Bu hesapta artık yıllardaki 29 Şubat günleri de otomatik
-olarak hesaba katılır.
+Toplam yaşanan gün sayısı, doğum tarihi ile hesaplama tarihi
+arasındaki takvim günü farkıdır.
 </p>
 
 <div class="info-box">
 
-<strong>
-Toplam Gün =
-Bugünün Tarihi − Doğum Tarihi
-</strong>
+<strong>Toplam gün = Hesaplama tarihi − Doğum tarihi</strong>
 
 </div>
+
+<p>
+Her ayın gerçek uzunluğu ve artık yıllardaki 29 Şubat günleri
+hesaba katılır. Bu nedenle yalnızca yaşı 365 ile çarpmak
+kesin sonucu vermeyebilir.
+</p>
+
+<p>
+Doğum tarihi ile hesaplama tarihi aynıysa geçen süre
+0 takvim günü olarak gösterilir.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Kaç Aylık ve Kaç Haftalık Olduğumu Nasıl Öğrenirim?</h2>
+
+<p>
+Bu araç tamamlanmış toplam ay sayısını ve toplam geçen
+hafta sayısını ayrı ayrı hesaplar.
+</p>
+
+<p>
+Hafta hesabında her hafta 7 takvim günü olarak değerlendirilir.
+Ay hesabında ise ayların farklı uzunlukları dikkate alınır.
+</p>
+
+<div class="info-box">
+
+<strong>Örnek:</strong>
+
+<p>
+15 Ocak 2020 doğumlu bir kişinin 15 Temmuz 2025
+tarihindeki yaşı 5 yıl ve 6 aydır.
+</p>
+
+<p>
+Tamamlanmış toplam ay sayısı:
+<strong>66 ay</strong>
+</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Gelecekte Kaç Yaşında Olacağım?</h2>
+
+<p>
+Hesaplama tarihi alanından gelecekteki herhangi bir tarihi
+seçerek o tarihte kaç yaşında olacağınızı öğrenebilirsiniz.
+</p>
+
+<div class="info-box">
+
+<strong>Örnek:</strong>
+
+<p>Doğum tarihi: 10 Haziran 2000</p>
+
+<p>Hesaplama tarihi: 10 Haziran 2030</p>
+
+<p>Sonuç: <strong>30 yaş</strong></p>
+
+</div>
+
+<p>
+Aynı yöntemle geçmişte seçtiğiniz bir tarihteki yaşınızı
+da hesaplayabilirsiniz.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Hangi Gün Doğdum?</h2>
+
+<p>
+Doğum tarihinizi girdiğinizde doğduğunuz tarihin haftanın
+hangi gününe denk geldiğini de öğrenebilirsiniz.
+</p>
+
+<p>
+Pazartesi, salı, çarşamba, perşembe, cuma, cumartesi
+veya pazar günlerinden hangisinde doğduğunuz sonuçlar
+arasında gösterilir.
+</p>
 
 </section>
 
@@ -387,72 +524,42 @@ Bugünün Tarihi − Doğum Tarihi
 <h2>Doğum Gününe Kaç Gün Kaldı?</h2>
 
 <p>
-Araç en yakın doğum günü tarihini belirleyerek
-kaç takvim günü kaldığını hesaplar.
+Araç seçtiğiniz hesaplama tarihinden sonraki doğum günü
+tarihini belirler ve kalan takvim günü sayısını hesaplar.
 </p>
 
 <p>
-Bu yılki doğum gününüz henüz gelmediyse bu yılki tarih,
-geçmişse gelecek yılın tarihi esas alınır.
+Hesaplama tarihi doğum gününüze denk geliyorsa sonuç
+bölümünde doğum günü mesajı gösterilir.
 </p>
 
 <p>
-Doğum gününüz bugünse:
-</p>
-
-<div class="info-box">
-
-<strong>Bugün doğum gününüz! 🎉</strong>
-
-</div>
-
-<p>
-şeklinde gösterilir.
+Bu durumda sonraki doğum günü ve kalan süre,
+gelecek yılın doğum günü için hesaplanır.
 </p>
 
 </section>
 
 <section class="card">
 
-<h2>Doğum Günü Bugünse Sonraki Tarih Nasıl Gösterilir?</h2>
+<h2>29 Şubat Doğumluların Yaşı Nasıl Hesaplanır?</h2>
 
 <p>
-Doğum gününüz bugün olduğunda kalan gün sayısı
-<strong>0 gün</strong>
-olarak gösterilir.
+29 Şubat yalnızca artık yıllarda bulunduğundan bu araç,
+artık olmayan yıllarda 29 Şubat doğumlu kişilerin
+doğum gününü 28 Şubat olarak değerlendirir.
 </p>
 
 <p>
-Ancak “Bir Sonraki Doğum Günü” alanı, bugün değil,
-gelecek yıl ulaşacağınız bir sonraki doğum günü tarihini gösterir.
-</p>
-
-<p>
-Böylece “sonraki yaş” ile “sonraki doğum günü”
-bilgileri birbiriyle tutarlı kalır.
-</p>
-
-</section>
-
-<section class="card">
-
-<h2>29 Şubat Doğumlular İçin Yaş Hesabı</h2>
-
-<p>
-29 Şubat yalnızca artık yıllarda bulunduğu için,
-bu araç artık olmayan yıllarda 29 Şubat tarihini
-Şubat ayının son gününe uyarlar.
+Artık yıllarda ise 29 Şubat tarihi kullanılır.
 </p>
 
 <div class="warning-box">
 
-Bu yaklaşım genel takvim hesabı içindir.
+Bu uygulama genel takvim hesabı için seçilmiş bir yöntemdir.
 
-<br><br>
-
-Resmi yaş sınırı, hukuki işlem, sigorta, eğitim,
-askerlik veya benzeri işlemlerde ilgili mevzuatın ve
-kurumun uygulaması esas alınmalıdır.
+Resmi işlemlerde ilgili kurumun geçerli yaş hesaplama
+kuralları esas alınmalıdır.
 
 </div>
 
@@ -460,7 +567,41 @@ kurumun uygulaması esas alınmalıdır.
 
 <section class="card">
 
-<h2>Yaş Hesaplama Örnekleri</h2>
+<h2>Ay Sonunda Doğanların Yaşı Nasıl Hesaplanır?</h2>
+
+<p>
+Bazı aylar 30, bazı aylar 31 gün sürer. Şubat ayı ise
+yıla göre 28 veya 29 gündür.
+</p>
+
+<p>
+Araç tamamlanan ayları doğum tarihindeki gün numarasına
+göre hesaplar. İlgili ayda bu gün bulunmuyorsa ayın
+son günü kullanılır.
+</p>
+
+<div class="info-box">
+
+<strong>Örnek:</strong>
+
+<p>
+31 Ocak 2024 ile 29 Şubat 2024 arasındaki süre,
+bu yönteme göre 1 ay olarak hesaplanır.
+</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Doğum Yılına Göre Yaş Hesaplama Tablosu</h2>
+
+<p>
+Aşağıdaki tablo cihazınızın mevcut yılına göre otomatik
+olarak güncellenir. Kesin yaş, doğum gününün gelip
+gelmediğine göre değişir.
+</p>
 
 <div class="table-wrap">
 
@@ -468,39 +609,13 @@ kurumun uygulaması esas alınmalıdır.
 
 <thead>
 <tr>
-<th>Durum</th>
-<th>Sonuç</th>
+<th>Doğum Yılı</th>
+<th>Doğum Günü Geçmediyse</th>
+<th>Doğum Günü Geldiyse</th>
 </tr>
 </thead>
 
-<tbody>
-
-<tr>
-<td>10 yıl önce bugün doğan kişi</td>
-<td>Tam 10 yaşındadır</td>
-</tr>
-
-<tr>
-<td>20 yıl önce bugün doğan kişi</td>
-<td>Tam 20 yaşındadır</td>
-</tr>
-
-<tr>
-<td>30 yıl önce bugün doğan kişi</td>
-<td>Tam 30 yaşındadır</td>
-</tr>
-
-<tr>
-<td>Doğum günü yarın</td>
-<td>Yeni yaş henüz tamamlanmamıştır</td>
-</tr>
-
-<tr>
-<td>Doğum günü bugün</td>
-<td>Yeni yaş bugün tamamlanmıştır</td>
-</tr>
-
-</tbody>
+<tbody id="yasTablosu"></tbody>
 
 </table>
 
@@ -510,74 +625,35 @@ kurumun uygulaması esas alınmalıdır.
 
 <section class="card">
 
-<h2>Yaş ile Doğum Yılı Aynı Şey Değildir</h2>
-
-<p>
-Örneğin yalnızca “2000 doğumlu” bilgisi kişinin kesin
-yaşını söylemek için yeterli değildir.
-</p>
-
-<p>
-Kişinin o yılki doğum günü henüz gelmediyse,
-mevcut yıl ile 2000 arasındaki farktan bir yaş daha küçük olur.
-</p>
-
-<div class="info-box">
-
-<strong>
-Kesin takvim yaşında gün, ay ve yıl birlikte değerlendirilir.
-</strong>
-
-</div>
-
-</section>
-
-<section class="card">
-
 <h2>Sık Sorulan Sorular</h2>
 
-<h3>Kaç yaşında olduğumu nasıl hesaplarım?</h3>
+<h3>Kaç yaşındayım nasıl hesaplarım?</h3>
 
 <p>
-Doğum tarihinizi seçerek tamamladığınız yıl sayısını
-ve ayrıntılı yıl, ay, gün farkını hesaplayabilirsiniz.
+Doğum tarihinizi ve hesaplama tarihini girerek
+tamamladığınız yıl, ay ve gün sayısını hesaplayabilirsiniz.
 </p>
 
-<h3>Yaş hesaplanırken doğum günü dikkate alınır mı?</h3>
+<h3>Kaç gün yaşadığımı nasıl öğrenebilirim?</h3>
 
 <p>
-Evet. Yeni yaş doğum günü geldiğinde tamamlanır.
+Doğum tarihiniz ile seçtiğiniz hesaplama tarihi arasındaki
+toplam takvim günü hesaplanır.
 </p>
 
-<h3>Toplam kaç gün yaşadığımı görebilir miyim?</h3>
+<h3>Gelecekte kaç yaşında olacağımı hesaplayabilir miyim?</h3>
 
 <p>
-Evet. Araç doğum tarihiniz ile bugün arasındaki toplam
-takvim günü sayısını da gösterir.
+Evet. Hesaplama tarihi alanına gelecekteki bir tarihi
+girerek o tarihteki yaşınızı öğrenebilirsiniz.
 </p>
 
-<h3>Bir sonraki doğum günüme kaç gün kaldığını hesaplayabilir miyim?</h3>
+<h3>29 Şubat doğumluların yaşı nasıl hesaplanır?</h3>
 
 <p>
-Evet. Sonuç bölümünde kalan gün sayısı ile bir sonraki
-doğum gününün tarihi birlikte gösterilir.
-</p>
-
-<h3>Bugün doğum günümdüyse ne gösterir?</h3>
-
-<p>
-Kalan gün alanında
-<strong>“Bugün 🎉”</strong>
-mesajı gösterilir. Bir sonraki doğum günü alanında ise
-gelecek yılın tarihi gösterilir.
-</p>
-
-<h3>29 Şubat doğumlular nasıl hesaplanıyor?</h3>
-
-<p>
-Bu araç artık olmayan yıllarda tarihi Şubat ayının son
-takvim gününe uyarlar. Resmi işlemlerde kurum ve mevzuat
-kuralları ayrıca dikkate alınmalıdır.
+Bu araç artık olmayan yıllarda 29 Şubat tarihini
+Şubat ayının son gününe uyarlar. Resmi işlemlerde
+ilgili kurumun kuralları esas alınmalıdır.
 </p>
 
 <h3>Yaş hesaplama ücretsiz mi?</h3>
@@ -591,7 +667,7 @@ ve üyelik gerektirmez.
 
 <section class="card">
 
-<h2>Diğer Tarih Hesaplama Araçları</h2>
+<h2>Diğer Tarih ve Zaman Araçları</h2>
 
 <p>
 <a href="/iki-tarih-arasi-gun-hesaplama.html">
@@ -611,26 +687,31 @@ Zaman Dönüştürücü →
 </a>
 </p>
 
+<p>
+<a href="/">
+Tüm Hesaplama Araçları →
+</a>
+</p>
+
 </section>
 
 <section class="card">
 
 <h2>Bilgilendirme</h2>
 
-<div class="warning-box">
-
+<p>
 Bu araç genel takvim hesabı amacıyla hazırlanmıştır.
-
-<br><br>
-
-Resmi yaş sınırı, hukuki işlem, sigorta, emeklilik,
-askerlik, eğitim veya benzeri işlemlerde ilgili kurumların
-kayıtları ve yürürlükteki kurallar esas alınmalıdır.
-
-</div>
+Hesaplama tarihindeki yaşınızı, tamamlanan ayları ve toplam
+geçen takvim günlerini gösterir.
+</p>
 
 <p>
-<strong>Son güncelleme: Kasım 2026</strong>
+Resmi yaş sınırları ve kurum işlemlerinde ilgili kurumların
+kayıtları ve geçerli kuralları esas alınmalıdır.
+</p>
+
+<p>
+<strong>Son güncelleme: Aralık 2026</strong>
 </p>
 
 </section>
@@ -673,119 +754,98 @@ Araclio • Ücretsiz Online Araçlar
 
 <script>
 
-const BIR_GUN =
-24 * 60 * 60 * 1000;
+const GUN = 86400000;
 
+const sayiFormat =
+new Intl.NumberFormat("tr-TR");
 
-function gunSayisi(yil, ay){
+function utc(y,a,g){
+
+const d = new Date(0);
+
+d.setUTCFullYear(y,a,g);
+
+return d.getTime();
+
+}
+
+function ayGun(y,a){
 
 return new Date(
-Date.UTC(
-yil,
-ay + 1,
-0
-)
+utc(y,a+1,0)
 ).getUTCDate();
 
 }
 
-
-function tarihOlustur(yil, ay, gun){
-
-const sonGun =
-gunSayisi(
-yil,
-ay
-);
+function tarih(y,a,g){
 
 return {
-yil:yil,
-ay:ay,
-gun:Math.min(
-gun,
-sonGun
-)
+y:y,
+a:a,
+g:Math.min(g,ayGun(y,a))
 };
 
 }
 
+function zaman(t){
 
-function utcDegeri(tarih){
+return utc(t.y,t.a,t.g);
 
-return Date.UTC(
-tarih.yil,
-tarih.ay,
-tarih.gun
+}
+
+function fark(a,b){
+
+return Math.round(
+(zaman(a)-zaman(b))/GUN
 );
 
 }
 
+function ayEkle(t,n){
 
-function tarihKarsilastir(a,b){
+const toplam =
+t.y*12+t.a+n;
 
-return utcDegeri(a) -
-utcDegeri(b);
-
-}
-
-
-function yilEkle(tarih,miktar){
-
-return tarihOlustur(
-tarih.yil + miktar,
-tarih.ay,
-tarih.gun
+return tarih(
+Math.floor(toplam/12),
+toplam%12,
+t.g
 );
 
 }
 
+function tarihOku(v){
 
-function ayEkle(tarih,miktar){
+if(!/^\d{4}-\d{2}-\d{2}$/.test(v)){
 
-let toplamAy =
-tarih.yil * 12 +
-tarih.ay +
-miktar;
+return null;
 
-let yil =
-Math.floor(
-toplamAy / 12
-);
+}
 
-let ay =
-toplamAy % 12;
+const p = v.split("-").map(Number);
 
+const y = p[0];
+const a = p[1]-1;
+const g = p[2];
 
 if(
-ay < 0
+y<1 ||
+y>9999 ||
+a<0 ||
+a>11 ||
+g<1 ||
+g>ayGun(y,a)
 ){
 
-ay += 12;
-yil--;
+return null;
 
 }
 
-
-return tarihOlustur(
-yil,
-ay,
-tarih.gun
-);
+return {y:y,a:a,g:g};
 
 }
 
-
-function tarihFormat(tarih){
-
-const d =
-new Date(
-Date.UTC(
-tarih.yil,
-tarih.ay,
-tarih.gun
-)
-);
-
+function tarihYaz(t){
 
 return new Intl.DateTimeFormat(
 "tr-TR",
@@ -795,558 +855,333 @@ month:"long",
 year:"numeric",
 timeZone:"UTC"
 }
-).format(d);
+).format(new Date(zaman(t)));
 
 }
 
+function haftaGunu(t){
+
+return new Intl.DateTimeFormat(
+"tr-TR",
+{
+weekday:"long",
+timeZone:"UTC"
+}
+).format(new Date(zaman(t)));
+
+}
+
+function bugun(){
+
+const d = new Date();
+
+return {
+y:d.getFullYear(),
+a:d.getMonth(),
+g:d.getDate()
+};
+
+}
+
+function inputTarih(t){
+
+return String(t.y).padStart(4,"0")+
+"-"+
+String(t.a+1).padStart(2,"0")+
+"-"+
+String(t.g).padStart(2,"0");
+
+}
+
+function yaz(id,deger){
+
+document.getElementById(id).textContent =
+deger;
+
+}
+
+function hata(mesaj){
+
+yaz("yasSonuc",mesaj);
+
+document.getElementById(
+"yasKutulari"
+).style.display = "none";
+
+}
+
+function hesapla(d,b){
+
+let toplamAy =
+(b.y-d.y)*12+b.a-d.a;
+
+if(fark(ayEkle(d,toplamAy),b)>0){
+
+toplamAy--;
+
+}
+
+const yil =
+Math.floor(toplamAy/12);
+
+const ay =
+toplamAy%12;
+
+const gun =
+fark(b,ayEkle(d,toplamAy));
+
+const toplamGun =
+fark(b,d);
+
+const buYil =
+tarih(b.y,d.a,d.g);
+
+const dogumGunu =
+fark(b,buYil)===0;
+
+const sonraki =
+fark(buYil,b)>0
+?
+buYil
+:
+tarih(b.y+1,d.a,d.g);
+
+return {
+
+yil:yil,
+
+ay:ay,
+
+gun:gun,
+
+toplamGun:toplamGun,
+
+toplamAy:toplamAy,
+
+dogumGunu:dogumGunu,
+
+sonraki:sonraki,
+
+kalan:fark(sonraki,b),
+
+sonrakiYas:sonraki.y-d.y
+
+};
+
+}
 
 function yasHesapla(){
 
-const input =
-document
-.getElementById("dogumTarihi")
-.value;
+const d = tarihOku(
+document.getElementById(
+"dogumTarihi"
+).value
+);
 
+const b = tarihOku(
+document.getElementById(
+"hesapTarihi"
+).value
+);
 
-const sonuc =
-document.getElementById("yasSonuc");
+if(!d){
 
-const kutular =
-document.getElementById("yasKutulari");
-
-
-if(
-!input
-){
-
-sonuc.textContent =
-"Lütfen doğum tarihinizi seçin.";
-
-kutular.style.display =
-"none";
-
+hata("Lütfen geçerli bir doğum tarihi girin.");
 return;
 
 }
 
+if(!b || b.y>9998){
 
-const parcalar =
-input.split("-");
-
-
-const dogum = {
-
-yil:
-Number(
-parcalar[0]
-),
-
-ay:
-Number(
-parcalar[1]
-) - 1,
-
-gun:
-Number(
-parcalar[2]
-)
-
-};
-
-
-if(
-!Number.isInteger(dogum.yil) ||
-!Number.isInteger(dogum.ay) ||
-!Number.isInteger(dogum.gun)
-){
-
-sonuc.textContent =
-"Lütfen geçerli bir doğum tarihi seçin.";
-
-kutular.style.display =
-"none";
-
+hata("Lütfen geçerli bir hesaplama tarihi girin.");
 return;
 
 }
 
+if(fark(d,bugun())>0){
 
-const simdi =
-new Date();
-
-
-const bugun = {
-
-yil:
-simdi.getFullYear(),
-
-ay:
-simdi.getMonth(),
-
-gun:
-simdi.getDate()
-
-};
-
-
-if(
-tarihKarsilastir(
-dogum,
-bugun
-) > 0
-){
-
-sonuc.textContent =
-"Doğum tarihi gelecekte olamaz.";
-
-kutular.style.display =
-"none";
-
+hata("Doğum tarihi bugünden sonra olamaz.");
 return;
 
 }
 
+if(fark(d,b)>0){
 
-/* TAMAMLANMIŞ YIL */
+hata("Hesaplama tarihi doğum tarihinden önce olamaz.");
+return;
 
-let yil =
-bugun.yil -
-dogum.yil;
+}
 
+const r = hesapla(d,b);
 
-let yilDonumu =
-yilEkle(
-dogum,
-yil
+const yasMetni =
+r.yil+" yıl, "+
+r.ay+" ay, "+
+r.gun+" gün";
+
+yaz("yilSonuc",r.yil+" yaş");
+
+yaz("tamYasSonuc",yasMetni);
+
+yaz(
+"toplamGunSonuc",
+sayiFormat.format(r.toplamGun)+" gün"
 );
 
-
-if(
-tarihKarsilastir(
-yilDonumu,
-bugun
-) > 0
-){
-
-yil--;
-
-yilDonumu =
-yilEkle(
-dogum,
-yil
+yaz(
+"haftaSonuc",
+sayiFormat.format(
+Math.floor(r.toplamGun/7)
+)+" hafta, "+
+(r.toplamGun%7)+" gün"
 );
 
-}
-
-
-/* TAMAMLANMIŞ AY */
-
-let ay =
-0;
-
-let ayDonumu =
-yilDonumu;
-
-
-while(
-ay < 11
-){
-
-const sonrakiAy =
-ayEkle(
-yilDonumu,
-ay + 1
+yaz(
+"aySonuc",
+sayiFormat.format(r.toplamAy)+" ay"
 );
 
-
-if(
-tarihKarsilastir(
-sonrakiAy,
-bugun
-) <= 0
-){
-
-ay++;
-
-ayDonumu =
-sonrakiAy;
-
-}
-else{
-
-break;
-
-}
-
-}
-
-
-/* KALAN GÜN */
-
-const gun =
-Math.round(
-(
-utcDegeri(bugun) -
-utcDegeri(ayDonumu)
-) /
-BIR_GUN
+yaz(
+"dogumGunuSonuc",
+haftaGunu(d)
 );
 
-
-/* TOPLAM GÜN */
-
-const toplamGun =
-Math.round(
-(
-utcDegeri(bugun) -
-utcDegeri(dogum)
-) /
-BIR_GUN
+yaz(
+"kalanGunSonuc",
+sayiFormat.format(r.kalan)+" gün"
 );
 
-
-/* BU YILKİ DOĞUM GÜNÜ */
-
-const buYilDogum =
-tarihOlustur(
-bugun.yil,
-dogum.ay,
-dogum.gun
+yaz(
+"sonrakiDogumSonuc",
+tarihYaz(r.sonraki)
 );
 
-
-const bugunDogumGunu =
-tarihKarsilastir(
-buYilDogum,
-bugun
-) === 0;
-
-
-/* EN YAKIN DOĞUM GÜNÜ / KALAN GÜN */
-
-let yakinDogum;
-
-
-if(
-tarihKarsilastir(
-buYilDogum,
-bugun
-) >= 0
-){
-
-yakinDogum =
-buYilDogum;
-
-}
-else{
-
-yakinDogum =
-tarihOlustur(
-bugun.yil + 1,
-dogum.ay,
-dogum.gun
+yaz(
+"sonrakiYasSonuc",
+r.sonrakiYas+" yaş"
 );
 
-}
-
-
-const kalanGun =
-Math.round(
-(
-utcDegeri(yakinDogum) -
-utcDegeri(bugun)
-) /
-BIR_GUN
+yaz(
+"hesapTarihiSonuc",
+tarihYaz(b)
 );
 
+let mesaj =
+tarihYaz(b)+
+" tarihindeki yaşınız: "+
+yasMetni+".";
 
-/* GERÇEK BİR SONRAKİ DOĞUM GÜNÜ */
+if(r.dogumGunu){
 
-let sonrakiDogum;
-
-
-if(
-bugunDogumGunu ||
-tarihKarsilastir(
-buYilDogum,
-bugun
-) < 0
-){
-
-sonrakiDogum =
-tarihOlustur(
-bugun.yil + 1,
-dogum.ay,
-dogum.gun
-);
-
-}
-else{
-
-sonrakiDogum =
-buYilDogum;
+mesaj +=
+" Seçilen tarih doğum gününüz! 🎉";
 
 }
 
+yaz("yasSonuc",mesaj);
 
-/* SONRAKİ ULAŞILACAK YAŞ */
-
-let sonrakiYas;
-
-
-if(
-bugunDogumGunu
-){
-
-sonrakiYas =
-yil + 1;
-
-}
-else{
-
-sonrakiYas =
-yil + 1;
+document.getElementById(
+"yasKutulari"
+).style.display = "grid";
 
 }
 
+const bugunDegeri =
+inputTarih(bugun());
 
-/* SONUÇLAR */
+document.getElementById(
+"dogumTarihi"
+).max = bugunDegeri;
 
-document
-.getElementById("yilSonuc")
-.textContent =
-yil +
-" yaş";
+document.getElementById(
+"hesapTarihi"
+).value = bugunDegeri;
 
-
-document
-.getElementById("tamYasSonuc")
-.textContent =
-yil +
-" yıl, " +
-ay +
-" ay, " +
-gun +
-" gün";
-
-
-document
-.getElementById("toplamGunSonuc")
-.textContent =
-new Intl.NumberFormat(
-"tr-TR"
-).format(
-toplamGun
-) +
-" gün";
-
-
-if(
-bugunDogumGunu
-){
-
-document
-.getElementById("kalanGunSonuc")
-.textContent =
-"Bugün 🎉";
-
-}
-else{
-
-document
-.getElementById("kalanGunSonuc")
-.textContent =
-new Intl.NumberFormat(
-"tr-TR"
-).format(
-kalanGun
-) +
-" gün";
-
-}
-
-
-document
-.getElementById("sonrakiYasSonuc")
-.textContent =
-sonrakiYas +
-" yaş";
-
-
-document
-.getElementById("sonrakiDogumSonuc")
-.textContent =
-tarihFormat(
-sonrakiDogum
-);
-
-
-if(
-bugunDogumGunu
-){
-
-sonuc.innerHTML =
-
-"<strong>" +
-
-yil +
-
-" yaşındasınız.</strong>" +
-
-"<br><br>" +
-
-"Tam yaşınız: <strong>" +
-
-yil +
-
-" yıl, " +
-
-ay +
-
-" ay, " +
-
-gun +
-
-" gün</strong>" +
-
-"<br><br>" +
-
-"<strong>Bugün doğum gününüz! 🎉</strong>" +
-
-"<br><br>" +
-
-"Bir sonraki doğum gününüz: <strong>" +
-
-tarihFormat(
-sonrakiDogum
-) +
-
-"</strong>";
-
-}
-else{
-
-sonuc.innerHTML =
-
-"<strong>" +
-
-yil +
-
-" yaşındasınız.</strong>" +
-
-"<br><br>" +
-
-"Tam yaşınız: <strong>" +
-
-yil +
-
-" yıl, " +
-
-ay +
-
-" ay, " +
-
-gun +
-
-" gün</strong>" +
-
-"<br>" +
-
-"Doğum gününüze <strong>" +
-
-new Intl.NumberFormat(
-"tr-TR"
-).format(
-kalanGun
-) +
-
-" gün</strong> kaldı.";
-
-}
-
-
-kutular.style.display =
-"grid";
-
-}
-
-
-document
-.getElementById("dogumTarihi")
-.addEventListener(
-"keydown",
+document.getElementById(
+"yasForm"
+).addEventListener(
+"submit",
 function(event){
 
-if(
-event.key === "Enter"
-){
+event.preventDefault();
 
 yasHesapla();
 
 }
-
-}
 );
 
+[
+"dogumTarihi",
+"hesapTarihi"
+].forEach(function(id){
 
-document
-.getElementById("dogumTarihi")
+document.getElementById(id)
 .addEventListener(
 "change",
 function(){
 
-if(
-this.value !== ""
-){
+const dogum =
+document.getElementById(
+"dogumTarihi"
+).value;
+
+const hesap =
+document.getElementById(
+"hesapTarihi"
+).value;
+
+if(dogum && hesap){
 
 yasHesapla();
 
-}
+}else{
+
+hata("Lütfen iki tarihi de seçin.");
 
 }
+
+}
 );
 
+});
 
-const bugunInput =
-new Date();
+const mevcutYil =
+bugun().y;
 
-
-const yilInput =
-bugunInput.getFullYear();
-
-
-const ayInput =
-String(
-bugunInput.getMonth() + 1
-).padStart(
-2,
-"0"
+const tablo =
+document.getElementById(
+"yasTablosu"
 );
 
+for(
+let yas=10;
+yas<=70;
+yas+=5
+){
 
-const gunInput =
-String(
-bugunInput.getDate()
-).padStart(
-2,
-"0"
-);
+const satir =
+document.createElement("tr");
 
+[
+mevcutYil-yas,
+(yas-1)+" yaş",
+yas+" yaş"
+].forEach(function(deger){
 
-document
-.getElementById("dogumTarihi")
-.max =
-yilInput +
-"-" +
-ayInput +
-"-" +
-gunInput;
+const hucre =
+document.createElement("td");
 
+hucre.textContent = deger;
 
-document
-.getElementById("year")
-.textContent =
-new Date().getFullYear();
+satir.appendChild(hucre);
+
+});
+
+tablo.appendChild(satir);
+
+}
+
+yaz("year",mevcutYil);
 
 </script>
 
