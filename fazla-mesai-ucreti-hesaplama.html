@@ -1,67 +1,46 @@
 <!doctype html>
 <html lang="tr">
 <head>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>Fazla Mesai Hesaplama 2026 | Fazla Çalışma Ücreti - Araclio</title>
+<title>Fazla Mesai Ücreti Hesaplama | %50 ve %25 Zamlı - Araclio</title>
 
-<meta
-name="description"
-content="2026 fazla mesai hesaplama aracı. %50 zamlı fazla çalışma ve %25 zamlı fazla sürelerle çalışma ücretini brüt olarak hesaplayın."
->
+<meta name="description" content="Aylık brüt maaş veya saatlik ücret üzerinden fazla mesai hesaplayın. %50 ve %25 zamlı çalışma ücretini, haftalık fazla mesai süresini ve serbest zaman karşılığını ücretsiz öğrenin.">
 
 <meta name="robots" content="index,follow">
 
-<meta
-name="google-adsense-account"
-content="ca-pub-7634654090472031"
->
+<meta name="google-adsense-account" content="ca-pub-7634654090472031">
 
-<script
-async
+<script async
 src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7634654090472031"
 crossorigin="anonymous">
 </script>
 
-<link
-rel="canonical"
-href="https://araclio.com/fazla-mesai-ucreti-hesaplama.html"
->
+<link rel="canonical" href="https://araclio.com/fazla-mesai-ucreti-hesaplama.html">
+
+<link rel="alternate" hreflang="tr" href="https://araclio.com/fazla-mesai-ucreti-hesaplama.html">
+<link rel="alternate" hreflang="x-default" href="https://araclio.com/fazla-mesai-ucreti-hesaplama.html">
 
 <link rel="stylesheet" href="style.css">
 
 <meta property="og:type" content="website">
-
-<meta
-property="og:title"
-content="Fazla Mesai Hesaplama 2026 | Araclio"
->
-
-<meta
-property="og:description"
-content="%50 zamlı fazla çalışma ve %25 zamlı fazla sürelerle çalışma için tahmini brüt ücretinizi hesaplayın."
->
-
-<meta
-property="og:url"
-content="https://araclio.com/fazla-mesai-ucreti-hesaplama.html"
->
-
+<meta property="og:title" content="Fazla Mesai Ücreti Hesaplama | Araclio">
+<meta property="og:description" content="Yüzde 50 ve yüzde 25 zamlı fazla çalışma sürelerini ve tahmini brüt mesai ücretini hesaplayın.">
+<meta property="og:url" content="https://araclio.com/fazla-mesai-ucreti-hesaplama.html">
 <meta property="og:site_name" content="Araclio">
 
 <style>
 
-.form-grid{
+.form-grid,
+.result-grid{
 display:grid;
-grid-template-columns:repeat(2,1fr);
+grid-template-columns:repeat(2,minmax(0,1fr));
 gap:14px;
 }
 
 .result-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:12px;
 margin-top:18px;
 }
 
@@ -70,11 +49,18 @@ background:#f5f5f5;
 padding:16px;
 border-radius:10px;
 color:#222;
+overflow-wrap:anywhere;
 }
 
 .result-box strong{
 display:block;
 margin-bottom:7px;
+}
+
+.total-box{
+background:#eaf8ef;
+border:1px solid #198754;
+color:#125c34;
 }
 
 .big-result{
@@ -101,6 +87,15 @@ color:#4d3d00;
 line-height:1.8;
 }
 
+.error-box{
+margin:16px 0;
+padding:14px;
+border:1px solid #b42318;
+border-radius:10px;
+background:#fff4f2;
+color:#7a271a;
+}
+
 .table-wrap{
 overflow-x:auto;
 margin-top:15px;
@@ -109,7 +104,7 @@ margin-top:15px;
 table{
 width:100%;
 border-collapse:collapse;
-min-width:620px;
+min-width:580px;
 }
 
 th,
@@ -119,8 +114,21 @@ border-bottom:1px solid rgba(127,127,127,.25);
 text-align:left;
 }
 
-#girdiSaatlik{
-display:none;
+input,
+select{
+width:100%;
+box-sizing:border-box;
+}
+
+[hidden]{
+display:none!important;
+}
+
+.action-buttons{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-top:16px;
 }
 
 @media(max-width:650px){
@@ -128,6 +136,10 @@ display:none;
 .form-grid,
 .result-grid{
 grid-template-columns:1fr;
+}
+
+.action-buttons button{
+width:100%;
 }
 
 }
@@ -138,12 +150,12 @@ grid-template-columns:1fr;
 {
   "@context":"https://schema.org",
   "@type":"WebApplication",
-  "name":"Fazla Mesai Hesaplama 2026",
+  "name":"Fazla Mesai Ücreti Hesaplama",
   "url":"https://araclio.com/fazla-mesai-ucreti-hesaplama.html",
   "applicationCategory":"FinanceApplication",
   "operatingSystem":"Any",
   "inLanguage":"tr-TR",
-  "description":"Yüzde 50 zamlı fazla çalışma ve yüzde 25 zamlı fazla sürelerle çalışma için tahmini brüt ücret hesaplayan ücretsiz araç.",
+  "description":"Yüzde 25 ve yüzde 50 zamlı fazla çalışma ücretlerini, haftalık çalışma sürelerini ve serbest zaman karşılığını hesaplayan ücretsiz araç.",
   "offers":{
     "@type":"Offer",
     "price":"0",
@@ -171,7 +183,7 @@ grid-template-columns:1fr;
     {
       "@type":"ListItem",
       "position":2,
-      "name":"Fazla Mesai Hesaplama",
+      "name":"Fazla Mesai Ücreti Hesaplama",
       "item":"https://araclio.com/fazla-mesai-ucreti-hesaplama.html"
     }
   ]
@@ -185,10 +197,10 @@ grid-template-columns:1fr;
   "mainEntity":[
     {
       "@type":"Question",
-      "name":"Fazla çalışma ücreti yüzde kaç zamlıdır?",
+      "name":"Fazla mesai ücreti yüzde kaç zamlıdır?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"4857 sayılı İş Kanununa göre fazla çalışmanın her saati için normal saatlik ücret yüzde 50 artırılarak ödenir."
+        "text":"4857 sayılı İş Kanununun genel hükümlerine göre fazla çalışma ücreti normal saatlik ücretin yüzde 50 artırılmasıyla hesaplanır."
       }
     },
     {
@@ -196,7 +208,15 @@ grid-template-columns:1fr;
       "name":"Fazla sürelerle çalışma yüzde kaç zamlıdır?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"Haftalık sözleşme süresinin 45 saatin altında olduğu durumda bu süreyi aşan ve 45 saate kadar yapılan fazla sürelerle çalışma için normal saatlik ücret yüzde 25 artırılır."
+        "text":"Haftalık sözleşme süresi 45 saatin altında olduğunda bu süreyi aşan ve 45 saate kadar yapılan fazla sürelerle çalışma genel olarak yüzde 25 zamlı hesaplanır."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"Fazla mesai ücreti nasıl hesaplanır?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Normal saatlik brüt ücret, ilgili zam katsayısı ve fazla çalışma süresi birbiriyle çarpılır."
       }
     },
     {
@@ -204,23 +224,15 @@ grid-template-columns:1fr;
       "name":"Yıllık fazla çalışma sınırı kaç saattir?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"4857 sayılı İş Kanununa göre fazla çalışma süresinin toplamı bir yılda 270 saatten fazla olamaz."
+        "text":"4857 sayılı İş Kanunundaki genel yıllık fazla çalışma sınırı çalışan başına 270 saattir."
       }
     },
     {
       "@type":"Question",
-      "name":"Fazla çalışma yerine serbest zaman kullanılabilir mi?",
+      "name":"Fazla mesai yerine serbest zaman kullanılabilir mi?",
       "acceptedAnswer":{
         "@type":"Answer",
-        "text":"Kanundaki şartlar kapsamında işçi zamlı ücret yerine fazla çalıştığı her saat için 1 saat 30 dakika, fazla sürelerle çalıştığı her saat için 1 saat 15 dakika serbest zaman kullanabilir."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"Resmi tatil çalışması normal fazla mesaiyle aynı mı?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Hayır. Ulusal bayram ve genel tatil günlerindeki ücret hakkı İş Kanununun 47. maddesinde ayrıca düzenlenmiştir."
+        "text":"İlgili şartlar kapsamında fazla çalışılan her saat için 1 saat 30 dakika, fazla sürelerle çalışılan her saat için 1 saat 15 dakika serbest zaman kullanılabilir."
       }
     }
   ]
@@ -235,9 +247,7 @@ grid-template-columns:1fr;
 
 <div class="wrap nav">
 
-<a class="brand" href="/">
-Araclio
-</a>
+<a class="brand" href="/">Araclio</a>
 
 <span class="tag">
 Ücretsiz Online Araçlar
@@ -251,22 +261,19 @@ Araclio
 
 <section class="hero">
 
-<p class="eyebrow">
-2026 • MAAŞ • ÇALIŞMA • FAZLA MESAİ
-</p>
-
 <h1>Fazla Mesai Ücreti Hesaplama</h1>
 
 <p>
-%50 zamlı fazla çalışma veya %25 zamlı fazla sürelerle
-çalışma için tahmini brüt hak edişinizi hesaplayın.
+Aylık brüt maaşınızı veya normal saatlik brüt ücretinizi
+girerek %25 ve %50 zamlı fazla çalışma ücretinizi hesaplayın.
+Haftalık çalışma süresine göre tahmini mesai hesabı yapın.
 </p>
 
 </section>
 
 <section class="card">
 
-<h2>Fazla Mesai Hesapla</h2>
+<h2>Fazla Mesai Hesaplayıcı</h2>
 
 <label for="hesapYontemi">
 Saatlik Ücret Hesaplama Yöntemi
@@ -275,7 +282,7 @@ Saatlik Ücret Hesaplama Yöntemi
 <select id="hesapYontemi">
 
 <option value="225">
-Haftalık 45 saatlik aylık ücret — Maaş ÷ 225
+45 saatlik aylık çalışma düzeni — Maaş ÷ 225
 </option>
 
 <option value="saatlik">
@@ -294,14 +301,14 @@ Aylık Brüt Maaş (TL)
 id="maas"
 type="number"
 min="0.01"
-step="0.01"
+step="any"
 inputmode="decimal"
 placeholder="Örnek: 45000"
 >
 
 </div>
 
-<div id="girdiSaatlik">
+<div id="girdiSaatlik" hidden>
 
 <label for="saatlikUcret">
 Normal Saatlik Brüt Ücret (TL)
@@ -311,107 +318,266 @@ Normal Saatlik Brüt Ücret (TL)
 id="saatlikUcret"
 type="number"
 min="0.01"
-step="0.01"
+step="any"
 inputmode="decimal"
-placeholder="Örnek: 220"
+placeholder="Örnek: 200"
 >
 
 </div>
+
+<label for="sureYontemi">
+Mesai Süresi Hesaplama Yöntemi
+</label>
+
+<select id="sureYontemi">
+
+<option value="manuel">
+Mesai saatlerini kendim gireceğim
+</option>
+
+<option value="haftalik">
+Haftalık çalışma süresinden hesapla
+</option>
+
+</select>
+
+<div id="manuelGirdiler" class="form-grid">
+
+<div>
+
+<label for="saat50">
+%50 Zamlı Fazla Çalışma (Saat)
+</label>
+
+<input
+id="saat50"
+type="number"
+min="0"
+step="any"
+inputmode="decimal"
+value="0"
+>
+
+</div>
+
+<div>
+
+<label for="saat25">
+%25 Zamlı Fazla Sürelerle Çalışma (Saat)
+</label>
+
+<input
+id="saat25"
+type="number"
+min="0"
+step="any"
+inputmode="decimal"
+value="0"
+>
+
+</div>
+
+</div>
+
+<div id="haftalikGirdiler" hidden>
 
 <div class="form-grid">
 
 <div>
 
-<label for="saat">
-Fazla Çalışma Süresi (saat)
+<label for="normalHafta">
+Sözleşmedeki Haftalık Normal Çalışma (Saat)
 </label>
 
 <input
-id="saat"
+id="normalHafta"
 type="number"
 min="0.01"
-step="0.01"
+max="45"
+step="any"
+value="45"
 inputmode="decimal"
-placeholder="Örnek: 10"
 >
 
 </div>
 
 <div>
 
-<label for="tur">
-Çalışma Türü
+<label for="fiiliHafta">
+Fiilen Çalışılan Haftalık Toplam Süre (Saat)
 </label>
 
-<select id="tur">
-
-<option value="1.5">
-Fazla çalışma — %50 zamlı
-</option>
-
-<option value="1.25">
-Fazla sürelerle çalışma — %25 zamlı
-</option>
-
-</select>
+<input
+id="fiiliHafta"
+type="number"
+min="0"
+max="168"
+step="any"
+placeholder="Örnek: 50"
+inputmode="decimal"
+>
 
 </div>
 
 </div>
 
-<button type="button" onclick="hesapla()">
-Mesai Ücretini Hesapla
-</button>
-
-<div id="sonuc" class="result" aria-live="polite">
-Bilgileri girerek hesaplama yapın.
-</div>
-
-<div id="sonucKutulari" class="result-grid" style="display:none;">
-
-<div class="result-box">
-<strong>Normal Saatlik Ücret</strong>
-<span id="normalSaatlik">-</span>
-</div>
-
-<div class="result-box">
-<strong>Zamlı Saatlik Ücret</strong>
-<span id="zamliSaatlik">-</span>
-</div>
-
-<div class="result-box">
-<strong>Çalışma Süresi</strong>
-<span id="sureSonuc">-</span>
-</div>
-
-<div class="result-box">
-<strong>Toplam Brüt Hak Ediş</strong>
-<span id="toplamSonuc" class="big-result">-</span>
-</div>
+<p>
+Ara dinlenmeleri hariç çalışma süresini girin.
+Haftalık otomatik hesaplama, denkleştirme ve özel çalışma
+hükümlerinin bulunmadığı genel durum için hazırlanmıştır.
+Kısmi süreli çalışma ve özel çalışma rejimleri için kullanılmamalıdır.
+</p>
 
 </div>
 
 <div class="warning-box">
 
-<strong>225 böleni uyarısı</strong>
+<strong>Saatlik ücret hakkında:</strong>
 
-<br><br>
+<p>
+Maaşın 225'e bölünmesi, haftalık 45 saatlik aylık ücret
+düzeninde kullanılan yaygın hesaplama yöntemidir.
+</p>
 
-Aylık brüt ücretin 225'e bölünmesi,
-haftalık 45 saatlik çalışma düzenindeki yaygın hesap yöntemidir.
-
-<br><br>
-
-Haftalık sözleşme süreniz 45 saatin altındaysa normal saatlik
-ücretiniz her durumda maaş ÷ 225 olmayabilir.
-
-<br><br>
-
-Bu durumda bordronuzdaki veya sözleşmenize göre belirlenen
-<strong>normal saatlik brüt ücreti</strong>
-kullanmanız daha uygundur.
+<p>
+Haftalık normal çalışma süreniz 45 saatin altındaysa
+veya %25 zamlı çalışma hesabı yapacaksanız,
+bordronuzdaki ya da sözleşmenize uygun normal saatlik
+brüt ücreti kullanın.
+</p>
 
 </div>
+
+<div class="action-buttons">
+
+<button type="button" onclick="hesapla()">
+Mesai Ücretini Hesapla
+</button>
+
+<button type="button" onclick="temizle()">
+Temizle
+</button>
+
+</div>
+
+<div id="sonuc" class="result" aria-live="polite">
+Bilgileri girerek hesaplama yapın.
+</div>
+
+<div id="sonucKutulari" class="result-grid" hidden>
+
+<div class="result-box">
+
+<strong>Normal Saatlik Brüt Ücret</strong>
+
+<span id="normalSaatlik">-</span>
+
+</div>
+
+<div class="result-box">
+
+<strong>Toplam Mesai Süresi</strong>
+
+<span id="sureSonuc">-</span>
+
+</div>
+
+<div class="result-box">
+
+<strong>%50 Zamlı Saatlik Ücret</strong>
+
+<span id="zamli50">-</span>
+
+</div>
+
+<div class="result-box">
+
+<strong>%25 Zamlı Saatlik Ücret</strong>
+
+<span id="zamli25">-</span>
+
+</div>
+
+<div class="result-box">
+
+<strong>%50 Zamlı Çalışma Tutarı</strong>
+
+<span id="tutar50">-</span>
+
+<p id="sure50">-</p>
+
+</div>
+
+<div class="result-box">
+
+<strong>%25 Zamlı Çalışma Tutarı</strong>
+
+<span id="tutar25">-</span>
+
+<p id="sure25">-</p>
+
+</div>
+
+<div class="result-box">
+
+<strong>Zamlı Ücret Yerine Olası Serbest Zaman</strong>
+
+<span id="serbestZaman">-</span>
+
+</div>
+
+<div class="result-box total-box">
+
+<strong>Toplam Tahmini Brüt Mesai Ücreti</strong>
+
+<span id="toplamSonuc" class="big-result">-</span>
+
+</div>
+
+</div>
+
+<noscript>
+
+<p>
+Hesaplama yapabilmek için tarayıcınızda
+JavaScript etkin olmalıdır.
+</p>
+
+</noscript>
+
+</section>
+
+<section class="card">
+
+<h2>Fazla Mesai Nasıl Hesaplanır?</h2>
+
+<p>
+Fazla mesai hesaplamasında normal saatlik brüt ücret,
+çalışma süresi ve uygulanacak zam katsayısı kullanılır.
+</p>
+
+<div class="info-box">
+
+<strong>Fazla mesai formülü:</strong>
+
+<p>
+Normal saatlik brüt ücret × Zam katsayısı × Mesai süresi
+</p>
+
+<p>
+%50 zamlı çalışma katsayısı: 1,50
+</p>
+
+<p>
+%25 zamlı çalışma katsayısı: 1,25
+</p>
+
+</div>
+
+<p>
+Her iki çalışma türünün bulunduğu durumlarda tutarlar
+ayrı ayrı hesaplanarak birleştirilir.
+</p>
 
 </section>
 
@@ -420,27 +586,21 @@ kullanmanız daha uygundur.
 <h2>Fazla Çalışma Nedir?</h2>
 
 <p>
-4857 sayılı İş Kanununda, denkleştirme uygulamasına ilişkin
-istisnalar saklı olmak üzere haftalık
-<strong>45 saati aşan çalışmalar</strong>
-fazla çalışma olarak düzenlenmiştir.
+4857 sayılı İş Kanununun 41. maddesindeki genel kurala göre,
+denkleştirme hükümleri dikkate alınmak şartıyla,
+haftalık 45 saatin üzerindeki çalışmalar fazla çalışmadır.
+</p>
+
+<p>
+Fazla çalışılan her saat için normal saatlik ücretin
+%50 artırılmış tutarı esas alınır.
 </p>
 
 <div class="info-box">
 
-<strong>Fazla çalışma:</strong>
-
-<br><br>
-
-Normal saatlik ücret × 1,50
+<strong>Normal saatlik ücret × 1,50</strong>
 
 </div>
-
-<p>
-Yani her bir fazla çalışma saati normal saatlik ücretin
-<strong>%50 artırılmış</strong>
-tutarı üzerinden hesaplanır.
-</p>
 
 </section>
 
@@ -449,27 +609,22 @@ tutarı üzerinden hesaplanır.
 <h2>Fazla Sürelerle Çalışma Nedir?</h2>
 
 <p>
-Haftalık çalışma süresi sözleşmeyle 45 saatin altında
-belirlenmişse, sözleşmedeki haftalık süreyi aşan ancak
-45 saate kadar yapılan çalışmalar
-<strong>fazla sürelerle çalışma</strong>
-olarak adlandırılır.
+Haftalık normal çalışma süresi sözleşmeyle 45 saatin altında
+belirlenmişse, bu sürenin üzerinde ve 45 saate kadar yapılan
+çalışmalar genel şartlar kapsamında fazla sürelerle çalışma
+olarak değerlendirilir.
 </p>
 
 <div class="info-box">
 
-<strong>Fazla sürelerle çalışma:</strong>
-
-<br><br>
-
-Normal saatlik ücret × 1,25
+<strong>Normal saatlik ücret × 1,25</strong>
 
 </div>
 
 <p>
-Örneğin haftalık sözleşme süresi 40 saat olan bir işçinin
-44 saat çalışması halinde genel kural uyarınca 4 saat
-fazla sürelerle çalışma oluşur.
+Örneğin haftalık normal çalışma süresi 40 saat olan ve özel
+bir çalışma hükmüne tabi olmayan bir işçinin 44 saat çalışması
+halinde, genel hesapta 4 saat fazla sürelerle çalışma oluşur.
 </p>
 
 </section>
@@ -479,105 +634,76 @@ fazla sürelerle çalışma oluşur.
 <h2>45 Saatlik Çalışmada 225 Saat Hesabı</h2>
 
 <p>
-Haftalık 45 saatlik normal çalışma düzeninde aylık maktu
-ücret üzerinden yapılan yaygın hesapta saatlik brüt ücret:
+Haftalık 45 saatlik aylık maktu ücret düzeninde kullanılan
+yaygın yöntemde normal saatlik ücret, aylık brüt maaşın
+225'e bölünmesiyle bulunur.
 </p>
 
 <div class="info-box">
 
-Aylık Brüt Ücret ÷ 225
+<strong>Aylık Brüt Maaş ÷ 225</strong>
 
 </div>
 
 <p>
-olarak hesaplanır.
+Örneğin aylık brüt maaş 45.000 TL ise:
 </p>
 
 <div class="info-box">
 
-Örnek:
-
-<br><br>
-
-45.000 TL ÷ 225
-
-<br><br>
-
-=
-
-<br><br>
-
-<strong>200 TL normal saatlik brüt ücret</strong>
+45.000 ÷ 225 = <strong>200 TL</strong>
 
 </div>
+
+<p>
+Haftalık sözleşme süresi daha düşük olduğunda aynı bölenin
+otomatik olarak kullanılması doğru olmayabilir.
+Bu nedenle normal saatlik ücretin ayrıca belirlenmesi gerekir.
+</p>
 
 </section>
 
 <section class="card">
 
-<h2>45 Saatten Az Sözleşmede Neden 225 Her Zaman Kullanılmaz?</h2>
+<h2>45.000 TL Maaşla 10 Saat Fazla Mesai Ne Kadar?</h2>
 
 <p>
-Haftalık normal çalışma süresi iş sözleşmesiyle
-45 saatin altında belirlenmiş olabilir.
-</p>
-
-<p>
-Bu durumda işçinin normal saatlik ücretinin hesabında
-45 saat çalışıyormuş gibi otomatik şekilde 225 böleninin
-kullanılması her somut durumda doğru olmayabilir.
-</p>
-
-<div class="warning-box">
-
-Bu nedenle haftalık normal süreniz 45 saatin altındaysa,
-hesaplayıcıda
-<strong>“Normal saatlik brüt ücreti kendim gireceğim”</strong>
-seçeneğini kullanın.
-
-</div>
-
-</section>
-
-<section class="card">
-
-<h2>45.000 TL Maaşla 10 Saat Fazla Çalışma</h2>
-
-<p>
-Haftalık 45 saatlik çalışma düzenindeki örnek:
+Haftalık 45 saatlik normal çalışma düzeninde,
+45.000 TL aylık brüt ücret üzerinden örnek hesaplama:
 </p>
 
 <div class="info-box">
 
-45.000 ÷ 225
+<p>
+Normal saatlik ücret: 45.000 ÷ 225 = 200 TL
+</p>
 
-=
+<p>
+%50 zamlı saatlik ücret: 200 × 1,50 = 300 TL
+</p>
 
-<strong>200 TL normal saatlik ücret</strong>
-
-<br><br>
-
-200 × 1,50
-
-=
-
-<strong>300 TL fazla çalışma saat ücreti</strong>
-
-<br><br>
-
-300 × 10
-
-=
-
-<strong>3.000 TL brüt fazla çalışma ücreti</strong>
+<p>
+10 saatlik çalışma: 300 × 10 = <strong>3.000 TL</strong>
+</p>
 
 </div>
+
+<p>
+Hesaplanan tutar vergi ve prim kesintilerinden önceki
+örnek brüt fazla çalışma ücretidir.
+</p>
 
 </section>
 
 <section class="card">
 
-<h2>%25 ve %50 Ne Zaman Kullanılır?</h2>
+<h2>40 Saatlik Sözleşmede 48 Saat Çalışma Örneği</h2>
+
+<p>
+Genel hesaplama koşullarının geçerli olduğu,
+haftalık sözleşme süresi 40 saat olan bir çalışanın
+48 saat çalıştığını varsayalım.
+</p>
 
 <div class="table-wrap">
 
@@ -586,9 +712,75 @@ Haftalık 45 saatlik çalışma düzenindeki örnek:
 <thead>
 
 <tr>
-<th>Çalışma</th>
+<th>Çalışma Türü</th>
+<th>Süre</th>
+<th>Oran</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>Normal çalışma</td>
+<td>40 saat</td>
+<td>Normal ücret</td>
+</tr>
+
+<tr>
+<td>Fazla sürelerle çalışma</td>
+<td>5 saat</td>
+<td>%25 zamlı</td>
+</tr>
+
+<tr>
+<td>Fazla çalışma</td>
+<td>3 saat</td>
+<td>%50 zamlı</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<p>
+Normal saatlik brüt ücret 200 TL kabul edilirse:
+</p>
+
+<div class="info-box">
+
+<p>
+5 × 200 × 1,25 = 1.250 TL
+</p>
+
+<p>
+3 × 200 × 1,50 = 900 TL
+</p>
+
+<p>
+<strong>Toplam örnek brüt mesai ücreti: 2.150 TL</strong>
+</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>%25 ve %50 Zam Hangi Durumlarda Uygulanır?</h2>
+
+<div class="table-wrap">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Çalışma Türü</th>
 <th>Genel Durum</th>
-<th>Zam</th>
+<th>Zam Oranı</th>
 </tr>
 
 </thead>
@@ -597,13 +789,13 @@ Haftalık 45 saatlik çalışma düzenindeki örnek:
 
 <tr>
 <td>Fazla sürelerle çalışma</td>
-<td>Sözleşme süresinin üzeri, 45 saate kadar</td>
+<td>Sözleşme süresini aşan ve 45 saate kadar olan çalışma</td>
 <td>%25</td>
 </tr>
 
 <tr>
 <td>Fazla çalışma</td>
-<td>Haftalık 45 saatin üzeri</td>
+<td>Haftalık 45 saati aşan çalışma</td>
 <td>%50</td>
 </tr>
 
@@ -614,240 +806,21 @@ Haftalık 45 saatlik çalışma düzenindeki örnek:
 </div>
 
 <p>
-İş veya toplu iş sözleşmesiyle işçi lehine daha yüksek
-oranlar belirlenmiş olabilir.
+İş sözleşmesi veya toplu iş sözleşmesinde işçi lehine
+daha yüksek oranlar bulunabilir.
 </p>
 
 </section>
 
 <section class="card">
 
-<h2>Fazla Çalışma Sürelerinde Yuvarlama</h2>
+<h2>Fazla Mesai Ücreti Örnekleri</h2>
 
 <p>
-Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliğine göre
-fazla çalışma sürelerinin hesabında:
+Aşağıdaki tutarlar haftalık 45 saatlik çalışma düzeni,
+225 böleni ve 10 saatlik %50 zamlı fazla çalışma varsayımıyla
+hazırlanmıştır.
 </p>
-
-<div class="info-box">
-
-<strong>Yarım saatten az süre:</strong>
-
-<br>
-
-30 dakika
-
-<br><br>
-
-<strong>Yarım saati aşan süre:</strong>
-
-<br>
-
-1 saat
-
-</div>
-
-<div class="warning-box">
-
-Bu hesaplayıcı girdiğiniz toplam saat değerini doğrudan kullanır.
-
-<br><br>
-
-Örneğin farklı günlerde yapılmış çok sayıda kısa çalışmanın
-mevzuattaki yuvarlama kuralına göre değerlendirilmesi gerekiyorsa
-bu süreleri tek toplam sayı olarak girmek resmî bordro hesabıyla
-aynı sonucu vermeyebilir.
-
-</div>
-
-</section>
-
-<section class="card">
-
-<h2>Yıllık Fazla Çalışma Sınırı</h2>
-
-<p>
-4857 sayılı İş Kanununa göre fazla çalışma süresinin toplamı
-bir yılda:
-</p>
-
-<div class="info-box">
-
-<strong>270 saatten fazla olamaz.</strong>
-
-</div>
-
-<p>
-Bu sınır çalışan bazında değerlendirilir.
-</p>
-
-</section>
-
-<section class="card">
-
-<h2>Fazla Çalışma Yerine Serbest Zaman</h2>
-
-<p>
-Kanundaki şartlar kapsamında işçi, zamlı ücret yerine
-serbest zaman kullanmayı tercih edebilir.
-</p>
-
-<div class="info-box">
-
-<strong>1 saat fazla çalışma:</strong>
-
-<br>
-
-1 saat 30 dakika serbest zaman
-
-<br><br>
-
-<strong>1 saat fazla sürelerle çalışma:</strong>
-
-<br>
-
-1 saat 15 dakika serbest zaman
-
-</div>
-
-<p>
-Hak edilen serbest zaman genel olarak altı aylık süre
-içinde kullandırılır.
-</p>
-
-</section>
-
-<section class="card">
-
-<h2>Resmî Tatil Çalışması Fazla Mesaiyle Aynı mı?</h2>
-
-<p>
-Hayır.
-</p>
-
-<p>
-Ulusal bayram ve genel tatil günü çalışması,
-İş Kanununun fazla çalışma hükmünden ayrı olarak
-47. maddede düzenlenmiştir.
-</p>
-
-<div class="info-box">
-
-Genel kural olarak işçi tatil gününde çalışmazsa o günün
-ücretine hak kazanır.
-
-<br><br>
-
-Tatil yapmayarak çalışırsa ayrıca çalıştığı her gün için
-<strong>bir günlük ücret</strong>
-ödenir.
-
-</div>
-
-<div class="warning-box">
-
-Bu nedenle yalnızca
-<strong>“resmî tatilde çalıştım”</strong>
-bilgisiyle bu sayfadaki %50 fazla çalışma formülünü
-otomatik olarak kullanmak doğru değildir.
-
-</div>
-
-</section>
-
-<section class="card">
-
-<h2>Hafta Tatili Çalışması</h2>
-
-<p>
-Hafta tatilindeki çalışma da yalnızca bu sayfadaki basit
-%50 formülüne indirgenmemelidir.
-</p>
-
-<p>
-Haftalık toplam çalışma süresi, hafta tatili hakkı,
-ücret türü ve somut çalışma düzeni birlikte değerlendirilmelidir.
-</p>
-
-</section>
-
-<section class="card">
-
-<h2>Denkleştirme Fazla Mesaiyi Etkiler mi?</h2>
-
-<p>
-Evet.
-</p>
-
-<p>
-Kanundaki şartlara uygun bir denkleştirme uygulamasında,
-bazı haftalarda 45 saatin üzerinde çalışma yapılması tek başına
-otomatik fazla çalışma anlamına gelmeyebilir.
-</p>
-
-<p>
-Denkleştirme dönemindeki ortalama haftalık çalışma süresi
-ayrıca dikkate alınır.
-</p>
-
-</section>
-
-<section class="card">
-
-<h2>Günlük Çalışma Süresi de Önemli mi?</h2>
-
-<p>
-Evet. Fazla çalışma değerlendirmesi yalnızca aylık toplam
-saat üzerinden yapılmaz.
-</p>
-
-<p>
-Günlük çalışma sınırları, gece çalışması ve mevzuatta
-fazla çalışma yapılamayacak işler gibi özel hükümler bulunabilir.
-</p>
-
-<div class="warning-box">
-
-Yer altı maden işleri gibi bazı çalışma türlerinde farklı
-süre ve zam oranları geçerlidir.
-
-<br><br>
-
-Bu genel hesaplayıcı bu özel çalışma türleri için
-kullanılmamalıdır.
-
-</div>
-
-</section>
-
-<section class="card">
-
-<h2>Fazla Mesai Brüt mü Net mi?</h2>
-
-<p>
-Bu hesaplayıcı
-<strong>brüt fazla çalışma hak edişini</strong>
-hesaplar.
-</p>
-
-<p>
-Net bordro ödemesi; SGK primi, işsizlik sigortası primi,
-gelir vergisi matrahı ve çalışanın o dönemdeki diğer bordro
-unsurlarına göre değişebilir.
-</p>
-
-<p>
-Maaş hesabı için:
-<a href="/brut-net-maas-hesaplama.html">
-Brüt Net Maaş Hesaplama →
-</a>
-</p>
-
-</section>
-
-<section class="card">
-
-<h2>Fazla Mesai Örnekleri</h2>
 
 <div class="table-wrap">
 
@@ -856,9 +829,9 @@ Brüt Net Maaş Hesaplama →
 <thead>
 
 <tr>
-<th>Aylık Brüt Ücret</th>
+<th>Aylık Brüt Maaş</th>
 <th>Normal Saatlik</th>
-<th>10 Saat %50</th>
+<th>10 Saat Mesai</th>
 </tr>
 
 </thead>
@@ -895,6 +868,18 @@ Brüt Net Maaş Hesaplama →
 <td>4.000 TL</td>
 </tr>
 
+<tr>
+<td>75.000 TL</td>
+<td>333,33 TL</td>
+<td>5.000 TL</td>
+</tr>
+
+<tr>
+<td>90.000 TL</td>
+<td>400 TL</td>
+<td>6.000 TL</td>
+</tr>
+
 </tbody>
 
 </table>
@@ -902,9 +887,198 @@ Brüt Net Maaş Hesaplama →
 </div>
 
 <p>
-Tablodaki örnekler haftalık 45 saatlik çalışma düzeninde
-<strong>maaş ÷ 225</strong>
-yöntemine göre hazırlanmıştır.
+Tablodaki maaşlar matematiksel örneklerdir;
+resmî asgari ücret tutarlarını ifade etmez.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Fazla Çalışma Sürelerinde Yuvarlama</h2>
+
+<p>
+İş Kanununa İlişkin Fazla Çalışma ve Fazla Sürelerle
+Çalışma Yönetmeliğinin 5. maddesinde,
+yarım saatten kısa fazla çalışma sürelerinin yarım saat,
+yarım saati geçen sürelerin ise bir saat olarak
+değerlendirilmesine ilişkin hüküm bulunur.
+</p>
+
+<div class="warning-box">
+
+Bu araç girilen süreleri doğrudan hesaplar.
+Günlere ait çalışma sürelerine otomatik mevzuat yuvarlaması
+uygulamaz.
+
+<p>
+Bu nedenle birden fazla güne ait kısa çalışma sürelerini,
+uygulanması gereken yuvarlama kurallarını değerlendirmeden
+tek bir toplam sayı olarak girmek bordro hesabıyla farklı
+sonuç verebilir.
+</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Yıllık Fazla Çalışma Sınırı Kaç Saattir?</h2>
+
+<p>
+4857 sayılı İş Kanunundaki genel yıllık fazla çalışma sınırı
+çalışan başına 270 saattir.
+</p>
+
+<p>
+Hesaplama aracı yıllık çalışma kayıtlarını takip etmez
+ve bu sınıra uygunluk denetimi yapmaz.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Fazla Mesai Yerine Serbest Zaman Hesaplama</h2>
+
+<p>
+Mevzuattaki şartlar ve gerekli başvuru kapsamında çalışan,
+zamlı ücret yerine serbest zaman kullanmayı tercih edebilir.
+</p>
+
+<div class="info-box">
+
+<p>
+1 saat fazla çalışma:
+<strong>1 saat 30 dakika serbest zaman</strong>
+</p>
+
+<p>
+1 saat fazla sürelerle çalışma:
+<strong>1 saat 15 dakika serbest zaman</strong>
+</p>
+
+</div>
+
+<p>
+Serbest zamanın kullanımı ilgili mevzuat hükümleri ve
+işyerindeki uygulama şartlarına tabidir.
+Kanunda altı aylık kullanım süresi düzenlenmiştir.
+</p>
+
+<p>
+Hesaplayıcıdaki serbest zaman sonucu,
+ücretin yanında otomatik olarak kazanılan ek bir hak değil,
+zamlı ücret yerine kullanılabilecek karşılığın tahminidir.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Resmî Tatil Çalışması Fazla Mesaiyle Aynı mı?</h2>
+
+<p>
+Hayır. Ulusal bayram ve genel tatil çalışmasına ilişkin
+ücret hakkı İş Kanununun 47. maddesinde ayrıca düzenlenir.
+</p>
+
+<p>
+Genel kurala göre tatil gününde çalışılması halinde
+normal tatil ücretine ek olarak çalışılan gün için
+bir günlük ücret ödenir.
+</p>
+
+<p>
+Resmî tatil çalışmasının ayrıca fazla çalışma oluşturup
+oluşturmadığı somut çalışma düzenine göre değerlendirilir.
+</p>
+
+<div class="warning-box">
+
+Bu araç resmî tatil ücretini bağımsız olarak hesaplamaz.
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Hafta Tatili ve Fazla Çalışma</h2>
+
+<p>
+Hafta tatilinde gerçekleştirilen çalışma,
+sadece %50 zamlı mesai formülüyle değerlendirilmemelidir.
+Haftalık çalışma süresi, hafta tatili hakkı, ücret türü ve
+çalışma düzeni birlikte dikkate alınmalıdır.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Denkleştirme Uygulaması Fazla Mesaiyi Etkiler mi?</h2>
+
+<p>
+Kanundaki şartlara uygun denkleştirme uygulamalarında,
+bazı haftalarda 45 saatten fazla çalışılmış olması
+tek başına fazla çalışma oluştuğu anlamına gelmeyebilir.
+</p>
+
+<p>
+Denkleştirme dönemindeki ortalama haftalık çalışma süresinin
+ayrıca değerlendirilmesi gerekir.
+</p>
+
+</section>
+
+<section class="card">
+
+<h2>Günlük Çalışma Süresi ve Özel Çalışma Hükümleri</h2>
+
+<p>
+Günlük çalışma sınırları, gece çalışması, fazla çalışma
+yapılması yasak olan işler ve çalışanlara ilişkin özel
+hükümler de dikkate alınmalıdır.
+</p>
+
+<p>
+Yer altı maden işleri, kısmi süreli çalışma ve diğer
+özel çalışma rejimleri genel hesaplamadan ayrı
+değerlendirilmelidir.
+</p>
+
+<div class="warning-box">
+
+Bu aracın matematiksel sonuç göstermesi,
+girilen çalışma düzeninin hukuken uygun olduğu anlamına gelmez.
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Fazla Mesai Brüt mü Net mi Hesaplanır?</h2>
+
+<p>
+Araclio fazla mesai hesaplayıcısı tahmini brüt mesai
+ücretini gösterir.
+</p>
+
+<p>
+Net ödeme; gelir vergisi matrahı, SGK primi,
+işsizlik sigortası primi ve bordrodaki diğer unsurlara
+göre değişebilir.
+</p>
+
+<p>
+Maaş hesabı için
+<a href="/brut-net-maas-hesaplama.html">
+Brüt Net Maaş Hesaplama
+</a>
+aracını inceleyebilirsiniz.
 </p>
 
 </section>
@@ -913,104 +1087,155 @@ yöntemine göre hazırlanmıştır.
 
 <h2>Sık Sorulan Sorular</h2>
 
-<h3>Fazla mesai yüzde kaç zamlıdır?</h3>
+<h3>Fazla mesai ücreti yüzde kaç zamlıdır?</h3>
 
 <p>
-Haftalık 45 saati aşan fazla çalışma için normal saatlik
-ücret genel olarak
-<strong>%50 artırılır.</strong>
+4857 sayılı İş Kanununun genel hükümlerine göre fazla çalışma
+ücreti normal saatlik ücretin yüzde 50 artırılmasıyla hesaplanır.
 </p>
 
 <h3>Fazla sürelerle çalışma yüzde kaç zamlıdır?</h3>
 
 <p>
-Sözleşmedeki haftalık süre 45 saatin altındaysa,
-bu süreyi aşan ve 45 saate kadar yapılan çalışmalar için
-normal saatlik ücret
-<strong>%25 artırılır.</strong>
+Haftalık sözleşme süresi 45 saatin altında olduğunda
+bu süreyi aşan ve 45 saate kadar yapılan fazla sürelerle çalışma
+genel olarak yüzde 25 zamlı hesaplanır.
 </p>
 
-<h3>Her maaş 225'e mi bölünür?</h3>
+<h3>Fazla mesai ücreti nasıl hesaplanır?</h3>
 
 <p>
-Hayır. 225 böleni özellikle haftalık 45 saatlik aylık
-çalışma düzenindeki yaygın hesaplama içindir.
-Haftalık normal çalışma süresi daha düşükse saatlik ücret
-ayrıca değerlendirilmelidir.
+Normal saatlik brüt ücret, ilgili zam katsayısı ve
+fazla çalışma süresi birbiriyle çarpılır.
 </p>
 
-<h3>40 saatlik sözleşmede 44 saat çalışırsam ne olur?</h3>
+<h3>Her maaş 225'e bölünür mü?</h3>
 
 <p>
-Genel kurala göre 40 ile 44 saat arasındaki 4 saat
-fazla sürelerle çalışma niteliğindedir ve normal saatlik
-ücret %25 artırılarak hesaplanır.
+Hayır. Bu yöntem özellikle haftalık 45 saatlik aylık ücret
+düzeninde kullanılır. Diğer çalışma düzenlerinde normal saatlik
+ücret ayrıca belirlenmelidir.
 </p>
 
-<h3>Yıllık fazla çalışma sınırı kaç saat?</h3>
+<h3>Yıllık fazla çalışma sınırı kaç saattir?</h3>
 
 <p>
-Genel sınır
-<strong>270 saattir.</strong>
+4857 sayılı İş Kanunundaki genel yıllık fazla çalışma sınırı
+çalışan başına 270 saattir.
 </p>
 
-<h3>Fazla çalışma yerine izin kullanılabilir mi?</h3>
+<h3>Fazla mesai yerine serbest zaman kullanılabilir mi?</h3>
 
 <p>
-Kanundaki şartlar kapsamında evet. Fazla çalışma için
-her saate 1 saat 30 dakika, fazla sürelerle çalışma için
-her saate 1 saat 15 dakika serbest zaman söz konusu olabilir.
+İlgili şartlar kapsamında fazla çalışılan her saat için
+1 saat 30 dakika, fazla sürelerle çalışılan her saat için
+1 saat 15 dakika serbest zaman kullanılabilir.
 </p>
 
-<h3>Resmî tatil çalışması %50 fazla mesai midir?</h3>
+<h3>Resmî tatil çalışması doğrudan %50 zamlı mesai midir?</h3>
 
 <p>
-Doğrudan böyle kabul edilmez. Ulusal bayram ve genel tatil
-ücreti İş Kanununun 47. maddesinde ayrıca düzenlenmiştir.
+Hayır. Ulusal bayram ve genel tatil ücreti
+İş Kanununun 47. maddesinde ayrıca düzenlenmiştir.
 </p>
 
-<h3>Bu araç net fazla mesai ücretini hesaplar mı?</h3>
+<h3>Bu araç net mesai ücretini gösterir mi?</h3>
 
 <p>
-Hayır. Araç brüt tahmini hak edişi hesaplar.
+Hayır. Sonuçlar tahmini brüt mesai ücretidir.
+</p>
+
+<h3>Fazla mesai hesaplama ücretsiz mi?</h3>
+
+<p>
+Evet. Araclio fazla mesai hesaplama aracı
+ücretsizdir ve üyelik gerektirmez.
 </p>
 
 </section>
 
 <section class="card">
 
-<h2>Kaynak ve Bilgilendirme</h2>
+<h2>Resmî Kaynaklar ve Hesaplama Açıklaması</h2>
+
+<p>
+Bu hesaplayıcı, genel fazla çalışma hükümlerine dayanan
+matematiksel tahminler üretir.
+</p>
+
+<ul>
+
+<li>
+
+<a
+href="https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4857.pdf"
+target="_blank"
+rel="noopener noreferrer"
+>
+4857 Sayılı İş Kanunu
+</a>
+
+— Özellikle 41, 47 ve 63. maddeler.
+
+</li>
+
+<li>
+
+<a
+href="https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.6249.htm"
+target="_blank"
+rel="noopener noreferrer"
+>
+İş Kanununa İlişkin Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği
+</a>
+
+— Fazla çalışma oranları, süre sınırları ve serbest zaman hükümleri.
+
+</li>
+
+<li>
+
+<a
+href="https://www.csgb.gov.tr/"
+target="_blank"
+rel="noopener noreferrer"
+>
+Çalışma ve Sosyal Güvenlik Bakanlığı
+</a>
+
+</li>
+
+</ul>
 
 <div class="warning-box">
 
-Bu hesaplayıcı genel nitelikte bilgilendirme ve
-matematiksel hesaplama amacıyla hazırlanmıştır.
+<strong>Önemli Bilgilendirme</strong>
 
-<br><br>
-
-Gerçek alacak; işçinin haftalık normal çalışma süresi,
-fiili çalışma saatleri, denkleştirme, çalışma günü,
-gece çalışması, hafta tatili, ulusal bayram ve genel tatil,
-iş veya toplu iş sözleşmesi ve özel çalışma hükümlerine
-göre değişebilir.
-
-<br><br>
-
-Uyuşmazlıklarda somut çalışma kayıtları ve yürürlükteki
-mevzuat esas alınmalıdır.
+<p>
+Bu sayfa kişiye özel hukuki veya mali danışmanlık hizmeti değildir.
+İş sözleşmesi, bordro, toplu iş sözleşmesi ve yürürlükteki
+mevzuat hükümleri esas alınmalıdır.
+</p>
 
 </div>
 
 <p>
-<strong>Kaynaklar:</strong>
-4857 sayılı İş Kanunu;
-İş Kanununa İlişkin Fazla Çalışma ve Fazla Sürelerle
-Çalışma Yönetmeliği;
-Çalışma ve Sosyal Güvenlik Bakanlığı bilgilendirmeleri.
+Hesaplama işlemi JavaScript ile tarayıcınızda gerçekleştirilir.
+Reklam ve gizlilik uygulamaları hakkında bilgi için
+<a href="/gizlilik-politikasi.html">
+Gizlilik Politikası
+</a>
+sayfamızı inceleyebilirsiniz.
 </p>
 
 <p>
-<strong>Son güncelleme: Kasım 2026</strong>
+Hata bildirimleri için
+<a href="/iletisim.html">İletişim</a>
+sayfamızı kullanabilirsiniz.
+</p>
+
+<p>
+<strong>Hesaplama ve içerik güncellemesi: 29 Aralık 2026</strong>
 </p>
 
 </section>
@@ -1019,46 +1244,88 @@ mevzuat esas alınmalıdır.
 
 <h2>Diğer Maaş ve Çalışma Araçları</h2>
 
-<p>
+<ul>
+
+<li>
+
 <a href="/brut-net-maas-hesaplama.html">
 Brüt Net Maaş Hesaplama →
 </a>
-</p>
 
-<p>
+</li>
+
+<li>
+
+<a href="/netten-brute-maas-hesaplama.html">
+Netten Brüte Maaş Hesaplama →
+</a>
+
+</li>
+
+<li>
+
 <a href="/saatlik-gunluk-maas-hesaplama.html">
 Saatlik ve Günlük Maaş Hesaplama →
 </a>
-</p>
 
-<p>
+</li>
+
+<li>
+
 <a href="/maas-zam-hesaplama.html">
 Maaş Zam Hesaplama →
 </a>
-</p>
 
-<p>
+</li>
+
+<li>
+
+<a href="/asgari-ucret-hesaplama.html">
+Asgari Ücret Hesaplama →
+</a>
+
+</li>
+
+<li>
+
 <a href="/kidem-tazminati-hesaplama.html">
 Kıdem Tazminatı Hesaplama →
 </a>
-</p>
 
-<p>
+</li>
+
+<li>
+
 <a href="/ihbar-tazminati-hesaplama.html">
 İhbar Tazminatı Hesaplama →
 </a>
-</p>
 
-<p>
+</li>
+
+<li>
+
 <a href="/yillik-izin-ucreti-hesaplama.html">
 Yıllık İzin Ücreti Hesaplama →
 </a>
-</p>
 
-<p>
+</li>
+
+<li>
+
 <a href="/issizlik-maasi-hesaplama.html">
 İşsizlik Maaşı Hesaplama →
 </a>
+
+</li>
+
+</ul>
+
+<p>
+
+<a href="/">
+← Tüm Hesaplama Araçları
+</a>
+
 </p>
 
 </section>
@@ -1084,10 +1351,13 @@ Yıllık İzin Ücreti Hesaplama →
 </p>
 
 <p>
+
 İletişim:
+
 <a href="mailto:araclioiletisim@gmail.com">
 araclioiletisim@gmail.com
 </a>
+
 </p>
 
 <p>
@@ -1101,6 +1371,14 @@ Araclio • Ücretsiz Online Araçlar
 
 <script>
 
+"use strict";
+
+function eleman(id){
+
+return document.getElementById(id);
+
+}
+
 function para(deger){
 
 return new Intl.NumberFormat(
@@ -1109,313 +1387,362 @@ return new Intl.NumberFormat(
 minimumFractionDigits:2,
 maximumFractionDigits:2
 }
-).format(deger) +
-" TL";
+).format(deger) + " TL";
 
 }
 
+function saatYaz(deger){
+
+return new Intl.NumberFormat(
+"tr-TR",
+{
+maximumFractionDigits:2
+}
+).format(deger) + " saat";
+
+}
+
+function sayiOku(id){
+
+var deger = eleman(id).value;
+
+if(deger.trim() === ""){
+
+return null;
+
+}
+
+var sayi = Number(deger);
+
+if(!isFinite(sayi)){
+
+return null;
+
+}
+
+return sayi;
+
+}
+
+function sonucSifirla(){
+
+eleman("sonuc").className = "result";
+
+eleman("sonuc").textContent =
+"Bilgileri girerek hesaplama yapın.";
+
+eleman("sonucKutulari").hidden = true;
+
+}
+
+function hataGoster(mesaj){
+
+eleman("sonuc").className = "error-box";
+
+eleman("sonuc").textContent = mesaj;
+
+eleman("sonucKutulari").hidden = true;
+
+}
+
+function alanlariGuncelle(){
+
+var saatlik =
+eleman("hesapYontemi").value === "saatlik";
+
+var haftalik =
+eleman("sureYontemi").value === "haftalik";
+
+eleman("girdiMaas").hidden = saatlik;
+
+eleman("girdiSaatlik").hidden = !saatlik;
+
+eleman("manuelGirdiler").hidden = haftalik;
+
+eleman("haftalikGirdiler").hidden = !haftalik;
+
+sonucSifirla();
+
+}
+
+function haftalikAyir(normal,fiili){
+
+return {
+
+saat25:
+Math.max(0,Math.min(fiili,45)-normal),
+
+saat50:
+Math.max(0,fiili-45)
+
+};
+
+}
 
 function hesapla(){
 
-const yontem =
-document.getElementById("hesapYontemi").value;
+var yontem = eleman("hesapYontemi").value;
 
-const saatInput =
-document.getElementById("saat");
+var sureYontemi = eleman("sureYontemi").value;
 
-const tur =
-Number(
-document.getElementById("tur").value
-);
+var saat25 = 0;
 
-const sonuc =
-document.getElementById("sonuc");
+var saat50 = 0;
 
-const kutular =
-document.getElementById("sonucKutulari");
+var normalHafta = 45;
 
+if(sureYontemi === "haftalik"){
 
-const saat =
-Number(
-saatInput.value
-);
+normalHafta = sayiOku("normalHafta");
 
+var fiiliHafta = sayiOku("fiiliHafta");
 
 if(
-saatInput.value === "" ||
-!Number.isFinite(saat) ||
-saat <= 0
+normalHafta === null ||
+normalHafta <= 0 ||
+normalHafta > 45
 ){
 
-sonuc.textContent =
-"Lütfen sıfırdan büyük geçerli bir çalışma süresi girin.";
-
-kutular.style.display =
-"none";
+hataGoster(
+"Haftalık normal çalışma süresi sıfırdan büyük ve en fazla 45 saat olmalıdır."
+);
 
 return;
 
 }
 
-
-let normalSaatlik;
-
-
 if(
-yontem === "225"
+fiiliHafta === null ||
+fiiliHafta < 0 ||
+fiiliHafta > 168
 ){
 
-const maasInput =
-document.getElementById("maas");
-
-const maas =
-Number(
-maasInput.value
+hataGoster(
+"Lütfen 0 ile 168 saat arasında geçerli bir haftalık çalışma süresi girin."
 );
-
-
-if(
-maasInput.value === "" ||
-!Number.isFinite(maas) ||
-maas <= 0
-){
-
-sonuc.textContent =
-"Lütfen sıfırdan büyük geçerli bir aylık brüt maaş girin.";
-
-kutular.style.display =
-"none";
 
 return;
 
 }
 
+var saatler =
+haftalikAyir(normalHafta,fiiliHafta);
 
-normalSaatlik =
-maas /
-225;
+saat25 = saatler.saat25;
 
-}
-else{
+saat50 = saatler.saat50;
 
-const saatlikInput =
-document.getElementById("saatlikUcret");
+}else{
 
-const saatlik =
-Number(
-saatlikInput.value
-);
+saat25 = sayiOku("saat25");
 
+saat50 = sayiOku("saat50");
 
 if(
-saatlikInput.value === "" ||
-!Number.isFinite(saatlik) ||
-saatlik <= 0
+saat25 === null ||
+saat50 === null ||
+saat25 < 0 ||
+saat50 < 0
 ){
 
-sonuc.textContent =
-"Lütfen sıfırdan büyük geçerli bir normal saatlik brüt ücret girin.";
-
-kutular.style.display =
-"none";
+hataGoster(
+"Lütfen her iki mesai alanına sıfır veya geçerli bir pozitif saat değeri girin."
+);
 
 return;
 
 }
 
-
-normalSaatlik =
-saatlik;
-
 }
 
+var normalSaatlik;
 
-if(
-tur !== 1.5 &&
-tur !== 1.25
-){
+if(yontem === "225"){
 
-sonuc.textContent =
-"Çalışma türünü kontrol edin.";
+if(saat25 > 0 || normalHafta < 45){
 
-kutular.style.display =
-"none";
+hataGoster(
+"45 saatten düşük sözleşmeler ve %25 zamlı çalışma için normal saatlik brüt ücret giriş yöntemini seçin."
+);
 
 return;
 
 }
 
+var maas = sayiOku("maas");
 
-const zamliSaatlik =
-normalSaatlik *
-tur;
+if(maas === null || maas <= 0){
 
-
-const toplam =
-zamliSaatlik *
-saat;
-
-
-const turAdi =
-tur === 1.5
-?
-"Fazla çalışma (%50)"
-:
-"Fazla sürelerle çalışma (%25)";
-
-
-document
-.getElementById("normalSaatlik")
-.textContent =
-para(
-normalSaatlik
+hataGoster(
+"Lütfen sıfırdan büyük geçerli bir aylık brüt maaş girin."
 );
 
-
-document
-.getElementById("zamliSaatlik")
-.textContent =
-para(
-zamliSaatlik
-);
-
-
-document
-.getElementById("sureSonuc")
-.textContent =
-new Intl.NumberFormat(
-"tr-TR",
-{
-maximumFractionDigits:2
-}
-).format(
-saat
-) +
-" saat";
-
-
-document
-.getElementById("toplamSonuc")
-.textContent =
-para(
-toplam
-);
-
-
-sonuc.innerHTML =
-
-"<strong>" +
-
-turAdi +
-
-"</strong>" +
-
-"<br><br>" +
-
-"Normal saatlik brüt ücret: <strong>" +
-
-para(
-normalSaatlik
-) +
-
-"</strong>" +
-
-"<br>" +
-
-"Zamlı saatlik brüt ücret: <strong>" +
-
-para(
-zamliSaatlik
-) +
-
-"</strong>" +
-
-"<br>" +
-
-"Çalışma süresi: <strong>" +
-
-new Intl.NumberFormat(
-"tr-TR",
-{
-maximumFractionDigits:2
-}
-).format(
-saat
-) +
-
-" saat</strong>" +
-
-"<br><br>" +
-
-"Toplam tahmini brüt hak ediş: <strong>" +
-
-para(
-toplam
-) +
-
-"</strong>";
-
-
-kutular.style.display =
-"grid";
+return;
 
 }
 
+normalSaatlik = maas / 225;
 
-document
-.getElementById("hesapYontemi")
-.addEventListener(
+}else if(yontem === "saatlik"){
+
+normalSaatlik = sayiOku("saatlikUcret");
+
+if(
+normalSaatlik === null ||
+normalSaatlik <= 0
+){
+
+hataGoster(
+"Lütfen sıfırdan büyük geçerli bir normal saatlik brüt ücret girin."
+);
+
+return;
+
+}
+
+}else{
+
+hataGoster(
+"Lütfen geçerli bir ücret hesaplama yöntemi seçin."
+);
+
+return;
+
+}
+
+var zamli50 = normalSaatlik * 1.5;
+
+var zamli25 = normalSaatlik * 1.25;
+
+var tutar50 = zamli50 * saat50;
+
+var tutar25 = zamli25 * saat25;
+
+var toplam = tutar50 + tutar25;
+
+var toplamSure = saat50 + saat25;
+
+var serbestSure =
+(saat50 * 1.5) + (saat25 * 1.25);
+
+if(
+!isFinite(zamli50) ||
+!isFinite(zamli25) ||
+!isFinite(toplam) ||
+!isFinite(toplamSure) ||
+!isFinite(serbestSure)
+){
+
+hataGoster(
+"Girdiğiniz değerler hesaplanabilecek aralığın dışında."
+);
+
+return;
+
+}
+
+eleman("normalSaatlik").textContent =
+para(normalSaatlik);
+
+eleman("sureSonuc").textContent =
+saatYaz(toplamSure);
+
+eleman("zamli50").textContent =
+para(zamli50);
+
+eleman("zamli25").textContent =
+para(zamli25);
+
+eleman("tutar50").textContent =
+para(tutar50);
+
+eleman("tutar25").textContent =
+para(tutar25);
+
+eleman("sure50").textContent =
+saatYaz(saat50);
+
+eleman("sure25").textContent =
+saatYaz(saat25);
+
+eleman("serbestZaman").textContent =
+saatYaz(serbestSure);
+
+eleman("toplamSonuc").textContent =
+para(toplam);
+
+eleman("sonuc").className = "result";
+
+if(toplamSure === 0){
+
+eleman("sonuc").textContent =
+"Girilen bilgiler kapsamında bu matematiksel hesapta fazla mesai süresi oluşmadı.";
+
+}else{
+
+eleman("sonuc").textContent =
+"Toplam tahmini brüt mesai ücretiniz: " +
+para(toplam);
+
+}
+
+eleman("sonucKutulari").hidden = false;
+
+}
+
+function temizle(){
+
+eleman("hesapYontemi").value = "225";
+
+eleman("sureYontemi").value = "manuel";
+
+eleman("maas").value = "";
+
+eleman("saatlikUcret").value = "";
+
+eleman("saat25").value = "0";
+
+eleman("saat50").value = "0";
+
+eleman("normalHafta").value = "45";
+
+eleman("fiiliHafta").value = "";
+
+alanlariGuncelle();
+
+}
+
+eleman("hesapYontemi").addEventListener(
 "change",
-function(){
-
-const maas =
-document.getElementById("girdiMaas");
-
-const saatlik =
-document.getElementById("girdiSaatlik");
-
-
-if(
-this.value === "225"
-){
-
-maas.style.display =
-"block";
-
-saatlik.style.display =
-"none";
-
-}
-else{
-
-maas.style.display =
-"none";
-
-saatlik.style.display =
-"block";
-
-}
-
-}
+alanlariGuncelle
 );
 
+eleman("sureYontemi").addEventListener(
+"change",
+alanlariGuncelle
+);
 
 [
 "maas",
 "saatlikUcret",
-"saat"
-]
-.forEach(function(id){
+"saat25",
+"saat50",
+"normalHafta",
+"fiiliHafta"
+].forEach(function(id){
 
-document
-.getElementById(id)
-.addEventListener(
+eleman(id).addEventListener(
+"input",
+sonucSifirla
+);
+
+eleman(id).addEventListener(
 "keydown",
 function(event){
 
-if(
-event.key === "Enter"
-){
+if(event.key === "Enter" || event.keyCode === 13){
+
+event.preventDefault();
 
 hesapla();
 
@@ -1426,32 +1753,10 @@ hesapla();
 
 });
 
-
-document
-.getElementById("tur")
-.addEventListener(
-"change",
-function(){
-
-const saat =
-document.getElementById("saat").value;
-
-if(
-saat !== ""
-){
-
-hesapla();
-
-}
-
-}
-);
-
-
-document
-.getElementById("year")
-.textContent =
+eleman("year").textContent =
 new Date().getFullYear();
+
+alanlariGuncelle();
 
 </script>
 
