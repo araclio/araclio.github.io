@@ -1,735 +1,964 @@
 <!doctype html>
 <html lang="tr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
 
-  <title>Yumurtlama ve Ovulasyon Hesaplama | Verimli Günler - Araclio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 
-  <meta
-    name="description"
-    content="Son adet tarihinizi ve ortalama adet döngüsü sürenizi girerek tahmini yumurtlama tarihini, olası ovulasyon dönemini, verimli günleri ve sonraki adet tarihini hesaplayın."
-  >
+<title>Yumurtlama ve Ovulasyon Hesaplama | Verimli Günler - Araclio</title>
 
-  <meta name="robots" content="index,follow">
+<meta name="description" content="Son adet tarihinizi ve ortalama adet döngüsü sürenizi girerek tahmini yumurtlama tarihini, olası ovulasyon dönemini, verimli günleri ve sonraki adet tarihini hesaplayın.">
 
-  <meta
-    name="google-adsense-account"
-    content="ca-pub-7634654090472031"
-  >
+<meta name="robots" content="index,follow">
 
-  <script
-    async
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7634654090472031"
-    crossorigin="anonymous">
-  </script>
+<meta name="google-adsense-account" content="ca-pub-7634654090472031">
 
-  <link
-    rel="canonical"
-    href="https://araclio.com/yumurtlama-ovulasyon-hesaplama.html"
-  >
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7634654090472031"
+crossorigin="anonymous">
+</script>
 
-  <link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://araclio.com/yumurtlama-ovulasyon-hesaplama.html">
 
-  <meta property="og:type" content="website">
+<link rel="alternate" hreflang="tr" href="https://araclio.com/yumurtlama-ovulasyon-hesaplama.html">
+<link rel="alternate" hreflang="x-default" href="https://araclio.com/yumurtlama-ovulasyon-hesaplama.html">
 
-  <meta
-    property="og:title"
-    content="Yumurtlama ve Ovulasyon Hesaplama | Araclio"
-  >
+<link rel="stylesheet" href="style.css">
 
-  <meta
-    property="og:description"
-    content="Son adet tarihi ve döngü süresine göre tahmini yumurtlama tarihini, verimli günleri ve sonraki adet tarihini hesaplayın."
-  >
+<meta property="og:type" content="website">
 
-  <meta
-    property="og:url"
-    content="https://araclio.com/yumurtlama-ovulasyon-hesaplama.html"
-  >
+<meta property="og:title" content="Yumurtlama ve Ovulasyon Hesaplama | Araclio">
 
-  <meta property="og:site_name" content="Araclio">
+<meta property="og:description" content="Son adet tarihi ve döngü süresine göre tahmini yumurtlama tarihini, verimli günleri ve sonraki adet tarihini hesaplayın.">
 
-  <style>
-    .health-warning{
-      margin-top:24px;
-      padding:18px;
-      border:2px solid #b42318;
-      border-radius:10px;
-      background:#fff4f2;
-      color:#7a271a;
-      line-height:1.75;
-    }
+<meta property="og:url" content="https://araclio.com/yumurtlama-ovulasyon-hesaplama.html">
 
-    .health-warning strong{
-      display:block;
-      margin-bottom:8px;
-      font-size:18px;
-    }
+<meta property="og:site_name" content="Araclio">
 
-    .info-box{
-      margin-top:18px;
-      padding:16px;
-      border-radius:10px;
-      background:#f5f5f5;
-      color:#222;
-      line-height:1.8;
-    }
+<style>
 
-    .date-highlight{
-      font-size:20px;
-      font-weight:700;
-    }
-  </style>
+.health-warning{
+margin-top:24px;
+padding:18px;
+border:2px solid #b42318;
+border-radius:10px;
+background:#fff4f2;
+color:#7a271a;
+line-height:1.75;
+}
 
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"WebApplication",
-    "name":"Yumurtlama ve Ovulasyon Hesaplama",
-    "url":"https://araclio.com/yumurtlama-ovulasyon-hesaplama.html",
-    "applicationCategory":"HealthApplication",
-    "operatingSystem":"Any",
-    "inLanguage":"tr-TR",
-    "description":"Son adet tarihi ve adet döngüsü süresine göre tahmini yumurtlama tarihini ve verimli günleri hesaplayan ücretsiz araç.",
-    "offers":{
-      "@type":"Offer",
-      "price":"0",
-      "priceCurrency":"TRY"
+.health-warning strong{
+display:block;
+margin-bottom:8px;
+font-size:18px;
+}
+
+.info-box{
+margin-top:18px;
+padding:16px;
+border-radius:10px;
+background:#f5f5f5;
+color:#222;
+line-height:1.8;
+}
+
+.date-highlight{
+font-size:20px;
+font-weight:700;
+}
+
+.error-message{
+color:#b42318;
+background:#fff4f2;
+border:1px solid #b42318;
+padding:14px;
+border-radius:10px;
+margin-top:15px;
+}
+
+input[type="date"],
+input[type="number"]{
+width:100%;
+box-sizing:border-box;
+}
+
+@media(max-width:600px){
+
+.date-highlight{
+font-size:17px;
+}
+
+.health-warning{
+padding:14px;
+}
+
+}
+
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Yumurtlama ve Ovulasyon Hesaplama",
+  "url":"https://araclio.com/yumurtlama-ovulasyon-hesaplama.html",
+  "applicationCategory":"HealthApplication",
+  "operatingSystem":"Any",
+  "inLanguage":"tr-TR",
+  "description":"Son adet tarihi ve adet döngüsü süresine göre tahmini yumurtlama tarihini ve verimli günleri hesaplayan ücretsiz araç.",
+  "offers":{
+    "@type":"Offer",
+    "price":"0",
+    "priceCurrency":"TRY"
+  },
+  "isPartOf":{
+    "@type":"WebSite",
+    "name":"Araclio",
+    "url":"https://araclio.com/"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {
+      "@type":"ListItem",
+      "position":1,
+      "name":"Ana Sayfa",
+      "item":"https://araclio.com/"
     },
-    "isPartOf":{
-      "@type":"WebSite",
-      "name":"Araclio",
-      "url":"https://araclio.com/"
+    {
+      "@type":"ListItem",
+      "position":2,
+      "name":"Yumurtlama ve Ovulasyon Hesaplama",
+      "item":"https://araclio.com/yumurtlama-ovulasyon-hesaplama.html"
     }
-  }
-  </script>
+  ]
+}
+</script>
 
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"BreadcrumbList",
-    "itemListElement":[
-      {
-        "@type":"ListItem",
-        "position":1,
-        "name":"Ana Sayfa",
-        "item":"https://araclio.com/"
-      },
-      {
-        "@type":"ListItem",
-        "position":2,
-        "name":"Yumurtlama ve Ovulasyon Hesaplama",
-        "item":"https://araclio.com/yumurtlama-ovulasyon-hesaplama.html"
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"Yumurtlama günü nasıl tahmin edilir?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Takvim temelli yöntemlerde yumurtlama tarihi genellikle bir sonraki beklenen adet tarihinden yaklaşık 14 gün geriye gidilerek tahmin edilir. Bu tarih kesin değildir."
       }
-    ]
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"FAQPage",
-    "mainEntity":[
-      {
-        "@type":"Question",
-        "name":"Yumurtlama günü nasıl tahmin edilir?",
-        "acceptedAnswer":{
-          "@type":"Answer",
-          "text":"Takvim temelli yöntemlerde yumurtlama tarihi genellikle bir sonraki beklenen adet tarihinden yaklaşık 14 gün geriye gidilerek tahmin edilir. Bu tarih kesin değildir."
-        }
-      },
-      {
-        "@type":"Question",
-        "name":"Verimli günler nasıl hesaplanır?",
-        "acceptedAnswer":{
-          "@type":"Answer",
-          "text":"Tahmini yumurtlama tarihinden önceki birkaç gün ile yumurtlama günü ve hemen sonrası yaklaşık verimli dönem olarak gösterilebilir. Biyolojik farklılıklar nedeniyle bu dönem kesin değildir."
-        }
-      },
-      {
-        "@type":"Question",
-        "name":"Ovulasyon hesaplama aracı doğum kontrolü için kullanılabilir mi?",
-        "acceptedAnswer":{
-          "@type":"Answer",
-          "text":"Hayır. Takvim temelli ovulasyon hesaplamaları gebelikten korunma amacıyla güvenilir bir yöntem olarak kabul edilmemelidir."
-        }
+    },
+    {
+      "@type":"Question",
+      "name":"Verimli günler nasıl hesaplanır?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Tahmini yumurtlama tarihinden önceki birkaç gün ile yumurtlama günü ve hemen sonrası yaklaşık verimli dönem olarak gösterilebilir. Biyolojik farklılıklar nedeniyle bu dönem kesin değildir."
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type":"Question",
+      "name":"Ovulasyon hesaplama aracı doğum kontrolü için kullanılabilir mi?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Hayır. Takvim temelli ovulasyon hesaplamaları gebelikten korunma amacıyla güvenilir bir yöntem olarak kabul edilmemelidir."
+      }
+    }
+  ]
+}
+</script>
 
 </head>
 
 <body>
 
 <header>
-  <div class="wrap nav">
-    <a class="brand" href="/">Araclio</a>
-    <span class="tag">Ücretsiz Online Araçlar</span>
-  </div>
+
+<div class="wrap nav">
+
+<a class="brand" href="/">
+Araclio
+</a>
+
+<span class="tag">
+Ücretsiz Online Araçlar
+</span>
+
+</div>
+
 </header>
 
 <main class="wrap">
 
-  <section class="hero">
+<section class="hero">
+
+<p class="eyebrow">
+HIZLI • ÜCRETSİZ • ÜYELİKSİZ
+</p>
+
+<h1>
+Yumurtlama ve Ovulasyon Hesaplama
+</h1>
+
+<p>
+Son adet tarihinizin ilk gününü ve ortalama adet döngüsü
+sürenizi girerek tahmini yumurtlama tarihini, olası yumurtlama
+dönemini, tahmini verimli günleri ve sonraki adet tarihinizi
+hesaplayın.
+</p>
+
+</section>
+
+<section>
+
+<article class="card">
+
+<h2>Yumurtlama Tarihi Hesapla</h2>
+
+<label for="sonAdet">
+Son Adet Tarihinin İlk Günü
+</label>
+
+<input
+id="sonAdet"
+type="date"
+required
+>
+
+<label for="dongu">
+Ortalama Adet Döngüsü Süresi (Gün)
+</label>
+
+<input
+id="dongu"
+type="number"
+min="21"
+max="35"
+step="1"
+inputmode="numeric"
+value="28"
+required
+>
+
+<p>
+Bu araç 21 ile 35 gün arasındaki ortalama döngü süreleri
+için takvim temelli tahmin üretir.
+</p>
+
+<button
+type="button"
+onclick="hesapla()"
+>
+Hesapla
+</button>
 
-    <p class="eyebrow">
-      HIZLI • ÜCRETSİZ • ÜYELİKSİZ
-    </p>
+<button
+type="button"
+onclick="temizle()"
+>
+Temizle
+</button>
 
-    <h1>
-      Yumurtlama ve Ovulasyon Hesaplama
-    </h1>
+<div
+id="sonuc"
+class="result"
+aria-live="polite"
+>
+Son adet tarihinizi ve ortalama döngü sürenizi girin.
+</div>
 
-    <p>
-      Son adet tarihinizin ilk gününü ve ortalama adet döngüsü
-      sürenizi girerek tahmini yumurtlama tarihini, olası yumurtlama
-      dönemini, tahmini verimli günleri ve sonraki adet tarihinizi
-      hesaplayın.
-    </p>
+<noscript>
 
-  </section>
+<p>
+Bu hesaplama aracını kullanabilmek için
+tarayıcınızda JavaScript etkin olmalıdır.
+</p>
 
-  <section>
+</noscript>
 
-    <article class="card">
+<div class="health-warning">
 
-      <h2>Yumurtlama Tarihi Hesapla</h2>
+<strong>Önemli Sağlık Uyarısı</strong>
 
-      <label for="sonAdet">
-        Son Adet Tarihinin İlk Günü
-      </label>
+<p>
+Bu hesaplama yalnızca genel bilgilendirme ve tahmin
+amacıyla hazırlanmıştır. Yumurtlamanın kesin olarak hangi
+gün gerçekleştiğini göstermez.
+</p>
 
-      <input
-        id="sonAdet"
-        type="date"
-      >
+<p>
+Adet döngüsü düzenli olsa bile yumurtlama zamanı
+kişiden kişiye ve aynı kişide farklı döngüler arasında
+değişebilir.
+</p>
 
-      <label for="dongu">
-        Ortalama Adet Döngüsü Süresi (Gün)
-      </label>
+<p>
+Düzensiz adet gören kişilerde takvim temelli tahminler
+daha az güvenilir olabilir.
+</p>
 
-      <input
-        id="dongu"
-        type="number"
-        min="21"
-        max="35"
-        step="1"
-        inputmode="numeric"
-        value="28"
-      >
+<strong>
+Bu araç gebelikten korunma yöntemi olarak kullanılmamalıdır.
+</strong>
 
-      <button
-        type="button"
-        onclick="hesapla()"
-      >
-        Hesapla
-      </button>
+<p>
+Gebelik planlama, doğum kontrolü, adet düzensizliği veya
+doğurganlıkla ilgili kişisel değerlendirme için doktor veya
+uygun bir sağlık profesyoneline başvurun.
+</p>
 
-      <div
-        id="sonuc"
-        class="result"
-        aria-live="polite"
-      >
-        Son adet tarihinizi ve ortalama döngü sürenizi girin.
-      </div>
+</div>
 
-      <div class="health-warning">
+</article>
 
-        <strong>⚠️ Önemli Sağlık Uyarısı</strong>
+</section>
 
-        Bu hesaplama yalnızca genel bilgilendirme ve tahmin
-        amacıyla hazırlanmıştır. Yumurtlamanın kesin olarak hangi
-        gün gerçekleştiğini göstermez.
+<section class="card">
 
-        <br><br>
+<h2>Yumurtlama (Ovulasyon) Nedir?</h2>
 
-        Adet döngüsü düzenli olsa bile yumurtlama zamanı
-        kişiden kişiye ve aynı kişide farklı döngüler arasında
-        değişebilir.
+<p>
+Yumurtlama, yumurtalıklardan bir yumurtanın salınmasıdır.
+Yumurtlama zamanı kişiden kişiye ve aynı kişide farklı
+döngüler arasında değişebilir.
+</p>
 
-        <br><br>
+<p>
+Bu nedenle yalnızca takvim üzerinden yapılan hesaplama
+yaklaşık bir tahmin sunar.
+</p>
 
-        Düzensiz adet gören kişilerde takvim temelli tahminler
-        daha az güvenilir olabilir.
+</section>
 
-        <br><br>
+<section class="card">
 
-        <strong>
-          Bu araç gebelikten korunma yöntemi olarak kullanılmamalıdır.
-        </strong>
+<h2>Yumurtlama Günü Nasıl Tahmin Edilir?</h2>
 
-        Gebelik planlama, doğum kontrolü, adet düzensizliği veya
-        doğurganlıkla ilgili kişisel değerlendirme için doktor veya
-        uygun bir sağlık profesyoneline başvurun.
+<p>
+Takvim temelli hesaplamalarda bir sonraki beklenen adet
+tarihinden geriye doğru yaklaşık 14 gün sayılması yaygın
+kullanılan bir tahmin yöntemidir.
+</p>
 
-      </div>
+<p>
+Ancak yumurtlama günü her kişide ve her döngüde aynı olmak
+zorunda değildir.
+</p>
 
-    </article>
+<div class="info-box">
 
-  </section>
+<strong>Basitleştirilmiş tahmin formülü:</strong>
 
-  <section class="card">
+<br><br>
 
-    <h2>Yumurtlama (Ovulasyon) Nedir?</h2>
+Tahmini Sonraki Adet Tarihi − 14 Gün
 
-    <p>
-      Yumurtlama, yumurtalıklardan bir yumurtanın salınmasıdır.
-      Yumurtlama zamanı kişiden kişiye ve aynı kişide farklı
-      döngüler arasında değişebilir.
-    </p>
+</div>
 
-    <p>
-      Bu nedenle yalnızca takvim üzerinden yapılan hesaplama
-      yaklaşık bir tahmin sunar.
-    </p>
+<p>
+Sonuçların kesin bir tıbbi ölçüm değil,
+takvim üzerinden yapılan tahminler olduğu unutulmamalıdır.
+</p>
 
-  </section>
+</section>
 
-  <section class="card">
+<section class="card">
 
-    <h2>Yumurtlama Günü Nasıl Tahmin Edilir?</h2>
+<h2>Verimli Günler Nasıl Hesaplanır?</h2>
 
-    <p>
-      Takvim temelli hesaplamalarda bir sonraki beklenen adet
-      tarihinden geriye doğru yaklaşık 14 gün sayılması yaygın
-      kullanılan bir tahmin yöntemidir.
-    </p>
+<p>
+Gebelik olasılığı yalnızca tahmini yumurtlama günüyle
+sınırlı değildir.
+</p>
 
-    <p>
-      Ancak yumurtlama günü her kişide ve her döngüde aynı olmak
-      zorunda değildir.
-    </p>
+<p>
+Sperm üreme sisteminde birkaç gün canlı kalabildiği için
+yumurtlamadan önceki günler de gebelik olasılığı açısından
+önem taşıyabilir.
+</p>
 
-    <div class="info-box">
+<p>
+Bu araç tahmini yumurtlama tarihinden önceki 5 günü,
+tahmini yumurtlama gününü ve sonraki 1 günü kapsayan
+yaklaşık bir verimli dönem gösterir.
+</p>
 
-      <strong>Basitleştirilmiş tahmin:</strong><br><br>
+<p>
+Gösterilen tarih aralığı kişisel biyolojik farklılıklar
+nedeniyle kesin değildir.
+</p>
 
-      Tahmini Sonraki Adet Tarihi − 14 Gün
+<p>
+Gösterilen tarihlerin dışında kalan günler,
+gebelik açısından güvenli günler olarak değerlendirilmemelidir.
+</p>
 
-    </div>
+</section>
 
-  </section>
+<section class="card">
 
-  <section class="card">
+<h2>28 Günlük Döngüde Yumurtlama Ne Zaman Olur?</h2>
 
-    <h2>Verimli Günler Nasıl Hesaplanır?</h2>
+<p>
+28 günlük düzenli bir döngüde takvim hesabı,
+yumurtlama için döngünün ortalarına denk gelen yaklaşık
+bir tarih gösterebilir.
+</p>
 
-    <p>
-      Gebelik olasılığı yalnızca tahmini yumurtlama günüyle
-      sınırlı değildir.
-    </p>
+<p>
+Her 28 günlük döngüde yumurtlamanın mutlaka aynı
+günde gerçekleştiği söylenemez.
+</p>
 
-    <p>
-      Sperm üreme sisteminde birkaç gün canlı kalabildiği için
-      yumurtlamadan önceki günler de gebelik olasılığı açısından
-      önem taşıyabilir.
-    </p>
+<p>
+Bu araç, bir sonraki beklenen adet tarihinden 14 gün
+öncesini tahmini yumurtlama tarihi olarak gösterir.
+</p>
 
-    <p>
-      Bu araç tahmini yumurtlama tarihinden önceki 5 günü,
-      tahmini yumurtlama gününü ve sonraki 1 günü kapsayan
-      yaklaşık bir verimli dönem gösterir.
-    </p>
+</section>
 
-    <p>
-      Gösterilen tarih aralığı kişisel biyolojik farklılıklar
-      nedeniyle kesin değildir.
-    </p>
+<section class="card">
 
-  </section>
+<h2>Döngü Süresi Nasıl Hesaplanır?</h2>
 
-  <section class="card">
+<p>
+Adet döngüsü, bir adetin ilk gününden sonraki adetin
+başlamasından önceki güne kadar geçen süredir.
+</p>
 
-    <h2>28 Günlük Döngüde Yumurtlama Ne Zaman Olur?</h2>
+<p>
+Döngü süreniz aydan aya değişiyorsa birkaç döngünün
+ortalamasını kullanmanız daha uygun bir tahmin sağlayabilir.
+</p>
 
-    <p>
-      28 günlük düzenli bir döngüde takvim hesabı yaklaşık
-      olarak döngünün 14. gününü gösterebilir.
-    </p>
+<p>
+Döngüler arasında önemli farklılıklar bulunuyorsa
+takvim temelli hesaplamaların güvenilirliği azalabilir.
+</p>
 
-    <p>
-      Ancak her 28 günlük döngüde yumurtlamanın mutlaka
-      14. günde gerçekleştiği söylenemez.
-    </p>
+</section>
 
-  </section>
+<section class="card">
 
-  <section class="card">
+<h2>Olası Yumurtlama Dönemi Neden Daha Geniş Gösteriliyor?</h2>
 
-    <h2>Döngü Süresi Nasıl Hesaplanır?</h2>
+<p>
+Tek bir tarih vermek yumurtlamanın kesin olarak o gün
+gerçekleştiği izlenimini oluşturabilir.
+</p>
 
-    <p>
-      Adet döngüsü, bir adetin ilk gününden sonraki adetin
-      başlamasından önceki güne kadar geçen süredir.
-    </p>
+<p>
+Bu nedenle Araclio, tahmini yumurtlama tarihinin yanında
+daha geniş bir olası tarih aralığı da gösterir.
+</p>
 
-    <p>
-      Döngü süreniz aydan aya değişiyorsa birkaç döngünün
-      ortalamasını kullanmanız daha uygun bir tahmin sağlayabilir.
-    </p>
+<p>
+Bu aralık tıbbi olarak doğrulanmış kişisel bir sonuç
+veya kesin bir güven aralığı değildir.
+</p>
 
-  </section>
+</section>
 
-  <section class="card">
+<section class="card">
 
-    <h2>Olası Yumurtlama Dönemi Neden Daha Geniş Gösteriliyor?</h2>
+<h2>Sık Sorulan Sorular</h2>
 
-    <p>
-      Tek bir tarih vermek yumurtlamanın kesin olarak o gün
-      gerçekleştiği izlenimini oluşturabilir.
-    </p>
+<h3>Yumurtlama günü nasıl tahmin edilir?</h3>
 
-    <p>
-      Bu nedenle Araclio, tahmini yumurtlama tarihinin yanında
-      daha geniş bir olası tarih aralığı da gösterir.
-    </p>
+<p>
+Takvim temelli yöntemde bir sonraki beklenen adet
+tarihinden yaklaşık 14 gün geriye gidilerek tahmin edilir.
+Bu tarih kesin değildir.
+</p>
 
-  </section>
+<h3>Verimli günler nasıl hesaplanır?</h3>
 
-  <section class="card">
+<p>
+Tahmini yumurtlama tarihinden önceki birkaç gün ile
+yumurtlama günü ve hemen sonrası yaklaşık verimli dönem
+olarak gösterilebilir.
+Biyolojik farklılıklar nedeniyle bu dönem kesin değildir.
+</p>
 
-    <h2>Sık Sorulan Sorular</h2>
+<h3>Yumurtlama tarihi kesin olarak hesaplanabilir mi?</h3>
 
-    <h3>Yumurtlama tarihi kesin olarak hesaplanabilir mi?</h3>
+<p>
+Hayır. Takvim yöntemi yalnızca yaklaşık tahmin sağlar.
+</p>
 
-    <p>
-      Hayır. Takvim yöntemi yalnızca yaklaşık tahmin sağlar.
-    </p>
+<h3>Düzensiz adet dönemlerinde bu araç kullanılabilir mi?</h3>
 
-    <h3>Düzensiz adet dönemlerinde bu araç kullanılabilir mi?</h3>
+<p>
+Kullanılabilir ancak tahmin doğruluğu daha düşük olabilir.
+Düzensiz döngülerde kişisel sağlık değerlendirmesi için
+sağlık profesyoneline başvurmak daha uygundur.
+</p>
 
-    <p>
-      Kullanılabilir ancak tahmin doğruluğu daha düşük olabilir.
-      Düzensiz döngülerde kişisel sağlık değerlendirmesi için
-      sağlık profesyoneline başvurmak daha uygundur.
-    </p>
+<h3>Ovulasyon hesaplama aracı doğum kontrolü için kullanılabilir mi?</h3>
 
-    <h3>Bu araç gebelikten korunmak için kullanılabilir mi?</h3>
+<p>
+Hayır. Takvim temelli ovulasyon hesaplamaları gebelikten
+korunma amacıyla güvenilir bir yöntem olarak kabul edilmemelidir.
+</p>
 
-    <p>
-      Hayır. Bu araç doğum kontrol yöntemi değildir.
-    </p>
+<h3>Verimli günler kesin gebelik anlamına gelir mi?</h3>
 
-    <h3>Verimli günler kesin gebelik anlamına gelir mi?</h3>
+<p>
+Hayır. Gösterilen verimli dönem yalnızca yaklaşık bir
+zaman aralığıdır.
+</p>
 
-    <p>
-      Hayır. Gösterilen verimli dönem yalnızca yaklaşık bir
-      zaman aralığıdır.
-    </p>
+<h3>Yumurtlama hesaplama ücretsiz mi?</h3>
 
-  </section>
+<p>
+Evet. Araclio yumurtlama ve ovulasyon hesaplama aracı
+ücretsizdir ve üyelik gerektirmez.
+</p>
 
-  <section class="card">
+</section>
 
-    <h2>Sağlık Bilgilendirmesi</h2>
+<section class="card">
 
-    <div class="health-warning">
+<h2>Sağlık Bilgilendirmesi</h2>
 
-      <strong>Sağlık ve kullanım uyarısı</strong>
+<div class="health-warning">
 
-      Araclio bu hesaplama ile tanı koymaz, gebelik olasılığını
-      kesin olarak belirlemez ve kişiye özel tıbbi değerlendirme
-      yapmaz.
+<strong>Sağlık ve kullanım uyarısı</strong>
 
-      <br><br>
+<p>
+Araclio bu hesaplama ile tanı koymaz, gebelik olasılığını
+kesin olarak belirlemez ve kişiye özel tıbbi değerlendirme
+yapmaz.
+</p>
 
-      Bu sayfadaki bilgiler doktor görüşünün, tıbbi muayenenin,
-      laboratuvar testlerinin veya kişiye özel sağlık hizmetinin
-      yerine geçmez.
+<p>
+Bu sayfadaki bilgiler doktor görüşünün, tıbbi muayenenin,
+laboratuvar testlerinin veya kişiye özel sağlık hizmetinin
+yerine geçmez.
+</p>
 
-    </div>
+</div>
 
-    <p>
-      <strong>Son güncelleme: Kasım 2026</strong>
-    </p>
+<p>
+Hesaplama işlemi JavaScript ile tarayıcınızda gerçekleştirilir.
+Bu hesaplama için ayrı bir sağlık hizmeti API'sine veri gönderilmez.
+</p>
 
-  </section>
+<p>
+Sitenin gizlilik ve reklam uygulamaları hakkında bilgi almak için
+<a href="/gizlilik-politikasi.html">Gizlilik Politikası</a>
+sayfamızı inceleyebilirsiniz.
+</p>
 
-  <section class="card">
+<p>
+Hesaplama aracıyla ilgili hata veya geri bildirimlerinizi
+<a href="/iletisim.html">İletişim</a>
+sayfamız üzerinden iletebilirsiniz.
+</p>
 
-    <h2>Diğer Sağlık ve Yaşam Araçları</h2>
+<p>
+<strong>Son güncelleme: 29 Aralık 2026</strong>
+</p>
 
-    <p>
-      <a href="/gebelik-hesaplama.html">
-        Gebelik Hesaplama →
-      </a>
-    </p>
+</section>
 
-    <p>
-      <a href="/vki-hesaplama.html">
-        Vücut Kitle İndeksi Hesaplama →
-      </a>
-    </p>
+<section class="card">
 
-    <p>
-      <a href="/bazal-metabolizma-hesaplama.html">
-        Bazal Metabolizma ve Kalori Hesaplama →
-      </a>
-    </p>
+<h2>Diğer Sağlık ve Yaşam Araçları</h2>
 
-    <p>
-      <a href="/">
-        Tüm Hesaplama Araçları →
-      </a>
-    </p>
+<p>
+<a href="/vki-hesaplama.html">
+Vücut Kitle İndeksi Hesaplama →
+</a>
+</p>
 
-  </section>
+<p>
+<a href="/bazal-metabolizma-hesaplama.html">
+Bazal Metabolizma Hesaplama →
+</a>
+</p>
+
+<p>
+<a href="/yas-hesaplama.html">
+Yaş Hesaplama →
+</a>
+</p>
+
+<p>
+<a href="/iki-tarih-arasi-gun-hesaplama.html">
+İki Tarih Arası Gün Hesaplama →
+</a>
+</p>
+
+<p>
+<a href="/">
+← Tüm Hesaplama Araçları
+</a>
+</p>
+
+</section>
 
 </main>
 
 <footer>
 
-  <div class="wrap">
+<div class="wrap">
 
-    <p>
-      <a href="/">Ana Sayfa</a>
-      •
-      <a href="/hakkimizda.html">Hakkımızda</a>
-      •
-      <a href="/iletisim.html">İletişim</a>
-      •
-      <a href="/gizlilik-politikasi.html">Gizlilik Politikası</a>
-      •
-      <a href="/kullanim-kosullari.html">Kullanım Koşulları</a>
-      •
-      <a href="/en/">English</a>
-    </p>
+<p>
+<a href="/">Ana Sayfa</a>
+•
+<a href="/hakkimizda.html">Hakkımızda</a>
+•
+<a href="/iletisim.html">İletişim</a>
+•
+<a href="/gizlilik-politikasi.html">Gizlilik Politikası</a>
+•
+<a href="/kullanim-kosullari.html">Kullanım Koşulları</a>
+•
+<a href="/en/">English</a>
+</p>
 
-    <p>
-      İletişim:
-      <a href="mailto:araclioiletisim@gmail.com">
-        araclioiletisim@gmail.com
-      </a>
-    </p>
+<p>
+İletişim:
+<a href="mailto:araclioiletisim@gmail.com">
+araclioiletisim@gmail.com
+</a>
+</p>
 
-    <p>
-      © <span id="year"></span>
-      Araclio • Ücretsiz Online Araçlar
-    </p>
+<p>
+© <span id="year"></span>
+Araclio • Ücretsiz Online Araçlar
+</p>
 
-  </div>
+</div>
 
 </footer>
 
 <script>
 
+"use strict";
+
+var sonAdetInput =
+document.getElementById("sonAdet");
+
+var donguInput =
+document.getElementById("dongu");
+
+var sonuc =
+document.getElementById("sonuc");
+
+function ikiHane(sayi){
+
+return sayi < 10 ? "0" + sayi : String(sayi);
+
+}
+
+function bugunYaz(){
+
+var bugun = new Date();
+
+return bugun.getFullYear() +
+"-" +
+ikiHane(bugun.getMonth() + 1) +
+"-" +
+ikiHane(bugun.getDate());
+
+}
+
+sonAdetInput.max = bugunYaz();
+
 function tarihOku(deger){
 
-  const parca =
-    deger.split("-");
+if(!/^\d{4}-\d{2}-\d{2}$/.test(deger)){
 
-  return new Date(
-    Date.UTC(
-      Number(parca[0]),
-      Number(parca[1]) - 1,
-      Number(parca[2])
-    )
-  );
+return null;
 
 }
 
+var parca = deger.split("-");
 
-function gunEkle(tarih, gun){
+var yil = Number(parca[0]);
 
-  const yeni =
-    new Date(
-      tarih.getTime()
-    );
+var ay = Number(parca[1]);
 
-  yeni.setUTCDate(
-    yeni.getUTCDate() + gun
-  );
+var gun = Number(parca[2]);
 
-  return yeni;
+var tarih = new Date(0);
+
+tarih.setUTCFullYear(
+yil,
+ay - 1,
+gun
+);
+
+tarih.setUTCHours(0,0,0,0);
+
+if(
+isNaN(tarih.getTime()) ||
+tarih.getUTCFullYear() !== yil ||
+tarih.getUTCMonth() !== ay - 1 ||
+tarih.getUTCDate() !== gun ||
+yil < 1
+){
+
+return null;
 
 }
 
+return tarih;
+
+}
+
+function gunEkle(tarih,gun){
+
+var yeni = new Date(tarih.getTime());
+
+yeni.setUTCDate(
+yeni.getUTCDate() + gun
+);
+
+return yeni;
+
+}
 
 function tarihYaz(tarih){
 
-  return new Intl.DateTimeFormat(
-    "tr-TR",
-    {
-      timeZone:"UTC",
-      day:"numeric",
-      month:"long",
-      year:"numeric"
-    }
-  ).format(tarih);
+var aylar = [
+"Ocak",
+"Şubat",
+"Mart",
+"Nisan",
+"Mayıs",
+"Haziran",
+"Temmuz",
+"Ağustos",
+"Eylül",
+"Ekim",
+"Kasım",
+"Aralık"
+];
+
+return tarih.getUTCDate() +
+" " +
+aylar[tarih.getUTCMonth()] +
+" " +
+tarih.getUTCFullYear();
 
 }
 
+function hataGoster(mesaj){
+
+sonuc.className = "error-message";
+
+sonuc.textContent = mesaj;
+
+}
+
+function sonucSifirla(){
+
+sonuc.className = "result";
+
+sonuc.textContent =
+"Son adet tarihinizi ve ortalama döngü sürenizi girin.";
+
+}
+
+function temizle(){
+
+sonAdetInput.value = "";
+
+donguInput.value = "28";
+
+sonAdetInput.max = bugunYaz();
+
+sonucSifirla();
+
+sonAdetInput.focus();
+
+}
 
 function hesapla(){
 
-  const sonAdetDeger =
-    document
-      .getElementById("sonAdet")
-      .value;
+var sonAdetDeger = sonAdetInput.value;
 
-  const dongu =
-    Number(
-      document
-        .getElementById("dongu")
-        .value
-    );
+var dongu = Number(donguInput.value);
 
-  const sonuc =
-    document
-      .getElementById("sonuc");
+sonAdetInput.max = bugunYaz();
 
+if(!sonAdetDeger){
 
-  if(!sonAdetDeger){
+hataGoster(
+"Lütfen son adet tarihinizin ilk gününü seçin."
+);
 
-    sonuc.innerHTML =
-      "Lütfen son adet tarihinizin ilk gününü seçin.";
-
-    return;
-
-  }
-
-
-  if(
-    !Number.isInteger(dongu) ||
-    dongu < 21 ||
-    dongu > 35
-  ){
-
-    sonuc.innerHTML =
-      "Lütfen 21 ile 35 gün arasında geçerli bir döngü süresi girin.";
-
-    return;
-
-  }
-
-
-  const sonAdet =
-    tarihOku(
-      sonAdetDeger
-    );
-
-
-  const sonrakiAdet =
-    gunEkle(
-      sonAdet,
-      dongu
-    );
-
-
-  const tahminiOvulasyon =
-    gunEkle(
-      sonrakiAdet,
-      -14
-    );
-
-
-  const olasiOvulasyonBaslangic =
-    gunEkle(
-      sonrakiAdet,
-      -16
-    );
-
-
-  const olasiOvulasyonBitis =
-    gunEkle(
-      sonrakiAdet,
-      -10
-    );
-
-
-  const verimliBaslangic =
-    gunEkle(
-      tahminiOvulasyon,
-      -5
-    );
-
-
-  const verimliBitis =
-    gunEkle(
-      tahminiOvulasyon,
-      1
-    );
-
-
-  const donguGunu =
-    Math.round(
-      (
-        tahminiOvulasyon.getTime() -
-        sonAdet.getTime()
-      ) /
-      86400000
-    ) + 1;
-
-
-  sonuc.innerHTML =
-
-    "<span class='date-highlight'>" +
-
-    "Tahmini yumurtlama tarihi: " +
-    tarihYaz(tahminiOvulasyon) +
-
-    "</span>" +
-
-    "<br><br>" +
-
-    "<strong>Tahmini döngü günü:</strong> " +
-    donguGunu +
-    ". gün" +
-
-    "<br><br>" +
-
-    "<strong>Olası yumurtlama dönemi:</strong><br>" +
-
-    tarihYaz(
-      olasiOvulasyonBaslangic
-    ) +
-
-    " – " +
-
-    tarihYaz(
-      olasiOvulasyonBitis
-    ) +
-
-    "<br><br>" +
-
-    "<strong>Tahmini verimli günler:</strong><br>" +
-
-    tarihYaz(
-      verimliBaslangic
-    ) +
-
-    " – " +
-
-    tarihYaz(
-      verimliBitis
-    ) +
-
-    "<br><br>" +
-
-    "<strong>Tahmini sonraki adet tarihi:</strong><br>" +
-
-    tarihYaz(
-      sonrakiAdet
-    ) +
-
-    "<br><br>" +
-
-    "<small>" +
-
-    "Bu tarihler takvim temelli yaklaşık tahminlerdir; " +
-    "yumurtlamanın gerçekleştiğini doğrulamaz." +
-
-    "</small>";
+return;
 
 }
 
+var sonAdet = tarihOku(sonAdetDeger);
 
-document
-  .getElementById("year")
-  .textContent =
-    new Date().getFullYear();
+if(!sonAdet){
+
+hataGoster(
+"Lütfen geçerli bir tarih girin."
+);
+
+return;
+
+}
+
+var bugun = tarihOku(bugunYaz());
+
+if(sonAdet.getTime() > bugun.getTime()){
+
+hataGoster(
+"Son adet tarihi bugünden sonraki bir tarih olamaz."
+);
+
+return;
+
+}
+
+if(
+!isFinite(dongu) ||
+Math.floor(dongu) !== dongu ||
+dongu < 21 ||
+dongu > 35
+){
+
+hataGoster(
+"Lütfen 21 ile 35 gün arasında geçerli bir döngü süresi girin."
+);
+
+return;
+
+}
+
+var sonrakiAdet =
+gunEkle(sonAdet,dongu);
+
+var tahminiOvulasyon =
+gunEkle(sonrakiAdet,-14);
+
+var olasiOvulasyonBaslangic =
+gunEkle(sonrakiAdet,-16);
+
+var olasiOvulasyonBitis =
+gunEkle(sonrakiAdet,-10);
+
+var verimliBaslangic =
+gunEkle(tahminiOvulasyon,-5);
+
+var verimliBitis =
+gunEkle(tahminiOvulasyon,1);
+
+var donguGunu =
+Math.round(
+(
+tahminiOvulasyon.getTime() -
+sonAdet.getTime()
+) / 86400000
+) + 1;
+
+sonuc.className = "result";
+
+sonuc.innerHTML =
+
+"<span class='date-highlight'>" +
+
+"Tahmini yumurtlama tarihi: " +
+
+tarihYaz(tahminiOvulasyon) +
+
+"</span>" +
+
+"<br><br>" +
+
+"<strong>Tahmini döngü günü:</strong> " +
+
+donguGunu +
+
+". gün" +
+
+"<br><br>" +
+
+"<strong>Olası yumurtlama dönemi:</strong><br>" +
+
+tarihYaz(olasiOvulasyonBaslangic) +
+
+" – " +
+
+tarihYaz(olasiOvulasyonBitis) +
+
+"<br><br>" +
+
+"<strong>Tahmini verimli günler:</strong><br>" +
+
+tarihYaz(verimliBaslangic) +
+
+" – " +
+
+tarihYaz(verimliBitis) +
+
+"<br><br>" +
+
+"<strong>Tahmini sonraki adet tarihi:</strong><br>" +
+
+tarihYaz(sonrakiAdet) +
+
+"<br><br>" +
+
+"<small>" +
+
+"Bu tarihler takvim temelli yaklaşık tahminlerdir; " +
+
+"yumurtlamanın gerçekleştiğini doğrulamaz. " +
+
+"Gebelikten korunma amacıyla kullanılmamalıdır." +
+
+"</small>";
+
+}
+
+sonAdetInput.addEventListener(
+"input",
+sonucSifirla
+);
+
+donguInput.addEventListener(
+"input",
+sonucSifirla
+);
+
+function enterKontrol(event){
+
+if(event.key === "Enter" || event.keyCode === 13){
+
+event.preventDefault();
+
+hesapla();
+
+}
+
+}
+
+sonAdetInput.addEventListener(
+"keydown",
+enterKontrol
+);
+
+donguInput.addEventListener(
+"keydown",
+enterKontrol
+);
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
 
 </script>
 
