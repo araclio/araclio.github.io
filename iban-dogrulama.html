@@ -6,31 +6,27 @@
 
 <title>IBAN Doğrulama ve Kontrol | Türkiye IBAN Kontrol - Araclio</title>
 
-<meta
-name="description"
-content="Türkiye IBAN numarasını ücretsiz kontrol edin. TR ülke kodu, 26 karakter uzunluk, rezerv alan ve MOD 97-10 kontrol basamaklarını anında doğrulayın."
->
+<meta name="description" content="Türkiye IBAN numarasını ücretsiz kontrol edin. TR ülke kodu, 26 karakter uzunluk, rezerv alan ve MOD 97-10 kontrol basamaklarını anında doğrulayın.">
 
 <meta name="robots" content="index,follow">
 
 <meta name="google-adsense-account" content="ca-pub-7634654090472031">
 
-<script
-async
+<script async
 src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7634654090472031"
 crossorigin="anonymous">
 </script>
 
 <link rel="canonical" href="https://araclio.com/iban-dogrulama.html">
 
+<link rel="alternate" hreflang="tr" href="https://araclio.com/iban-dogrulama.html">
+<link rel="alternate" hreflang="x-default" href="https://araclio.com/iban-dogrulama.html">
+
 <link rel="stylesheet" href="style.css">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="IBAN Doğrulama ve Kontrol | Araclio">
-<meta
-property="og:description"
-content="Türkiye IBAN numarasının biçimini ve MOD 97-10 kontrol basamaklarını ücretsiz kontrol edin."
->
+<meta property="og:description" content="Türkiye IBAN numarasının biçimini ve MOD 97-10 kontrol basamaklarını ücretsiz kontrol edin.">
 <meta property="og:url" content="https://araclio.com/iban-dogrulama.html">
 <meta property="og:site_name" content="Araclio">
 
@@ -41,6 +37,8 @@ text-transform:uppercase;
 font-family:monospace;
 font-size:18px;
 letter-spacing:1px;
+width:100%;
+box-sizing:border-box;
 }
 
 .success-box{
@@ -51,6 +49,7 @@ border-radius:10px;
 background:#f0fff6;
 color:#12633d;
 line-height:1.7;
+overflow-wrap:anywhere;
 }
 
 .error-box{
@@ -90,8 +89,22 @@ line-height:1.8;
 
 .iban-example{
 overflow-wrap:anywhere;
+word-break:break-word;
 font-family:monospace;
 font-size:17px;
+}
+
+@media(max-width:600px){
+
+.iban-input{
+font-size:15px;
+letter-spacing:0;
+}
+
+.iban-example{
+font-size:14px;
+}
+
 }
 
 </style>
@@ -201,7 +214,6 @@ Araclio
 
 </header>
 
-
 <main class="wrap">
 
 <section class="hero">
@@ -220,7 +232,6 @@ saniyeler içinde kontrol edin.
 
 </section>
 
-
 <section class="card">
 
 <h2>Türkiye IBAN Kontrolü</h2>
@@ -238,28 +249,34 @@ Türkiye IBAN Numarası
 id="iban"
 class="iban-input"
 type="text"
-maxlength="32"
 autocomplete="off"
 spellcheck="false"
+autocapitalize="characters"
 inputmode="text"
 placeholder="TR47 0000 1001 0000 0350 9300 01"
+aria-describedby="ibanNote"
 oninput="formatla()"
 >
 
+<p id="ibanNote">
+Bu araç yalnızca Türkiye IBAN numaralarını kontrol eder.
+</p>
 
 <button type="button" onclick="ibanKontrol()">
 IBAN Doğrula
 </button>
 
+<button type="button" onclick="ibanTemizle()">
+Temizle
+</button>
 
 <div id="sonuc" class="result" aria-live="polite">
 Kontrol etmek istediğiniz Türkiye IBAN numarasını girin.
 </div>
 
-
 <div class="warning-box">
 
-<strong>⚠️ ÖNEMLİ BİLGİLENDİRME</strong>
+<strong>ÖNEMLİ BİLGİLENDİRME</strong>
 
 Bu araç yalnızca girilen IBAN'ın teknik biçimini
 ve kontrol basamaklarını doğrular.
@@ -284,8 +301,14 @@ banka veya IBAN doğrulama API'sine gönderim yapılmaz.
 
 </div>
 
-</section>
+<noscript>
+<p>
+IBAN doğrulama aracını kullanabilmek için
+tarayıcınızda JavaScript etkin olmalıdır.
+</p>
+</noscript>
 
+</section>
 
 <section class="card">
 
@@ -303,7 +326,6 @@ standart bir biçimde tanımlanmasına yardımcı olur.
 
 </section>
 
-
 <section class="card">
 
 <h2>Türkiye IBAN'ı Kaç Karakterdir?</h2>
@@ -315,46 +337,28 @@ oluşur.
 </p>
 
 <p>
-Türkiye IBAN'ları:
-</p>
-
-<p>
-<strong>TR</strong>
-ülke koduyla başlar.
+Türkiye IBAN'ları <strong>TR</strong> ülke koduyla başlar.
 </p>
 
 <div class="info-box">
 
 <strong>Türkiye IBAN yapısı:</strong>
 
-<br><br>
+<ul>
 
-TR
+<li>TR ülke kodu</li>
+<li>2 kontrol basamağı</li>
+<li>5 haneli ödeme hizmeti sağlayıcısı kodu</li>
+<li>1 haneli rezerv alan</li>
+<li>16 karakterlik hesap numarası alanı</li>
 
-<br>
-
-+ 2 kontrol basamağı
-
-<br>
-
-+ 5 haneli ödeme hizmeti sağlayıcısı kodu
-
-<br>
-
-+ 1 haneli rezerv alan
-
-<br>
-
-+ 16 karakterlik hesap numarası alanı
-
-<br><br>
+</ul>
 
 <strong>Toplam: 26 karakter</strong>
 
 </div>
 
 </section>
-
 
 <section class="card">
 
@@ -373,19 +377,11 @@ algoritması kullanılır.
 </p>
 
 <p>
-Geçerli bir IBAN için algoritmanın sonucunda kalan:
-</p>
-
-<p>
-<strong>1</strong>
-</p>
-
-<p>
-olmalıdır.
+Geçerli bir IBAN için algoritmanın sonucunda kalan
+<strong>1</strong> olmalıdır.
 </p>
 
 </section>
-
 
 <section class="card">
 
@@ -395,19 +391,25 @@ olmalıdır.
 Araclio Türkiye IBAN Doğrulama aracı şu kontrolleri yapar:
 </p>
 
+<ul>
+
+<li>IBAN girilip girilmediği</li>
+<li>Toplam 26 karakter uzunluğu</li>
+<li>TR ülke kodu</li>
+<li>Kontrol basamakları</li>
+<li>Türkiye IBAN karakter yapısı</li>
+<li>5 haneli kurum kodu alanının biçimi</li>
+<li>Rezerv alanın 0 olması</li>
+<li>MOD 97-10 doğrulaması</li>
+
+</ul>
+
 <p>
-* IBAN girilip girilmediği<br>
-* Toplam 26 karakter uzunluğu<br>
-* TR ülke kodu<br>
-* Kontrol basamakları<br>
-* Türkiye IBAN karakter yapısı<br>
-* 5 haneli kurum kodu alanı<br>
-* Rezerv alanın 0 olması<br>
-* MOD 97-10 doğrulaması
+Kurum kodunun biçimsel olarak geçerli olması,
+ilgili kurumun veya hesabın aktif olduğunu göstermez.
 </p>
 
 </section>
-
 
 <section class="card">
 
@@ -427,12 +429,7 @@ TR47 0000 1001 0000 0350 9300 01
 </p>
 
 <p>
-Bu örnekte:
-</p>
-
-<p>
-<strong>47</strong>
-kontrol basamaklarıdır.
+Bu örnekte <strong>47</strong> kontrol basamaklarıdır.
 </p>
 
 <p>
@@ -441,7 +438,6 @@ kullanılır.
 </p>
 
 </section>
-
 
 <section class="card">
 
@@ -453,15 +449,7 @@ kodundan sonra tek haneli bir rezerv alan bulunur.
 </p>
 
 <p>
-Bu alanın:
-</p>
-
-<p>
-<strong>0</strong>
-</p>
-
-<p>
-olması gerekir.
+Bu alanın <strong>0</strong> olması gerekir.
 </p>
 
 <p>
@@ -469,7 +457,6 @@ Araç bu alanı da ayrıca kontrol eder.
 </p>
 
 </section>
-
 
 <section class="card">
 
@@ -480,36 +467,29 @@ Hayır.
 </p>
 
 <p>
-MOD 97 kontrolünden geçen bir IBAN yalnızca IBAN'ın
-matematiksel ve biçimsel olarak geçerli olduğunu gösterir.
+MOD 97 kontrolünden geçen ve biçimsel şartları karşılayan
+bir IBAN, teknik olarak geçerli bir numara yapısına sahiptir.
 </p>
 
 <p>
-Bu sonuç:
+Bu sonuç aşağıdaki durumları kanıtlamaz:
 </p>
 
-<p>
-* Hesabın aktif olduğunu<br>
-* Hesabın kapatılmadığını<br>
-* Hesabın belirli bir kişiye ait olduğunu<br>
-* Alıcının doğru kişi olduğunu<br>
-* Para transferinin güvenli olduğunu
-</p>
+<ul>
 
-<p>
-kanıtlamaz.
-</p>
+<li>Hesabın aktif olduğunu</li>
+<li>Hesabın kapatılmadığını</li>
+<li>Hesabın belirli bir kişiye ait olduğunu</li>
+<li>Alıcının doğru kişi olduğunu</li>
+<li>Para transferinin güvenli olduğunu</li>
+
+</ul>
 
 </section>
-
 
 <section class="card">
 
 <h2>Örnek Türkiye IBAN'ı</h2>
-
-<p>
-Örnek:
-</p>
 
 <p class="iban-example">
 <strong>TR47 0000 1001 0000 0350 9300 01</strong>
@@ -517,7 +497,7 @@ kanıtlamaz.
 
 <p>
 Bu IBAN matematiksel IBAN doğrulama algoritması açısından
-geçerli örnek formatındadır.
+geçerli bir örnektir.
 </p>
 
 <p>
@@ -525,7 +505,6 @@ geçerli örnek formatındadır.
 </p>
 
 </section>
-
 
 <section class="card">
 
@@ -561,8 +540,12 @@ TR47 0000 1001 0000 0350 9300 01
 aynı IBAN olarak değerlendirilir.
 </p>
 
-</section>
+<p>
+Boşluk dışındaki geçersiz karakterler doğrulama sırasında
+hata olarak değerlendirilir.
+</p>
 
+</section>
 
 <section class="card">
 
@@ -573,38 +556,33 @@ Para transferinden önce yalnızca IBAN numarasına
 güvenilmemelidir.
 </p>
 
-<p>
-* Alıcı adını kontrol edin.<br>
-* IBAN'ı göndericiden güvenilir bir kanalla teyit edin.<br>
-* Büyük tutarlı işlemlerde bilgileri tekrar kontrol edin.<br>
-* Şüpheli mesajlardaki IBAN'lara doğrudan para göndermeyin.<br>
-* Bankanızın işlem ekranında gösterdiği uyarıları dikkate alın.
-</p>
+<ul>
+
+<li>Alıcı adını kontrol edin.</li>
+<li>IBAN'ı alıcıdan güvenilir bir kanalla teyit edin.</li>
+<li>Büyük tutarlı işlemlerde bilgileri tekrar kontrol edin.</li>
+<li>Şüpheli mesajlardaki IBAN'lara doğrudan para göndermeyin.</li>
+<li>Bankanızın işlem ekranında gösterdiği uyarıları dikkate alın.</li>
+
+</ul>
 
 </section>
-
 
 <section class="card">
 
 <h2>Sık Sorulan Sorular</h2>
 
-
 <h3>Türkiye IBAN'ı kaç karakterdir?</h3>
 
 <p>
-Türkiye IBAN'ı toplam
-<strong>26 karakterdir.</strong>
+Türkiye IBAN'ı toplam <strong>26 karakterdir.</strong>
 </p>
-
 
 <h3>Türkiye IBAN'ı hangi harflerle başlar?</h3>
 
 <p>
-Türkiye IBAN'ları
-<strong>TR</strong>
-ülke koduyla başlar.
+Türkiye IBAN'ları <strong>TR</strong> ülke koduyla başlar.
 </p>
-
 
 <h3>IBAN kontrolü nasıl yapılır?</h3>
 
@@ -613,7 +591,6 @@ IBAN'ın uzunluğu, ülke kodu, yapısı ve MOD 97-10
 kontrol basamakları doğrulanır.
 </p>
 
-
 <h3>IBAN'daki kontrol basamakları nerede?</h3>
 
 <p>
@@ -621,15 +598,11 @@ TR ülke kodundan sonraki iki rakam IBAN kontrol
 basamaklarıdır.
 </p>
 
-
 <h3>Türkiye IBAN'ındaki rezerv alan kaç olmalı?</h3>
 
 <p>
-Rezerv alan
-<strong>0</strong>
-olmalıdır.
+Rezerv alan <strong>0</strong> olmalıdır.
 </p>
-
 
 <h3>IBAN doğruysa hesap sahibi de doğru mudur?</h3>
 
@@ -638,14 +611,12 @@ Hayır. Teknik IBAN doğrulaması hesap sahibinin
 kimliğini doğrulamaz.
 </p>
 
-
 <h3>Geçerli IBAN aktif banka hesabı anlamına gelir mi?</h3>
 
 <p>
 Hayır. Matematiksel olarak geçerli olması hesabın aktif
 olduğunu garanti etmez.
 </p>
-
 
 <h3>IBAN doğrulama ücretsiz mi?</h3>
 
@@ -656,7 +627,6 @@ ve üyelik gerektirmez.
 
 </section>
 
-
 <section class="card">
 
 <h2>Bilgilendirme</h2>
@@ -665,19 +635,34 @@ ve üyelik gerektirmez.
 
 <strong>IBAN doğrulaması para transferi onayı değildir.</strong>
 
+<p>
 Araç yalnızca IBAN'ın teknik yapısını kontrol eder.
+</p>
 
+<p>
 Para göndermeden önce bankanızın işlem ekranındaki
 alıcı bilgilerini ve transfer detaylarını mutlaka kontrol edin.
+</p>
 
 </div>
 
 <p>
-<strong>Son güncelleme: Ekim 2026</strong>
+Sorun veya hata bildirimi için
+<a href="/iletisim.html">İletişim</a>
+sayfamızı kullanabilirsiniz.
+</p>
+
+<p>
+Veri işleme ve reklam hizmetleri hakkında bilgi almak için
+<a href="/gizlilik-politikasi.html">Gizlilik Politikası</a>
+sayfamızı inceleyebilirsiniz.
+</p>
+
+<p>
+<strong>Son güncelleme: 29 Aralık 2026</strong>
 </p>
 
 </section>
-
 
 <section class="card">
 
@@ -690,7 +675,7 @@ Kredi Hesaplama →
 </p>
 
 <p>
-<a href="/kredi-karti-asgari-odeme.html">
+<a href="/kredi-karti-asgari-odeme-hesaplama.html">
 Kredi Kartı Asgari Ödeme Hesaplama →
 </a>
 </p>
@@ -713,10 +698,15 @@ Vade Farkı Hesaplama →
 </a>
 </p>
 
+<p>
+<a href="/">
+← Tüm Hesaplama Araçları
+</a>
+</p>
+
 </section>
 
 </main>
-
 
 <footer>
 
@@ -752,76 +742,89 @@ Araclio • Ücretsiz Online Araçlar
 
 </footer>
 
-
 <script>
+
+"use strict";
 
 function temizleIBAN(deger){
 
-return deger
-.toUpperCase()
-.replace(/[^A-Z0-9]/g,"");
+return String(deger)
+.replace(/\s/g,"")
+.replace(/[a-z]/g,function(harf){
+return harf.toUpperCase();
+});
 
 }
 
+function sonucSifirla(){
+
+var sonuc = document.getElementById("sonuc");
+
+sonuc.className = "result";
+
+sonuc.textContent =
+"Kontrol etmek istediğiniz Türkiye IBAN numarasını girin.";
+
+}
 
 function formatla(){
 
-const input =
-document.getElementById("iban");
+var input = document.getElementById("iban");
 
-const temiz =
-temizleIBAN(
-input.value
-).slice(0,26);
+var temiz = temizleIBAN(input.value);
 
-input.value =
-temiz.match(/.{1,4}/g)?.join(" ") || "";
+if(/^[A-Z0-9]*$/.test(temiz) && temiz.length <= 26){
+
+var gruplar = temiz.match(/.{1,4}/g);
+
+input.value = gruplar ? gruplar.join(" ") : "";
 
 }
 
+sonucSifirla();
+
+}
+
+function ibanTemizle(){
+
+var input = document.getElementById("iban");
+
+input.value = "";
+
+sonucSifirla();
+
+input.focus();
+
+}
 
 function mod97(iban){
 
-const tasinan =
-iban.slice(4) +
-iban.slice(0,4);
+var tasinan =
+iban.slice(4) + iban.slice(0,4);
 
-let kalan = 0;
+var kalan = 0;
 
-for(
-const karakter of tasinan
-){
+for(var i = 0; i < tasinan.length; i++){
 
-if(
-karakter >= "A" &&
-karakter <= "Z"
-){
+var karakter = tasinan.charAt(i);
 
-const sayi =
-karakter.charCodeAt(0) - 55;
+if(karakter >= "A" && karakter <= "Z"){
 
-const sayiMetni =
-String(sayi);
+var sayi = karakter.charCodeAt(0) - 55;
 
-for(
-const rakam of sayiMetni
-){
+var sayiMetni = String(sayi);
+
+for(var j = 0; j < sayiMetni.length; j++){
 
 kalan =
-(
-kalan * 10 +
-Number(rakam)
-) % 97;
+(kalan * 10 + Number(sayiMetni.charAt(j))) % 97;
 
 }
 
 }else{
 
 kalan =
-(
-kalan * 10 +
-Number(karakter)
-) % 97;
+(kalan * 10 + Number(karakter)) % 97;
 
 }
 
@@ -831,169 +834,139 @@ return kalan;
 
 }
 
+function hataGoster(baslik,mesaj){
+
+var sonuc = document.getElementById("sonuc");
+
+sonuc.className = "error-box";
+
+sonuc.textContent = "";
+
+var strong = document.createElement("strong");
+
+strong.textContent = baslik;
+
+sonuc.appendChild(strong);
+
+sonuc.appendChild(document.createElement("br"));
+
+sonuc.appendChild(document.createTextNode(mesaj));
+
+}
 
 function ibanKontrol(){
 
-const sonuc =
-document.getElementById("sonuc");
+var sonuc = document.getElementById("sonuc");
 
-const iban =
-temizleIBAN(
+var iban = temizleIBAN(
 document.getElementById("iban").value
 );
 
+if(!iban){
 
-if(
-!iban
-){
-
-sonuc.className =
-"error-box";
-
-sonuc.innerHTML =
-"<strong>IBAN girilmedi.</strong><br>" +
-"Lütfen kontrol etmek istediğiniz IBAN numarasını yazın.";
+hataGoster(
+"IBAN girilmedi.",
+"Lütfen kontrol etmek istediğiniz IBAN numarasını yazın."
+);
 
 return;
 
 }
 
+if(!/^[A-Z0-9]+$/.test(iban)){
 
-if(
-iban.length !== 26
-){
-
-sonuc.className =
-"error-box";
-
-sonuc.innerHTML =
-
-"<strong>IBAN uzunluğu geçersiz.</strong><br>" +
-
-"Türkiye IBAN'ı 26 karakter olmalıdır. " +
-
-"Girdiğiniz IBAN " +
-iban.length +
-" karakter.";
+hataGoster(
+"Geçersiz karakter bulundu.",
+"IBAN numarasında yalnızca uygun harfler, rakamlar ve boşluklar kullanın."
+);
 
 return;
 
 }
 
+if(iban.length !== 26){
 
-if(
-!iban.startsWith("TR")
-){
-
-sonuc.className =
-"error-box";
-
-sonuc.innerHTML =
-
-"<strong>Ülke kodu geçersiz.</strong><br>" +
-
-"Bu araç Türkiye IBAN'larını kontrol eder. " +
-
-"IBAN'ın TR ile başlaması gerekir.";
+hataGoster(
+"IBAN uzunluğu geçersiz.",
+"Türkiye IBAN'ı 26 karakter olmalıdır. Girdiğiniz IBAN " +
+iban.length + " karakter."
+);
 
 return;
 
 }
 
+if(iban.slice(0,2) !== "TR"){
 
-/*
-Türkiye IBAN yapısı:
-
-TR
-+ 2 kontrol basamağı
-+ 5 haneli kurum kodu
-+ 1 rezerv basamak
-+ 16 karakter hesap alanı
-*/
-
-if(
-!/^TR[0-9]{8}[A-Z0-9]{16}$/.test(iban)
-){
-
-sonuc.className =
-"error-box";
-
-sonuc.innerHTML =
-
-"<strong>IBAN biçimi geçersiz.</strong><br>" +
-
-"Türkiye IBAN yapısına uygun olmayan karakterler " +
-"veya alanlar bulundu.";
+hataGoster(
+"Ülke kodu geçersiz.",
+"Bu araç Türkiye IBAN'larını kontrol eder. IBAN'ın TR ile başlaması gerekir."
+);
 
 return;
 
 }
 
+if(!/^TR[0-9]{8}[A-Z0-9]{16}$/.test(iban)){
 
-const kontrolBasamaklari =
-iban.slice(2,4);
-
-const kurumKodu =
-iban.slice(4,9);
-
-const rezervAlan =
-iban.slice(9,10);
-
-const hesapAlani =
-iban.slice(10);
-
-
-if(
-rezervAlan !== "0"
-){
-
-sonuc.className =
-"error-box";
-
-sonuc.innerHTML =
-
-"<strong>Rezerv alan geçersiz.</strong><br>" +
-
-"Türkiye IBAN yapısında rezerv alanın 0 olması gerekir.";
+hataGoster(
+"IBAN biçimi geçersiz.",
+"Türkiye IBAN yapısına uygun olmayan karakterler veya alanlar bulundu."
+);
 
 return;
 
 }
 
+var kontrolBasamaklari = iban.slice(2,4);
 
-const kalan =
-mod97(iban);
+var kurumKodu = iban.slice(4,9);
 
+var rezervAlan = iban.slice(9,10);
+
+var hesapAlani = iban.slice(10);
 
 if(
-kalan !== 1
+Number(kontrolBasamaklari) < 2 ||
+Number(kontrolBasamaklari) > 98
 ){
 
-sonuc.className =
-"error-box";
-
-sonuc.innerHTML =
-
-"<strong>IBAN doğrulanamadı.</strong>" +
-
-"<br><br>" +
-
-"IBAN'ın MOD 97-10 kontrol basamakları geçerli değil. " +
-
-"Numarayı tekrar kontrol edin.";
+hataGoster(
+"Kontrol basamakları geçersiz.",
+"IBAN kontrol basamaklarını yeniden kontrol edin."
+);
 
 return;
 
 }
 
+if(rezervAlan !== "0"){
 
-const bicimli =
-iban.match(/.{1,4}/g).join(" ");
+hataGoster(
+"Rezerv alan geçersiz.",
+"Türkiye IBAN yapısında rezerv alanın 0 olması gerekir."
+);
 
+return;
 
-sonuc.className =
-"success-box";
+}
 
+var kalan = mod97(iban);
+
+if(kalan !== 1){
+
+hataGoster(
+"IBAN doğrulanamadı.",
+"IBAN'ın MOD 97-10 kontrol basamakları geçerli değil. Numarayı tekrar kontrol edin."
+);
+
+return;
+
+}
+
+var bicimli = iban.match(/.{1,4}/g).join(" ");
+
+sonuc.className = "success-box";
 
 sonuc.innerHTML =
 
@@ -1040,24 +1013,19 @@ hesapAlani +
 
 }
 
-
 document
 .getElementById("iban")
-.addEventListener(
-"keydown",
-function(event){
+.addEventListener("keydown",function(event){
 
-if(
-event.key === "Enter"
-){
+if(event.key === "Enter" || event.keyCode === 13){
+
+event.preventDefault();
 
 ibanKontrol();
 
 }
 
-}
-);
-
+});
 
 document.getElementById("year").textContent =
 new Date().getFullYear();
